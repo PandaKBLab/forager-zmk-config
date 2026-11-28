@@ -1,11 +1,11 @@
 include:
   - board: xiao_ble//zmk
-    shield: forager_left rgbled_adapter
+    shield: forager_left rgbled_adapter super_nrf52840_s140_v6
     snippet: studio-rpc-usb-uart
-    artifact-name: forager-left-xiao
+    artifact-name: forager-left-super-nrf52840
   - board: xiao_ble//zmk
-    shield: forager_right rgbled_adapter
-    artifact-name: forager-right-xiao
+    shield: forager_right rgbled_adapter super_nrf52840_s140_v6
+    artifact-name: forager-right-super-nrf52840
   - board: xiao_ble//zmk
-    shield: settings_reset
-    artifact-name: settings-reset-xiao
+    shield: settings_reset super_nrf52840_s140_v6
+    artifact-name: settings-reset-super-nrf52840
