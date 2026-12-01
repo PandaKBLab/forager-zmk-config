@@ -54,6 +54,10 @@ parse_config:
     'AS(EQUAL)': {t: '=', h: '+'}
     'AS(LBKT)': {t: '[', h: '{'}
     'AS(RBKT)': {t: ']', h: '}'}
+    'AS(SEMI)': {t: ';', h: ':'}
+    'AS(COMMA)': {t: ',', h: '<'}
+    'AS(DOT)': {t: '.', h: '>'}
+    'AS(FSLH)': {t: '/', h: '?'}
 
     # Display labels follow the customer-facing profile numbers, starting at 1.
     '&bt BT_SEL 0': BT 1
@@ -71,6 +75,7 @@ parse_config:
 
     # The Shift + Backspace action is explained beside the Base diagram.
     '&sabk': Backspace
+    '&smart_shift': Sticky Shift
     '&kp SPACE': Space
     '&kp LSHFT': Shift
     '&kp LCTRL': Ctrl

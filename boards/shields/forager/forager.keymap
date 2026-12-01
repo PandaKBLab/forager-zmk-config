@@ -1,3 +1,5 @@
+/* Default key layout based on carrefinho/forager-zmk-module. */
+
 #include <behaviors.dtsi>
 #include <dt-bindings/zmk/keys.h>
 #include <dt-bindings/zmk/bt.h>
@@ -37,6 +39,7 @@
             mods = <(MOD_LSFT|MOD_RSFT)>;
         };
         smart_shift: smart_shift {
+            display-name = "Smart Shift";
             compatible = "zmk,behavior-mod-morph";
             #binding-cells = <0>;
             bindings = <&sk LSHFT>, <&caps_word>;
@@ -52,6 +55,7 @@
             bindings = <&mo>, <&sabk>;
         };
         lhm: left_homerow_mods {
+            display-name = "Left Home-Row Mod";
             compatible = "zmk,behavior-hold-tap";
             #binding-cells = <2>;
             flavor = "balanced";
@@ -62,6 +66,7 @@
             hold-trigger-key-positions = <5 6 7 8 9 15 16 17 18 19 25 26 27 28 29 30 31 32 33>;
         };
         rhm: right_homerow_mods {
+            display-name = "Right Home-Row Mod";
             compatible = "zmk,behavior-hold-tap";
             #binding-cells = <2>;
             flavor = "balanced";
@@ -85,12 +90,12 @@
         compatible = "zmk,keymap";
 
         base {
-            display-name = "Base (QWERTY)";
+            display-name = "Base (Colemak-DH)";
             bindings = <
-            &kp Q           &kp W           &kp E           &kp R           &kp T                                           &kp Y           &kp U           &kp I           &kp O           &kp P
-            &kp A           &kp S           &kp D           &kp F           &kp G                                           &kp H           &kp J           &kp K           &kp L           &kp SEMI
-            &kp Z           &kp X           &kp C           &kp V           &kp B                                           &kp N           &kp M           &kp COMMA       &kp DOT         &kp FSLH
-                                                                            &sym_bspc 2 0   &kp LSHFT       &kp LSHFT       &lt NAV SPACE
+            &kp Q           &kp W           &kp F           &kp P           &kp B                                           &kp J           &kp L           &kp U           &kp Y           AS(SEMI)
+            &kp A           &lhm LCTRL R    &lhm LALT S     &lhm LGUI T     &kp G                                           &kp M           &rhm LGUI N     &rhm LALT E     &rhm LCTRL I    &kp O
+            &kp Z           &kp X           &kp C           &kp D           &kp V                                           &kp K           &kp H           AS(COMMA)       AS(DOT)         AS(FSLH)
+                                                                            &sym_bspc 2 0   &smart_shift    &smart_shift    &lt NAV SPACE
             >;
         };
 
@@ -122,6 +127,22 @@
             &bootloader     &trans          &trans          &trans          &trans                                          &trans          &trans          &trans          &trans          &bootloader
                                                                             &trans          &trans          &trans          &trans
             >;
+        };
+
+        extra_4 {
+            status = "reserved";
+        };
+
+        extra_5 {
+            status = "reserved";
+        };
+
+        extra_6 {
+            status = "reserved";
+        };
+
+        extra_7 {
+            status = "reserved";
         };
     };
 };
