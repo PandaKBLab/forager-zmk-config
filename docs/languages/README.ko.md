@@ -4,6 +4,8 @@
 
 [Forager 34키 분할 키보드](https://github.com/carrefinho/forager)용 ZMK 펌웨어입니다. 왼쪽 유닛이 컴퓨터에 연결되고 오른쪽 유닛은 왼쪽 유닛과 무선으로 통신합니다.
 
+[기본 키맵과 빠른 시작](#기본-키맵)
+
 ## 펌웨어 선택
 
 컨트롤러를 확인하려면 RESET 버튼을 빠르게 두 번 누른 뒤 부트 드라이브에서 `INFO_UF2.TXT`를 엽니다.
@@ -36,9 +38,28 @@ USB 데이터 케이블로 왼쪽 유닛을 연결합니다. 지원되는 브라
 
 ## 기본 키맵
 
-두 빌드 모두 4개 레이어를 사용합니다. 표는 타이핑 방향에서 왼쪽부터 오른쪽으로 읽습니다. `—`는 바로 아래의 활성 레이어에 있는 동작을 사용합니다.
+### 빠른 시작
+
+| 하려는 작업 | 방법 |
+| --- | --- |
+| 커서 이동 | 오른쪽 엄지의 **Space**를 누른 채 오른쪽 절반의 방향키를 누릅니다. |
+| 숫자와 기호 입력 | 왼쪽 엄지의 **Backspace**를 누른 채 Symbols 레이어에서 원하는 키를 누릅니다. |
+| Bluetooth 기기 전환 | 왼쪽 엄지의 **Backspace**와 오른쪽 엄지의 **Space**를 동시에 누른 채, 왼쪽 절반의 맨 윗줄에서 **BT 1–4** 중 하나를 누릅니다. |
+
+키 가운데의 표기는 짧게 눌렀을 때, 아래쪽의 작은 표기는 길게 눌렀을 때의 동작입니다. 그림의 `▽`와 표의 `—`는 가장 가까운 아래쪽 활성 레이어의 동작을 사용한다는 뜻입니다. 파란색 키는 해당 레이어를 사용하려면 계속 누르고 있어야 하는 키입니다.
+
+[인터랙티브 키맵 보기](https://customkeymap.com/?load=https%3A%2F%2Fraw.githubusercontent.com%2FPandaKBLab%2Fforager-zmk-config%2Fmain%2Fboards%2Fshields%2Fforager%2Fforager.keymap&view=single&layer=0)
+
+두 빌드 모두 4개 레이어를 사용합니다. 표는 타이핑 방향에서 왼쪽부터 오른쪽으로 읽습니다.
 
 ### 0 · Base (QWERTY)
+
+일반 타이핑에 쓰는 기본 레이어입니다.
+
+![Base (QWERTY)](../keymap/base.svg)
+
+<details>
+<summary>텍스트로 키 위치 보기</summary>
 
 | 행 | 왼쪽 유닛 | 오른쪽 유닛 |
 | --- | --- | --- |
@@ -47,7 +68,16 @@ USB 데이터 케이블로 왼쪽 유닛을 연결합니다. 지원되는 브라
 | 아래 | <kbd>Z</kbd> <kbd>X</kbd> <kbd>C</kbd> <kbd>V</kbd> <kbd>B</kbd> | <kbd>N</kbd> <kbd>M</kbd> <kbd>,</kbd> <kbd>.</kbd> <kbd>/</kbd> |
 | 엄지 키 | <kbd>Backspace / SYM</kbd> <kbd>Shift</kbd> | <kbd>Shift</kbd> <kbd>Space / NAV</kbd> |
 
+</details>
+
 ### 1 · Navigation (탐색)
+
+오른쪽 엄지의 **Space**를 누르고 있는 동안 사용할 수 있습니다.
+
+![Navigation (탐색)](../keymap/navigation.svg)
+
+<details>
+<summary>텍스트로 키 위치 보기</summary>
 
 | 행 | 왼쪽 유닛 | 오른쪽 유닛 |
 | --- | --- | --- |
@@ -56,7 +86,16 @@ USB 데이터 케이블로 왼쪽 유닛을 연결합니다. 지원되는 브라
 | 아래 | — — — — — | — <kbd>Home</kbd> <kbd>End</kbd> <kbd>Ctrl+Space</kbd> <kbd>Ctrl+Space</kbd> |
 | 엄지 키 | <kbd>SYM</kbd> <kbd>Shift</kbd> | — — |
 
+</details>
+
 ### 2 · Symbols (기호)
+
+왼쪽 엄지의 **Backspace**를 누르고 있는 동안 사용할 수 있습니다.
+
+![Symbols (기호)](../keymap/symbols.svg)
+
+<details>
+<summary>텍스트로 키 위치 보기</summary>
 
 | 행 | 왼쪽 유닛 | 오른쪽 유닛 |
 | --- | --- | --- |
@@ -65,7 +104,16 @@ USB 데이터 케이블로 왼쪽 유닛을 연결합니다. 지원되는 브라
 | 아래 | — — — — — | — — — — <kbd>Enter</kbd> |
 | 엄지 키 | — — | <kbd>Shift</kbd> <kbd>NAV</kbd> |
 
+</details>
+
 ### 3 · Adjust (설정)
+
+왼쪽 엄지의 **Backspace**와 오른쪽 엄지의 **Space**를 동시에 누르고 있는 동안 사용할 수 있습니다.
+
+![Adjust (설정)](../keymap/adjust.svg)
+
+<details>
+<summary>텍스트로 키 위치 보기</summary>
 
 | 행 | 왼쪽 유닛 | 오른쪽 유닛 |
 | --- | --- | --- |
@@ -74,16 +122,15 @@ USB 데이터 케이블로 왼쪽 유닛을 연결합니다. 지원되는 브라
 | 아래 | <kbd>Bootloader</kbd> — — — — | — — — — <kbd>Bootloader</kbd> |
 | 엄지 키 | — — | — — |
 
+</details>
+
 GUI는 Windows의 Windows 키, macOS의 Command(⌘) 키입니다. BT 1~4는 Bluetooth 프로필입니다. Clear BT는 저장된 페어링을 지웁니다.
 
 ## 엄지 키와 단축 동작
 
-- 왼손 엄지 Backspace 키를 짧게 누르면 Backspace가 입력되며 길게 누르면 Symbols 레이어가 활성화됩니다.
-- 오른손 엄지 Space 키를 짧게 누르면 공백이 입력되며 길게 누르면 Navigation 레이어가 활성화됩니다.
-- Backspace와 Space를 함께 누르고 있으면 Adjust 레이어가 활성화됩니다. 왼쪽 위 행에서 Bluetooth 프로필 1~4를 선택하거나 모든 호스트 페어링을 지울 수 있습니다.
 - Shift를 누른 채 Backspace를 짧게 누르면 Alt + Backspace(macOS에서는 Option + Backspace)가 입력됩니다.
 - Symbols 레이어에서 두 문자가 표시된 키는 짧게 누르면 첫 문자, 길게 누르면 Shift가 적용된 문자가 입력됩니다. 문자는 미국식 키보드 배열을 기준으로 표시합니다. 스티키 수정 키는 다음 키에 적용됩니다.
-- 기본 키맵에는 위치 기반 ZMK Combo가 없습니다. Adjust는 두 레이어 키를 누르고 있으면 활성화됩니다.
+- Navigation과 Symbols가 동시에 활성화되어 있는 동안 Adjust를 사용할 수 있습니다.
 
 ## 소스 및 빌드
 

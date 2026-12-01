@@ -4,6 +4,8 @@
 
 Firmware ZMK per la [tastiera divisa Forager a 34 tasti](https://github.com/carrefinho/forager). La metà sinistra funge da unità centrale e si collega al computer. La metà destra comunica con la sinistra senza fili.
 
+[Assegnazione predefinita e guida rapida](#assegnazione-predefinita)
+
 ## Scegliere il firmware
 
 Se non sai quale controller hai, premi due volte rapidamente il pulsante RESET e apri `INFO_UF2.TXT` sull’unità di avvio.
@@ -36,9 +38,28 @@ Se dopo l'installazione compare ancora la mappa salvata, seleziona **Restore Sto
 
 ## Assegnazione predefinita
 
-Entrambe le versioni hanno quattro livelli. Le tabelle mostrano i tasti da sinistra a destra dal punto di vista di chi digita. `—` indica che il firmware usa il successivo livello attivo sottostante.
+### Guida rapida
+
+| Cosa vuoi fare | Come fare |
+| --- | --- |
+| Spostare il cursore | Tieni premuta la **barra spaziatrice (Space)** con il pollice destro e usa le frecce sulla metà destra. |
+| Digitare numeri o simboli | Tieni premuto **Backspace** con il pollice sinistro e usa il livello dei simboli. |
+| Cambiare dispositivo Bluetooth | Tieni premuti **Backspace e la barra spaziatrice** insieme, quindi premi **BT 1–4** sulla riga superiore della metà sinistra. |
+
+L’etichetta al centro indica la pressione breve e quella piccola in basso la pressione prolungata. `▽` nell’immagine e `—` nella tabella indicano che il tasto usa la funzione del livello attivo sottostante più vicino. I tasti in azzurro indicano quali tasti tenere premuti per attivare il livello.
+
+[Esplora l’assegnazione interattiva](https://customkeymap.com/?load=https%3A%2F%2Fraw.githubusercontent.com%2FPandaKBLab%2Fforager-zmk-config%2Fmain%2Fboards%2Fshields%2Fforager%2Fforager.keymap&view=single&layer=0)
+
+Entrambe le versioni hanno quattro livelli. Le tabelle mostrano i tasti da sinistra a destra dal punto di vista di chi digita.
 
 ### 0 · Base (QWERTY)
+
+Questo è il livello predefinito per la digitazione.
+
+![Base (QWERTY)](../keymap/base.svg)
+
+<details>
+<summary>Visualizza le posizioni dei tasti in formato testo</summary>
 
 | Fila | Metà sinistra | Metà destra |
 | --- | --- | --- |
@@ -47,7 +68,16 @@ Entrambe le versioni hanno quattro livelli. Le tabelle mostrano i tasti da sinis
 | Inferiore | <kbd>Z</kbd> <kbd>X</kbd> <kbd>C</kbd> <kbd>V</kbd> <kbd>B</kbd> | <kbd>N</kbd> <kbd>M</kbd> <kbd>,</kbd> <kbd>.</kbd> <kbd>/</kbd> |
 | Pollici | <kbd>Backspace / SYM</kbd> <kbd>Shift</kbd> | <kbd>Shift</kbd> <kbd>Space / NAV</kbd> |
 
+</details>
+
 ### 1 · Navigazione
+
+Tieni premuta la **barra spaziatrice (Space)** con il pollice destro.
+
+![Navigazione](../keymap/navigation.svg)
+
+<details>
+<summary>Visualizza le posizioni dei tasti in formato testo</summary>
 
 | Fila | Metà sinistra | Metà destra |
 | --- | --- | --- |
@@ -56,7 +86,16 @@ Entrambe le versioni hanno quattro livelli. Le tabelle mostrano i tasti da sinis
 | Inferiore | — — — — — | — <kbd>Home</kbd> <kbd>End</kbd> <kbd>Ctrl+Space</kbd> <kbd>Ctrl+Space</kbd> |
 | Pollici | <kbd>SYM</kbd> <kbd>Shift</kbd> | — — |
 
+</details>
+
 ### 2 · Simboli
+
+Tieni premuto **Backspace** con il pollice sinistro.
+
+![Simboli](../keymap/symbols.svg)
+
+<details>
+<summary>Visualizza le posizioni dei tasti in formato testo</summary>
 
 | Fila | Metà sinistra | Metà destra |
 | --- | --- | --- |
@@ -65,7 +104,16 @@ Entrambe le versioni hanno quattro livelli. Le tabelle mostrano i tasti da sinis
 | Inferiore | — — — — — | — — — — <kbd>Enter</kbd> |
 | Pollici | — — | <kbd>Shift</kbd> <kbd>NAV</kbd> |
 
+</details>
+
 ### 3 · Regolazioni
+
+Tieni premuti contemporaneamente **Backspace** con il pollice sinistro e la **barra spaziatrice (Space)** con il destro.
+
+![Regolazioni](../keymap/adjust.svg)
+
+<details>
+<summary>Visualizza le posizioni dei tasti in formato testo</summary>
 
 | Fila | Metà sinistra | Metà destra |
 | --- | --- | --- |
@@ -74,16 +122,15 @@ Entrambe le versioni hanno quattro livelli. Le tabelle mostrano i tasti da sinis
 | Inferiore | <kbd>Bootloader</kbd> — — — — | — — — — <kbd>Bootloader</kbd> |
 | Pollici | — — | — — |
 
+</details>
+
 GUI corrisponde al tasto Windows su Windows e a Comando (⌘) su macOS. BT 1–4 sono i profili Bluetooth. Clear BT cancella gli abbinamenti salvati.
 
 ## Tasti dei pollici e scorciatoie
 
-- Premi brevemente il tasto Backspace del pollice sinistro per inviare Backspace. Tienilo premuto per attivare il livello Simboli.
-- Premi brevemente il tasto Spazio del pollice destro per inserire uno spazio. Tienilo premuto per attivare il livello Navigazione.
-- Tieni premuti Backspace e Spazio insieme per attivare Regolazioni. La fila superiore sinistra permette di selezionare i profili Bluetooth 1–4 o cancellare tutti gli abbinamenti ai dispositivi host.
 - Tieni premuto Maiusc e premi brevemente Backspace per inviare Alt + Backspace (Opzione + Backspace su macOS).
 - Sul livello Simboli, premi brevemente un tasto con due caratteri per inserire il primo o tienilo premuto per inserire il carattere con Maiusc. I modificatori monouso si applicano al tasto successivo. Le coppie di caratteri sono mostrate per la disposizione statunitense.
-- L’assegnazione predefinita non contiene combinazioni posizionali ZMK. La scorciatoia di Regolazioni si attiva tenendo premuti entrambi i tasti di livello.
+- Adjust rimane attivo finché Navigation e Symbols sono attivi contemporaneamente.
 
 ## Codice sorgente e compilazioni
 

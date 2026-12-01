@@ -4,6 +4,8 @@
 
 ZMK-Firmware für die [Forager-Split-Tastatur mit 34 Tasten](https://github.com/carrefinho/forager). Die linke Hälfte verbindet sich als Zentraleinheit mit dem Computer. Die rechte Hälfte kommuniziert drahtlos mit der linken.
 
+[Standard-Tastenbelegung und Schnelleinstieg](#standard-tastenbelegung)
+
 ## Passende Firmware auswählen
 
 Wenn du nicht weißt, welchen Controller du hast, drücke dessen RESET-Taste zweimal kurz hintereinander und öffne `INFO_UF2.TXT` auf dem Boot-Laufwerk.
@@ -36,9 +38,28 @@ Wenn nach dem Flashen weiterhin deine gespeicherte Belegung erscheint, kannst du
 
 ## Standard-Tastenbelegung
 
-Beide Firmware-Versionen haben vier Ebenen. Die Tabellen zeigen die Tasten aus Sicht der tippenden Person von links nach rechts. `—` bedeutet, dass die Firmware die nächsttiefere aktive Ebene verwendet.
+### Schnelleinstieg
+
+| Aktion | So geht’s |
+| --- | --- |
+| Den Cursor bewegen | Die **Leertaste (Space)** unter dem rechten Daumen gedrückt halten und die Pfeiltasten auf der rechten Hälfte verwenden. |
+| Zahlen oder Symbole eingeben | Die **Rücktaste (Backspace)** unter dem linken Daumen gedrückt halten und die Symbolebene verwenden. |
+| Zwischen Bluetooth-Geräten wechseln | **Rücktaste und Leertaste** gleichzeitig gedrückt halten und dann **BT 1–4** in der obersten Reihe der linken Hälfte drücken. |
+
+Die Beschriftung in der Tastenmitte gilt für kurzes Drücken, die kleine Beschriftung unten für Gedrückthalten. `▽` in der Grafik und `—` in der Tabelle übernehmen die Belegung der nächsten aktiven Ebene darunter. Blaue Tasten zeigen, welche Tasten du für diese Ebene gedrückt hältst.
+
+[Interaktive Tastenbelegung ansehen](https://customkeymap.com/?load=https%3A%2F%2Fraw.githubusercontent.com%2FPandaKBLab%2Fforager-zmk-config%2Fmain%2Fboards%2Fshields%2Fforager%2Fforager.keymap&view=single&layer=0)
+
+Beide Firmware-Versionen haben vier Ebenen. Die Tabellen zeigen die Tasten aus Sicht der tippenden Person von links nach rechts.
 
 ### 0 · Basis (QWERTY)
+
+Diese Ebene ist beim Tippen standardmäßig aktiv.
+
+![Basis (QWERTY)](../keymap/base.svg)
+
+<details>
+<summary>Tastenpositionen als Text ansehen</summary>
 
 | Reihe | Linke Hälfte | Rechte Hälfte |
 | --- | --- | --- |
@@ -47,7 +68,16 @@ Beide Firmware-Versionen haben vier Ebenen. Die Tabellen zeigen die Tasten aus S
 | Untere Reihe | <kbd>Z</kbd> <kbd>X</kbd> <kbd>C</kbd> <kbd>V</kbd> <kbd>B</kbd> | <kbd>N</kbd> <kbd>M</kbd> <kbd>,</kbd> <kbd>.</kbd> <kbd>/</kbd> |
 | Daumen | <kbd>Backspace / SYM</kbd> <kbd>Shift</kbd> | <kbd>Shift</kbd> <kbd>Space / NAV</kbd> |
 
+</details>
+
 ### 1 · Navigation
+
+Die **Leertaste (Space)** unter dem rechten Daumen gedrückt halten.
+
+![Navigation](../keymap/navigation.svg)
+
+<details>
+<summary>Tastenpositionen als Text ansehen</summary>
 
 | Reihe | Linke Hälfte | Rechte Hälfte |
 | --- | --- | --- |
@@ -56,7 +86,16 @@ Beide Firmware-Versionen haben vier Ebenen. Die Tabellen zeigen die Tasten aus S
 | Untere Reihe | — — — — — | — <kbd>Home</kbd> <kbd>End</kbd> <kbd>Ctrl+Space</kbd> <kbd>Ctrl+Space</kbd> |
 | Daumen | <kbd>SYM</kbd> <kbd>Shift</kbd> | — — |
 
+</details>
+
 ### 2 · Symbole
+
+Die **Rücktaste (Backspace)** unter dem linken Daumen gedrückt halten.
+
+![Symbole](../keymap/symbols.svg)
+
+<details>
+<summary>Tastenpositionen als Text ansehen</summary>
 
 | Reihe | Linke Hälfte | Rechte Hälfte |
 | --- | --- | --- |
@@ -65,7 +104,16 @@ Beide Firmware-Versionen haben vier Ebenen. Die Tabellen zeigen die Tasten aus S
 | Untere Reihe | — — — — — | — — — — <kbd>Enter</kbd> |
 | Daumen | — — | <kbd>Shift</kbd> <kbd>NAV</kbd> |
 
+</details>
+
 ### 3 · Einstellungen
+
+Die linke **Rücktaste (Backspace)** und die rechte **Leertaste (Space)** gleichzeitig gedrückt halten.
+
+![Einstellungen](../keymap/adjust.svg)
+
+<details>
+<summary>Tastenpositionen als Text ansehen</summary>
 
 | Reihe | Linke Hälfte | Rechte Hälfte |
 | --- | --- | --- |
@@ -74,16 +122,15 @@ Beide Firmware-Versionen haben vier Ebenen. Die Tabellen zeigen die Tasten aus S
 | Untere Reihe | <kbd>Bootloader</kbd> — — — — | — — — — <kbd>Bootloader</kbd> |
 | Daumen | — — | — — |
 
+</details>
+
 GUI ist unter Windows die Windows-Taste und unter macOS die Befehlstaste (⌘). BT 1–4 sind Bluetooth-Profile. Clear BT löscht gespeicherte Kopplungen.
 
 ## Daumentasten und Tastenkürzel
 
-- Tippe die Rücktaste für den linken Daumen kurz an, um sie als Rücktaste zu verwenden. Halte sie für die Symbolebene gedrückt.
-- Tippe die Leertaste für den rechten Daumen kurz an, um ein Leerzeichen einzugeben. Halte sie für die Navigationsebene gedrückt.
-- Halte Rücktaste und Leertaste gleichzeitig gedrückt, um die Einstellungsebene aufzurufen. Die obere Reihe links wählt die Bluetooth-Profile 1–4 oder löscht alle Kopplungen mit Endgeräten.
 - Halte die Umschalttaste gedrückt und tippe die Rücktaste an, um Alt + Rücktaste zu senden (Option + Rücktaste unter macOS).
 - Tippe in der Symbolebene eine doppelt belegte Taste kurz an, um das erste Zeichen einzugeben. Halte sie für das Zeichen mit Umschalttaste gedrückt. Einrastende Modifikatortasten wirken auf den nächsten Tastendruck. Die Zeichenpaare entsprechen der US-Tastaturbelegung.
-- Die Standardbelegung enthält keine positionsbasierten ZMK-Kombos. Die Einstellungsebene wird durch gleichzeitiges Halten der beiden Ebenentasten aktiviert.
+- Adjust ist aktiv, solange Navigation und Symbols gleichzeitig aktiv sind.
 
 ## Quellcode und Builds
 

@@ -4,6 +4,8 @@
 
 [Forager 34 キー分割キーボード](https://github.com/carrefinho/forager)用の ZMK ファームウェアです。左側を PC に接続し、右側は左側と無線で通信します。
 
+[既定のキーマップとクイックスタート](#既定のキーマップ)
+
 ## ファームウェアの選択
 
 コントローラーの種類が分からない場合は、RESET ボタンを素早く 2 回押し、ブートドライブの `INFO_UF2.TXT` を開いてください。
@@ -36,9 +38,28 @@ USB データケーブルで左側を接続します。対応ブラウザーで 
 
 ## 既定のキーマップ
 
-両方のビルドに 4 つのレイヤーがあります。表はタイピング時の向きで左から右に並べています。`—` は下位の有効なレイヤーに処理を渡します。
+### クイックスタート
+
+| やりたいこと | 操作 |
+| --- | --- |
+| カーソルを移動する | 右親指の **Space** を押したまま、右半分の矢印キーを押します。 |
+| 数字や記号を入力する | 左親指の **Backspace** を押したまま、Symbols レイヤーで目的のキーを押します。 |
+| Bluetooth 接続先を切り替える | 左親指の **Backspace** と右親指の **Space** を同時に押したまま、左半分の最上段にある **BT 1–4** のいずれかを押します。 |
+
+キー中央の表示は短押し、下部の小さな表示は長押しの動作です。図の `▽` と表の `—` は、その下にある有効なレイヤーのうち、最も近いレイヤーの動作を使うことを示します。水色は、そのレイヤーを使うために押し続けるキーを示します。
+
+[インタラクティブなキーマップを見る](https://customkeymap.com/?load=https%3A%2F%2Fraw.githubusercontent.com%2FPandaKBLab%2Fforager-zmk-config%2Fmain%2Fboards%2Fshields%2Fforager%2Fforager.keymap&view=single&layer=0)
+
+両方のビルドに 4 つのレイヤーがあります。表はタイピング時の向きで左から右に並べています。
 
 ### 0 · Base（QWERTY）
+
+通常の入力に使う既定のレイヤーです。
+
+![Base（QWERTY）](../keymap/base.svg)
+
+<details>
+<summary>キーの配置をテキストで見る</summary>
 
 | 行 | 左側 | 右側 |
 | --- | --- | --- |
@@ -47,7 +68,16 @@ USB データケーブルで左側を接続します。対応ブラウザーで 
 | 下段 | <kbd>Z</kbd> <kbd>X</kbd> <kbd>C</kbd> <kbd>V</kbd> <kbd>B</kbd> | <kbd>N</kbd> <kbd>M</kbd> <kbd>,</kbd> <kbd>.</kbd> <kbd>/</kbd> |
 | 親指キー | <kbd>Backspace / SYM</kbd> <kbd>Shift</kbd> | <kbd>Shift</kbd> <kbd>Space / NAV</kbd> |
 
+</details>
+
 ### 1 · Navigation（ナビゲーション）
+
+右親指の **Space** を押している間に使えます。
+
+![Navigation（ナビゲーション）](../keymap/navigation.svg)
+
+<details>
+<summary>キーの配置をテキストで見る</summary>
 
 | 行 | 左側 | 右側 |
 | --- | --- | --- |
@@ -56,7 +86,16 @@ USB データケーブルで左側を接続します。対応ブラウザーで 
 | 下段 | — — — — — | — <kbd>Home</kbd> <kbd>End</kbd> <kbd>Ctrl+Space</kbd> <kbd>Ctrl+Space</kbd> |
 | 親指キー | <kbd>SYM</kbd> <kbd>Shift</kbd> | — — |
 
+</details>
+
 ### 2 · Symbols（記号）
+
+左親指の **Backspace** を押している間に使えます。
+
+![Symbols（記号）](../keymap/symbols.svg)
+
+<details>
+<summary>キーの配置をテキストで見る</summary>
 
 | 行 | 左側 | 右側 |
 | --- | --- | --- |
@@ -65,7 +104,16 @@ USB データケーブルで左側を接続します。対応ブラウザーで 
 | 下段 | — — — — — | — — — — <kbd>Enter</kbd> |
 | 親指キー | — — | <kbd>Shift</kbd> <kbd>NAV</kbd> |
 
+</details>
+
 ### 3 · Adjust（設定）
+
+左親指の **Backspace** と右親指の **Space** を同時に押している間に使えます。
+
+![Adjust（設定）](../keymap/adjust.svg)
+
+<details>
+<summary>キーの配置をテキストで見る</summary>
 
 | 行 | 左側 | 右側 |
 | --- | --- | --- |
@@ -74,16 +122,15 @@ USB データケーブルで左側を接続します。対応ブラウザーで 
 | 下段 | <kbd>Bootloader</kbd> — — — — | — — — — <kbd>Bootloader</kbd> |
 | 親指キー | — — | — — |
 
+</details>
+
 GUI は Windows では Windows キー、macOS では Command（⌘）キーです。BT 1〜4 は Bluetooth プロファイル、Clear BT は保存済みのペアリングを消去します。
 
 ## 親指キーとショートカット
 
-- 左親指の Backspace キーは、短く押すと Backspace、押し続けると Symbols です。
-- 右親指の Space キーは、短く押すと Space、押し続けると Navigation です。
-- Backspace と Space を両方押し続けると Adjust が有効になります。左上段では Bluetooth プロファイル 1〜4 の選択やペアリング情報の一括消去ができます。
 - Shift を押しながら Backspace を短く押すと Alt + Backspace（macOS では Option + Backspace）を送信します。
 - Symbols で文字が 2 つ表示されたキーは、短く押すと前の文字、押し続けると Shift 付きの文字を入力します。表は米国配列に基づきます。スティッキー修飾キーは次のキーに適用されます。
-- 既定のキーマップに位置指定の ZMK Combo はありません。Adjust は 2 つのレイヤーキーを押し続けて呼び出します。
+- Navigation と Symbols の両方が有効な間、Adjust が有効になります。
 
 ## ソースコードとビルド
 

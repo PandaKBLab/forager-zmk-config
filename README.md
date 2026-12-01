@@ -4,6 +4,8 @@
 
 ZMK firmware for the [Forager 34-key split keyboard](https://github.com/carrefinho/forager). The left half connects to the computer. The right half communicates wirelessly with the left.
 
+[Default keymap and quick start](#default-keymap)
+
 ## Choose your firmware
 
 If you are unsure which controller you have, press its RESET button twice in quick succession and open `INFO_UF2.TXT` on the boot drive.
@@ -36,9 +38,28 @@ If your saved layout still appears after flashing, select **Restore Stock Settin
 
 ## Default keymap
 
-Both builds have four layers. Tables show the keys from left to right as viewed while typing. `—` passes through to the next active layer below.
+### Quick start
+
+| To do this | Press these keys |
+| --- | --- |
+| Move the cursor | Hold the right thumb **Space** key and use the arrow keys on the right half. |
+| Type numbers or symbols | Hold the left thumb **Backspace** key, then use the Symbols layer. |
+| Switch Bluetooth devices | Hold **Backspace + Space** together, then press **BT 1–4** on the left half’s top row. |
+
+On each key, the center label shows what a tap does and the smaller bottom label shows what a hold does. `▽` on a diagram and `—` in a table both mean the key falls through to the next active layer below. Blue keys show which keys to keep held for that layer.
+
+[Explore the interactive keymap](https://customkeymap.com/?load=https%3A%2F%2Fraw.githubusercontent.com%2FPandaKBLab%2Fforager-zmk-config%2Fmain%2Fboards%2Fshields%2Fforager%2Fforager.keymap&view=single&layer=0)
+
+Both builds have four layers. Tables show the keys from left to right as viewed while typing.
 
 ### 0 · Base (QWERTY)
+
+This is the layer you type on by default.
+
+![Base (QWERTY)](docs/keymap/base.svg)
+
+<details>
+<summary>View key positions as text</summary>
 
 | Row | Left half | Right half |
 | --- | --- | --- |
@@ -47,7 +68,16 @@ Both builds have four layers. Tables show the keys from left to right as viewed 
 | Bottom | <kbd>Z</kbd> <kbd>X</kbd> <kbd>C</kbd> <kbd>V</kbd> <kbd>B</kbd> | <kbd>N</kbd> <kbd>M</kbd> <kbd>,</kbd> <kbd>.</kbd> <kbd>/</kbd> |
 | Thumbs | <kbd>Backspace / SYM</kbd> <kbd>Shift</kbd> | <kbd>Shift</kbd> <kbd>Space / NAV</kbd> |
 
+</details>
+
 ### 1 · Navigation
+
+Hold the right thumb **Space** key.
+
+![Navigation](docs/keymap/navigation.svg)
+
+<details>
+<summary>View key positions as text</summary>
 
 | Row | Left half | Right half |
 | --- | --- | --- |
@@ -56,7 +86,16 @@ Both builds have four layers. Tables show the keys from left to right as viewed 
 | Bottom | — — — — — | — <kbd>Home</kbd> <kbd>End</kbd> <kbd>Ctrl+Space</kbd> <kbd>Ctrl+Space</kbd> |
 | Thumbs | <kbd>SYM</kbd> <kbd>Shift</kbd> | — — |
 
+</details>
+
 ### 2 · Symbols
+
+Hold the left thumb **Backspace** key.
+
+![Symbols](docs/keymap/symbols.svg)
+
+<details>
+<summary>View key positions as text</summary>
 
 | Row | Left half | Right half |
 | --- | --- | --- |
@@ -65,7 +104,16 @@ Both builds have four layers. Tables show the keys from left to right as viewed 
 | Bottom | — — — — — | — — — — <kbd>Enter</kbd> |
 | Thumbs | — — | <kbd>Shift</kbd> <kbd>NAV</kbd> |
 
+</details>
+
 ### 3 · Adjust
+
+Hold the left thumb **Backspace** and right thumb **Space** keys together.
+
+![Adjust](docs/keymap/adjust.svg)
+
+<details>
+<summary>View key positions as text</summary>
 
 | Row | Left half | Right half |
 | --- | --- | --- |
@@ -74,16 +122,15 @@ Both builds have four layers. Tables show the keys from left to right as viewed 
 | Bottom | <kbd>Bootloader</kbd> — — — — | — — — — <kbd>Bootloader</kbd> |
 | Thumbs | — — | — — |
 
+</details>
+
 GUI is Windows on Windows or Command (⌘) on macOS. BT 1–4 are Bluetooth profiles. Clear BT removes saved host pairings.
 
 ## Thumb actions and shortcuts
 
-- Tap the left thumb Backspace key for Backspace. Hold it for the Symbols layer.
-- Tap the right thumb Space key for Space. Hold it for the Navigation layer.
-- Hold both Backspace and Space to open Adjust. The left top row selects Bluetooth profiles 1–4 or clears all host pairings.
 - Hold Shift and tap Backspace to send Alt + Backspace (Option + Backspace on macOS).
 - On Symbols, tap a paired key for the first character and hold for the shifted character. Symbol pairs are shown for a US keyboard layout. The sticky modifiers apply to the next key.
-- The default keymap has no ZMK positional combos. The Adjust shortcut works by holding two layer keys.
+- Adjust stays active while Navigation and Symbols are both active.
 
 ## Source and builds
 

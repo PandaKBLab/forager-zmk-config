@@ -4,6 +4,8 @@
 
 Firmware ZMK para el [teclado dividido Forager de 34 teclas](https://github.com/carrefinho/forager). La mitad izquierda se conecta al ordenador como central. La mitad derecha se comunica de forma inalámbrica con la izquierda.
 
+[Asignación predeterminada e inicio rápido](#asignación-de-teclas-predeterminada)
+
 ## Elegir el firmware
 
 Si no sabes qué controlador tienes, pulsa dos veces seguidas su botón RESET y abre `INFO_UF2.TXT` en la unidad de arranque.
@@ -36,9 +38,28 @@ Si la distribución guardada sigue apareciendo tras instalar el firmware, selecc
 
 ## Asignación de teclas predeterminada
 
-Ambas versiones tienen cuatro capas. Las tablas muestran las teclas de izquierda a derecha desde la posición de escritura. `—` significa que el firmware usa la siguiente capa activa inferior.
+### Inicio rápido
+
+| Qué quieres hacer | Cómo hacerlo |
+| --- | --- |
+| Mover el cursor | Mantén pulsada la **barra espaciadora (Space)** con el pulgar derecho y usa las flechas de la mitad derecha. |
+| Escribir números o símbolos | Mantén pulsado **Retroceso (Backspace)** con el pulgar izquierdo y usa la capa de símbolos. |
+| Cambiar de dispositivo Bluetooth | Mantén pulsados **Retroceso y la barra espaciadora** a la vez y después pulsa **BT 1–4** en la fila superior de la mitad izquierda. |
+
+La etiqueta central indica la pulsación breve y la etiqueta pequeña inferior indica la pulsación prolongada. `▽` en la imagen y `—` en la tabla indican que se usa la función de la siguiente capa activa por debajo. Las teclas azules indican cuáles debes mantener pulsadas para activar la capa.
+
+[Explorar la asignación interactiva](https://customkeymap.com/?load=https%3A%2F%2Fraw.githubusercontent.com%2FPandaKBLab%2Fforager-zmk-config%2Fmain%2Fboards%2Fshields%2Fforager%2Fforager.keymap&view=single&layer=0)
+
+Ambas versiones tienen cuatro capas. Las tablas muestran las teclas de izquierda a derecha desde la posición de escritura.
 
 ### 0 · Base (QWERTY)
+
+Esta es la capa predeterminada para escribir.
+
+![Base (QWERTY)](../keymap/base.svg)
+
+<details>
+<summary>Ver las posiciones de las teclas en texto</summary>
 
 | Fila | Mitad izquierda | Mitad derecha |
 | --- | --- | --- |
@@ -47,7 +68,16 @@ Ambas versiones tienen cuatro capas. Las tablas muestran las teclas de izquierda
 | Inferior | <kbd>Z</kbd> <kbd>X</kbd> <kbd>C</kbd> <kbd>V</kbd> <kbd>B</kbd> | <kbd>N</kbd> <kbd>M</kbd> <kbd>,</kbd> <kbd>.</kbd> <kbd>/</kbd> |
 | Pulgares | <kbd>Backspace / SYM</kbd> <kbd>Shift</kbd> | <kbd>Shift</kbd> <kbd>Space / NAV</kbd> |
 
+</details>
+
 ### 1 · Navegación
+
+Mantén pulsada la **barra espaciadora (Space)** con el pulgar derecho.
+
+![Navegación](../keymap/navigation.svg)
+
+<details>
+<summary>Ver las posiciones de las teclas en texto</summary>
 
 | Fila | Mitad izquierda | Mitad derecha |
 | --- | --- | --- |
@@ -56,7 +86,16 @@ Ambas versiones tienen cuatro capas. Las tablas muestran las teclas de izquierda
 | Inferior | — — — — — | — <kbd>Home</kbd> <kbd>End</kbd> <kbd>Ctrl+Space</kbd> <kbd>Ctrl+Space</kbd> |
 | Pulgares | <kbd>SYM</kbd> <kbd>Shift</kbd> | — — |
 
+</details>
+
 ### 2 · Símbolos
+
+Mantén pulsado **Retroceso (Backspace)** con el pulgar izquierdo.
+
+![Símbolos](../keymap/symbols.svg)
+
+<details>
+<summary>Ver las posiciones de las teclas en texto</summary>
 
 | Fila | Mitad izquierda | Mitad derecha |
 | --- | --- | --- |
@@ -65,7 +104,16 @@ Ambas versiones tienen cuatro capas. Las tablas muestran las teclas de izquierda
 | Inferior | — — — — — | — — — — <kbd>Enter</kbd> |
 | Pulgares | — — | <kbd>Shift</kbd> <kbd>NAV</kbd> |
 
+</details>
+
 ### 3 · Ajustes
+
+Mantén pulsados **Retroceso (Backspace)** con el pulgar izquierdo y la **barra espaciadora (Space)** con el derecho al mismo tiempo.
+
+![Ajustes](../keymap/adjust.svg)
+
+<details>
+<summary>Ver las posiciones de las teclas en texto</summary>
 
 | Fila | Mitad izquierda | Mitad derecha |
 | --- | --- | --- |
@@ -74,16 +122,15 @@ Ambas versiones tienen cuatro capas. Las tablas muestran las teclas de izquierda
 | Inferior | <kbd>Bootloader</kbd> — — — — | — — — — <kbd>Bootloader</kbd> |
 | Pulgares | — — | — — |
 
+</details>
+
 GUI corresponde a la tecla Windows en Windows y a Comando (⌘) en macOS. BT 1–4 son perfiles Bluetooth. Clear BT borra los emparejamientos guardados.
 
 ## Teclas de pulgar y atajos
 
-- Pulsa brevemente la tecla Retroceso del pulgar izquierdo para borrar hacia atrás. Mantenla pulsada para activar la capa Símbolos.
-- Pulsa brevemente la tecla Espacio del pulgar derecho para insertar un espacio. Mantenla pulsada para activar la capa Navegación.
-- Mantén pulsadas Retroceso y Espacio a la vez para activar Ajustes. La fila superior izquierda permite seleccionar los perfiles Bluetooth 1–4 o borrar todos los emparejamientos con dispositivos anfitriones.
 - Mantén pulsada Mayús y toca Retroceso para enviar Alt + Retroceso (Opción + Retroceso en macOS).
 - En Símbolos, toca una tecla con dos caracteres para escribir el primero o mantenla pulsada para escribir el carácter con Mayús. Los modificadores de un solo uso se aplican a la siguiente tecla. Los pares de caracteres se muestran según la distribución estadounidense.
-- La asignación predeterminada no contiene combinaciones posicionales de ZMK. El atajo de Ajustes se activa manteniendo pulsadas las dos teclas de capa.
+- Adjust permanece activa mientras Navigation y Symbols estén activas a la vez.
 
 ## Código fuente y compilaciones
 

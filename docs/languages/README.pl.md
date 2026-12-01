@@ -4,6 +4,8 @@
 
 Oprogramowanie ZMK dla [34-klawiszowej klawiatury dzielonej Forager](https://github.com/carrefinho/forager). Lewa połówka łączy się z komputerem, a prawa komunikuje się z lewą bezprzewodowo.
 
+[Domyślna mapa klawiszy i szybki start](#domyślna-mapa-klawiszy)
+
 ## Wybór oprogramowania
 
 Jeśli nie wiesz, jaki masz kontroler, szybko naciśnij dwukrotnie RESET i otwórz plik `INFO_UF2.TXT` na dysku rozruchowym.
@@ -36,9 +38,28 @@ Jeśli po wgraniu nadal wyświetla się zapisana mapa, wybierz **Restore Stock S
 
 ## Domyślna mapa klawiszy
 
-Obie wersje mają cztery warstwy. Klawisze pokazano od lewej do prawej z perspektywy użytkownika. `—` przekazuje naciśnięcie do następnej aktywnej warstwy poniżej.
+### Szybki start
+
+| Co chcesz zrobić | Jak to zrobić |
+| --- | --- |
+| Przesunąć kursor | Przytrzymaj **Space** prawym kciukiem i użyj klawiszy strzałek na prawej połowie klawiatury. |
+| Wpisać cyfry lub symbole | Przytrzymaj **Backspace** lewym kciukiem i użyj odpowiednich klawiszy na warstwie Symbols. |
+| Przełączyć urządzenie Bluetooth | Przytrzymaj jednocześnie **Backspace** lewym kciukiem i **Space** prawym, a następnie naciśnij jeden z klawiszy **BT 1–4** w górnym rzędzie lewej połowy. |
+
+Napis na środku klawisza oznacza działanie po krótkim naciśnięciu, a mniejszy napis na dole oznacza działanie po przytrzymaniu. `▽` na schemacie i `—` w tabeli oznaczają działanie z najbliższej niższej aktywnej warstwy. Niebieskie klawisze wskazują, które klawisze trzeba przytrzymać, aby włączyć warstwę.
+
+[Otwórz interaktywną mapę klawiszy](https://customkeymap.com/?load=https%3A%2F%2Fraw.githubusercontent.com%2FPandaKBLab%2Fforager-zmk-config%2Fmain%2Fboards%2Fshields%2Fforager%2Fforager.keymap&view=single&layer=0)
+
+Obie wersje mają cztery warstwy. Klawisze pokazano od lewej do prawej z perspektywy użytkownika.
 
 ### 0 · Base (QWERTY)
+
+Domyślna warstwa do zwykłego pisania.
+
+![Base (QWERTY)](../keymap/base.svg)
+
+<details>
+<summary>Rozmieszczenie klawiszy w formie tekstowej</summary>
 
 | Rząd | Lewa połówka | Prawa połówka |
 | --- | --- | --- |
@@ -47,7 +68,16 @@ Obie wersje mają cztery warstwy. Klawisze pokazano od lewej do prawej z perspek
 | Dolny | <kbd>Z</kbd> <kbd>X</kbd> <kbd>C</kbd> <kbd>V</kbd> <kbd>B</kbd> | <kbd>N</kbd> <kbd>M</kbd> <kbd>,</kbd> <kbd>.</kbd> <kbd>/</kbd> |
 | Pod kciuki | <kbd>Backspace / SYM</kbd> <kbd>Shift</kbd> | <kbd>Shift</kbd> <kbd>Space / NAV</kbd> |
 
+</details>
+
 ### 1 · Navigation (nawigacja)
+
+Przytrzymaj **Space** prawym kciukiem.
+
+![Navigation (nawigacja)](../keymap/navigation.svg)
+
+<details>
+<summary>Rozmieszczenie klawiszy w formie tekstowej</summary>
 
 | Rząd | Lewa połówka | Prawa połówka |
 | --- | --- | --- |
@@ -56,7 +86,16 @@ Obie wersje mają cztery warstwy. Klawisze pokazano od lewej do prawej z perspek
 | Dolny | — — — — — | — <kbd>Home</kbd> <kbd>End</kbd> <kbd>Ctrl+Space</kbd> <kbd>Ctrl+Space</kbd> |
 | Pod kciuki | <kbd>SYM</kbd> <kbd>Shift</kbd> | — — |
 
+</details>
+
 ### 2 · Symbols (symbole)
+
+Przytrzymaj **Backspace** lewym kciukiem.
+
+![Symbols (symbole)](../keymap/symbols.svg)
+
+<details>
+<summary>Rozmieszczenie klawiszy w formie tekstowej</summary>
 
 | Rząd | Lewa połówka | Prawa połówka |
 | --- | --- | --- |
@@ -65,7 +104,16 @@ Obie wersje mają cztery warstwy. Klawisze pokazano od lewej do prawej z perspek
 | Dolny | — — — — — | — — — — <kbd>Enter</kbd> |
 | Pod kciuki | — — | <kbd>Shift</kbd> <kbd>NAV</kbd> |
 
+</details>
+
 ### 3 · Adjust (ustawienia)
+
+Przytrzymaj jednocześnie **Backspace** lewym kciukiem i **Space** prawym.
+
+![Adjust (ustawienia)](../keymap/adjust.svg)
+
+<details>
+<summary>Rozmieszczenie klawiszy w formie tekstowej</summary>
 
 | Rząd | Lewa połówka | Prawa połówka |
 | --- | --- | --- |
@@ -74,16 +122,15 @@ Obie wersje mają cztery warstwy. Klawisze pokazano od lewej do prawej z perspek
 | Dolny | <kbd>Bootloader</kbd> — — — — | — — — — <kbd>Bootloader</kbd> |
 | Pod kciuki | — — | — — |
 
+</details>
+
 GUI to klawisz Windows w systemie Windows lub Command (⌘) w macOS. BT 1–4 to profile Bluetooth. Clear BT usuwa zapisane parowania.
 
 ## Klawisze kciukowe i skróty
 
-- Krótkie naciśnięcie Backspace pod lewym kciukiem wysyła Backspace. Przytrzymanie włącza warstwę Symbols.
-- Krótkie naciśnięcie Space pod prawym kciukiem wstawia spację. Przytrzymanie włącza warstwę Navigation.
-- Przytrzymaj jednocześnie Backspace i Space, by włączyć Adjust. Górny rząd po lewej wybiera profil Bluetooth 1–4 lub usuwa wszystkie parowania z hostami.
 - Przytrzymaj Shift i naciśnij krótko Backspace, by wysłać Alt + Backspace (Option + Backspace w systemie macOS).
 - W warstwie Symbols krótkie naciśnięcie klawisza z parą znaków wprowadza pierwszy znak, a przytrzymanie wprowadza znak z Shift. W tabeli podano znaki układu amerykańskiego. Modyfikatory jednokrotne działają na następny klawisz.
-- Domyślna mapa nie zawiera kombinacji pozycyjnych ZMK Combo. Warstwę Adjust włącza przytrzymanie obu klawiszy warstw.
+- Warstwa Adjust jest aktywna, gdy jednocześnie aktywne są Navigation i Symbols.
 
 ## Kod źródłowy i kompilacja
 
