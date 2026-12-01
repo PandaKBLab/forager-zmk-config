@@ -46,29 +46,24 @@ If your saved layout still appears after flashing, select **Restore Stock Settin
 | Type numbers or symbols | Hold the left thumb **Backspace** key, then use the Symbols layer. |
 | Switch Bluetooth devices | Hold **Backspace + Space** together, then press **BT 1–4** on the left half’s top row. |
 
-On each key, the center label shows what a tap does and the smaller bottom label shows what a hold does. `▽` on a diagram and `—` in a table both mean the key falls through to the next active layer below. Blue keys show which keys to keep held for that layer.
+Both builds provide eight layers. Layers 0–3 use the original Forager defaults, with Colemak-DH as the base layout.
+
+[0 · Base](#layer-0) · [1 · Navigation](#layer-1) · [2 · Symbols](#layer-2) · [3 · Adjust](#layer-3) · [4–7](#reserved-layers) · [Combos](#combos) · [Macros](#macros)
+
+The center of each key shows the tap action and the smaller text below shows the hold action. `▽` passes through to the next active layer below. Blue highlights show which keys to keep held.
 
 [Explore the interactive keymap](https://customkeymap.com/?load=https%3A%2F%2Fraw.githubusercontent.com%2FPandaKBLab%2Fforager-zmk-config%2Fsuper-nrf52840%2Fboards%2Fshields%2Fforager%2Fforager.keymap&view=single&layer=0)
+Use the layer tabs in the interactive viewer to show one populated layer at a time.
 
-Both builds have four layers. Tables show the keys from left to right as viewed while typing.
+<a name="layer-0"></a>
 
-### 0 · Base (QWERTY)
+### 0 · Base (Colemak-DH)
 
 This is the layer you type on by default.
 
-![Base (QWERTY)](docs/keymap/base.svg)
+![Base (Colemak-DH)](docs/keymap/base.svg)
 
-<details>
-<summary>View key positions as text</summary>
-
-| Row | Left half | Right half |
-| --- | --- | --- |
-| Top | <kbd>Q</kbd> <kbd>W</kbd> <kbd>E</kbd> <kbd>R</kbd> <kbd>T</kbd> | <kbd>Y</kbd> <kbd>U</kbd> <kbd>I</kbd> <kbd>O</kbd> <kbd>P</kbd> |
-| Home | <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> <kbd>F</kbd> <kbd>G</kbd> | <kbd>H</kbd> <kbd>J</kbd> <kbd>K</kbd> <kbd>L</kbd> <kbd>;</kbd> |
-| Bottom | <kbd>Z</kbd> <kbd>X</kbd> <kbd>C</kbd> <kbd>V</kbd> <kbd>B</kbd> | <kbd>N</kbd> <kbd>M</kbd> <kbd>,</kbd> <kbd>.</kbd> <kbd>/</kbd> |
-| Thumbs | <kbd>Backspace / SYM</kbd> <kbd>Shift</kbd> | <kbd>Shift</kbd> <kbd>Space / NAV</kbd> |
-
-</details>
+<a name="layer-1"></a>
 
 ### 1 · Navigation
 
@@ -76,17 +71,7 @@ Hold the right thumb **Space** key.
 
 ![Navigation](docs/keymap/navigation.svg)
 
-<details>
-<summary>View key positions as text</summary>
-
-| Row | Left half | Right half |
-| --- | --- | --- |
-| Top | — — — — — | <kbd>PgUp</kbd> <kbd>Ctrl+PgUp</kbd> <kbd>↑</kbd> <kbd>Ctrl+PgDn</kbd> <kbd>Delete</kbd> |
-| Home | — <kbd>Ctrl</kbd> <kbd>Alt</kbd> <kbd>GUI</kbd> — | <kbd>PgDn</kbd> <kbd>←</kbd> <kbd>↓</kbd> <kbd>→</kbd> <kbd>&#92;</kbd> |
-| Bottom | — — — — — | — <kbd>Home</kbd> <kbd>End</kbd> <kbd>Ctrl+Space</kbd> <kbd>Ctrl+Space</kbd> |
-| Thumbs | <kbd>SYM</kbd> <kbd>Shift</kbd> | — — |
-
-</details>
+<a name="layer-2"></a>
 
 ### 2 · Symbols
 
@@ -94,17 +79,7 @@ Hold the left thumb **Backspace** key.
 
 ![Symbols](docs/keymap/symbols.svg)
 
-<details>
-<summary>View key positions as text</summary>
-
-| Row | Left half | Right half |
-| --- | --- | --- |
-| Top | <kbd>1 / !</kbd> <kbd>2 / @</kbd> <kbd>3 / #</kbd> <kbd>4 / $</kbd> <kbd>5 / %</kbd> | <kbd>6 / ^</kbd> <kbd>7 / &amp;</kbd> <kbd>8 / &#42;</kbd> <kbd>9 / (</kbd> <kbd>0 / )</kbd> |
-| Home | <kbd>&#96; / ~</kbd> <kbd>Sticky Ctrl</kbd> <kbd>Sticky Alt</kbd> <kbd>Sticky GUI</kbd> <kbd>Sticky Ctrl+Alt</kbd> | <kbd>&#92; / &#124;</kbd> <kbd>- / &#95;</kbd> <kbd>= / +</kbd> <kbd>&#91; / {</kbd> <kbd>&#93; / }</kbd> |
-| Bottom | — — — — — | — — — — <kbd>Enter</kbd> |
-| Thumbs | — — | <kbd>Shift</kbd> <kbd>NAV</kbd> |
-
-</details>
+<a name="layer-3"></a>
 
 ### 3 · Adjust
 
@@ -112,27 +87,33 @@ Hold the left thumb **Backspace** and right thumb **Space** keys together.
 
 ![Adjust](docs/keymap/adjust.svg)
 
-<details>
-<summary>View key positions as text</summary>
-
-| Row | Left half | Right half |
-| --- | --- | --- |
-| Top | <kbd>BT 1</kbd> <kbd>BT 2</kbd> <kbd>BT 3</kbd> <kbd>BT 4</kbd> <kbd>Clear BT</kbd> | <kbd>Sleep</kbd> — — <kbd>Brightness −</kbd> <kbd>Brightness +</kbd> |
-| Home | — — — — — | — — — <kbd>Volume −</kbd> <kbd>Volume +</kbd> |
-| Bottom | <kbd>Bootloader</kbd> — — — — | — — — — <kbd>Bootloader</kbd> |
-| Thumbs | — — | — — |
-
-</details>
-
 GUI is Windows on Windows or Command (⌘) on macOS. BT 1–4 are Bluetooth profiles. Clear BT removes saved host pairings.
 
-## Thumb actions and shortcuts
+<a name="reserved-layers"></a>
 
+### 4–7 · Reserved
+
+Layers 4–7 are empty slots. Add a layer in ZMK Studio or DYA Studio, then assign its keys and a way to activate it.
+
+## Combos
+
+No dedicated combos are assigned in the default keymap. Holding the left thumb Backspace and right thumb Space together activates the Adjust conditional layer.
+
+## Macros
+
+No runtime macros are assigned in the default keymap.
+
+## Other key behaviors
+
+- **Home-row modifiers.** Tap the key to type its letter. Hold it while pressing a key on the opposite half to use the modifier shown below it.
+- **Smart Shift.** Tap either inner thumb key to shift the next key. Press Smart Shift while Shift is active to turn on Caps Word.
+- **Auto Shift.** Tap a paired key to type the main character. Hold it to type the alternate character shown below. The diagrams use US punctuation.
+- **Sticky modifiers.** Tap Sticky Ctrl, Alt, GUI or Ctrl+Alt in Symbols to apply that modifier to the next key.
 - Hold Shift and tap Backspace to send Alt + Backspace (Option + Backspace on macOS).
-- On Symbols, tap a paired key for the first character and hold for the shifted character. Symbol pairs are shown for a US keyboard layout. The sticky modifiers apply to the next key.
-- Adjust stays active while Navigation and Symbols are both active.
 
 ## Source and builds
+
+The default keymap follows the Forager layout published by carrefinho. [Forager ZMK keymap](https://github.com/carrefinho/forager-zmk-module/blob/3cafe6b7b26d7b538949e138fc00a148def4b2ed/boards/shields/forager/forager.keymap)
 
 The keymap and physical layout are in [`boards/shields/forager`](boards/shields/forager). The build matrix is in [`build.yaml`](build.yaml). Push changes to trigger GitHub Actions or start a build manually using **Run workflow**. The firmware uses the RGB LED status widget by [caksoylar](https://github.com/caksoylar/zmk-rgbled-widget).
 

@@ -46,29 +46,24 @@
 | Ввести цифры или символы | Удерживайте **Backspace** левым большим пальцем и нажимайте нужные клавиши на слое Symbols. |
 | Переключить Bluetooth-устройство | Одновременно удерживайте **Backspace** левым большим пальцем и **Space** правым, затем нажмите одну из клавиш **BT 1–4** в верхнем ряду левой половины. |
 
-Подпись в центре клавиши показывает действие при коротком нажатии, а мелкая подпись снизу — действие при удержании. `▽` на схеме и `—` в таблице обозначают действие с ближайшего нижнего активного слоя. Голубым выделены клавиши, которые нужно удерживать, чтобы включить слой.
+В обеих сборках восемь слоёв. Слои 0–3 повторяют исходную раскладку Forager с базовым слоем Colemak-DH.
+
+[0 · Base](#layer-0) · [1 · Navigation](#layer-1) · [2 · Symbols](#layer-2) · [3 · Adjust](#layer-3) · [4–7](#reserved-layers) · [Combos](#combos) · [Macros](#macros)
+
+В центре клавиши указано действие короткого нажатия, а мелким текстом снизу — действие удержания. `▽` передаёт нажатие на следующий активный слой ниже. Голубым показаны клавиши, которые нужно удерживать.
 
 [Открыть интерактивную раскладку](https://customkeymap.com/?load=https%3A%2F%2Fraw.githubusercontent.com%2FPandaKBLab%2Fforager-zmk-config%2Fsuper-nrf52840%2Fboards%2Fshields%2Fforager%2Fforager.keymap&view=single&layer=0)
+В интерактивном просмотре можно открывать вкладки настроенных слоёв по одной.
 
-В обеих сборках четыре слоя. Клавиши показаны слева направо со стороны пользователя.
+<a name="layer-0"></a>
 
-### 0 · Base (QWERTY)
+### 0 · Base (Colemak-DH)
 
 Основной слой для обычного набора текста.
 
-![Base (QWERTY)](../keymap/base.svg)
+![Base (Colemak-DH)](../keymap/base.svg)
 
-<details>
-<summary>Расположение клавиш в текстовом виде</summary>
-
-| Ряд | Левая половина | Правая половина |
-| --- | --- | --- |
-| Верхний | <kbd>Q</kbd> <kbd>W</kbd> <kbd>E</kbd> <kbd>R</kbd> <kbd>T</kbd> | <kbd>Y</kbd> <kbd>U</kbd> <kbd>I</kbd> <kbd>O</kbd> <kbd>P</kbd> |
-| Средний | <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> <kbd>F</kbd> <kbd>G</kbd> | <kbd>H</kbd> <kbd>J</kbd> <kbd>K</kbd> <kbd>L</kbd> <kbd>;</kbd> |
-| Нижний | <kbd>Z</kbd> <kbd>X</kbd> <kbd>C</kbd> <kbd>V</kbd> <kbd>B</kbd> | <kbd>N</kbd> <kbd>M</kbd> <kbd>,</kbd> <kbd>.</kbd> <kbd>/</kbd> |
-| Под большие пальцы | <kbd>Backspace / SYM</kbd> <kbd>Shift</kbd> | <kbd>Shift</kbd> <kbd>Space / NAV</kbd> |
-
-</details>
+<a name="layer-1"></a>
 
 ### 1 · Navigation (навигация)
 
@@ -76,17 +71,7 @@
 
 ![Navigation (навигация)](../keymap/navigation.svg)
 
-<details>
-<summary>Расположение клавиш в текстовом виде</summary>
-
-| Ряд | Левая половина | Правая половина |
-| --- | --- | --- |
-| Верхний | — — — — — | <kbd>PgUp</kbd> <kbd>Ctrl+PgUp</kbd> <kbd>↑</kbd> <kbd>Ctrl+PgDn</kbd> <kbd>Delete</kbd> |
-| Средний | — <kbd>Ctrl</kbd> <kbd>Alt</kbd> <kbd>GUI</kbd> — | <kbd>PgDn</kbd> <kbd>←</kbd> <kbd>↓</kbd> <kbd>→</kbd> <kbd>&#92;</kbd> |
-| Нижний | — — — — — | — <kbd>Home</kbd> <kbd>End</kbd> <kbd>Ctrl+Space</kbd> <kbd>Ctrl+Space</kbd> |
-| Под большие пальцы | <kbd>SYM</kbd> <kbd>Shift</kbd> | — — |
-
-</details>
+<a name="layer-2"></a>
 
 ### 2 · Symbols (символы)
 
@@ -94,17 +79,7 @@
 
 ![Symbols (символы)](../keymap/symbols.svg)
 
-<details>
-<summary>Расположение клавиш в текстовом виде</summary>
-
-| Ряд | Левая половина | Правая половина |
-| --- | --- | --- |
-| Верхний | <kbd>1 / !</kbd> <kbd>2 / @</kbd> <kbd>3 / #</kbd> <kbd>4 / $</kbd> <kbd>5 / %</kbd> | <kbd>6 / ^</kbd> <kbd>7 / &amp;</kbd> <kbd>8 / &#42;</kbd> <kbd>9 / (</kbd> <kbd>0 / )</kbd> |
-| Средний | <kbd>&#96; / ~</kbd> <kbd>Sticky Ctrl</kbd> <kbd>Sticky Alt</kbd> <kbd>Sticky GUI</kbd> <kbd>Sticky Ctrl+Alt</kbd> | <kbd>&#92; / &#124;</kbd> <kbd>- / &#95;</kbd> <kbd>= / +</kbd> <kbd>&#91; / {</kbd> <kbd>&#93; / }</kbd> |
-| Нижний | — — — — — | — — — — <kbd>Enter</kbd> |
-| Под большие пальцы | — — | <kbd>Shift</kbd> <kbd>NAV</kbd> |
-
-</details>
+<a name="layer-3"></a>
 
 ### 3 · Adjust (настройки)
 
@@ -112,27 +87,33 @@
 
 ![Adjust (настройки)](../keymap/adjust.svg)
 
-<details>
-<summary>Расположение клавиш в текстовом виде</summary>
-
-| Ряд | Левая половина | Правая половина |
-| --- | --- | --- |
-| Верхний | <kbd>BT 1</kbd> <kbd>BT 2</kbd> <kbd>BT 3</kbd> <kbd>BT 4</kbd> <kbd>Clear BT</kbd> | <kbd>Sleep</kbd> — — <kbd>Brightness −</kbd> <kbd>Brightness +</kbd> |
-| Средний | — — — — — | — — — <kbd>Volume −</kbd> <kbd>Volume +</kbd> |
-| Нижний | <kbd>Bootloader</kbd> — — — — | — — — — <kbd>Bootloader</kbd> |
-| Под большие пальцы | — — | — — |
-
-</details>
-
 GUI — клавиша Windows в Windows и Command (⌘) в macOS. BT 1–4 — профили Bluetooth. Clear BT удаляет сохранённые сопряжения.
 
-## Клавиши под большие пальцы и сочетания
+<a name="reserved-layers"></a>
 
+### 4–7 · Резервные слои
+
+Слои 4–7 свободны. Добавьте слой в ZMK Studio или DYA Studio, затем назначьте клавиши и способ его включения.
+
+## Combos
+
+В раскладке по умолчанию нет отдельных комбинаций ZMK. Чтобы включить условный слой Adjust, одновременно удерживайте Backspace левым большим пальцем и Space правым.
+
+## Macros
+
+В раскладке по умолчанию нет исполняемых макросов.
+
+## Другие функции клавиш
+
+- **Модификаторы домашнего ряда.** Короткое нажатие вводит букву. Удерживайте клавишу при нажатии клавиши на противоположной половине, чтобы применить модификатор, указанный внизу.
+- **Smart Shift.** Короткое нажатие любой внутренней клавиши под большой палец применяет Shift к следующей клавише. Нажатие Smart Shift при активном Shift включает Caps Word.
+- **Auto Shift.** Короткое нажатие вводит основной символ, а удержание вводит символ, показанный внизу. Знаки препинания на схемах соответствуют раскладке США.
+- **Одноразовые модификаторы.** На слое Symbols нажмите Sticky Ctrl, Alt, GUI или Ctrl+Alt, чтобы применить модификатор к следующей клавише.
 - Удерживайте Shift и коротко нажмите Backspace, чтобы отправить Alt + Backspace (Option + Backspace в macOS).
-- На слое Symbols клавиша с парой символов при коротком нажатии вводит первый символ, при удержании — символ с Shift. В таблице показаны символы для американской раскладки. Залипающие модификаторы действуют на следующую клавишу.
-- Слой Adjust активен, пока одновременно активны Navigation и Symbols.
 
 ## Исходный код и сборка
+
+Раскладка по умолчанию основана на оригинальной раскладке Forager, опубликованной carrefinho. [Forager ZMK keymap](https://github.com/carrefinho/forager-zmk-module/blob/3cafe6b7b26d7b538949e138fc00a148def4b2ed/boards/shields/forager/forager.keymap)
 
 Раскладка и физическая схема находятся в [`boards/shields/forager`](../../boards/shields/forager), а матрица сборки — в [`build.yaml`](../../build.yaml). Отправка изменений запускает GitHub Actions. Для ручного запуска выберите **Run workflow**. Прошивка использует виджет состояния RGB LED от [caksoylar](https://github.com/caksoylar/zmk-rgbled-widget).
 

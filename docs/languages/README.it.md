@@ -46,29 +46,24 @@ Se dopo l'installazione compare ancora la mappa salvata, seleziona **Restore Sto
 | Digitare numeri o simboli | Tieni premuto **Backspace** con il pollice sinistro e usa il livello dei simboli. |
 | Cambiare dispositivo Bluetooth | Tieni premuti **Backspace e la barra spaziatrice** insieme, quindi premi **BT 1–4** sulla riga superiore della metà sinistra. |
 
-L’etichetta al centro indica la pressione breve e quella piccola in basso la pressione prolungata. `▽` nell’immagine e `—` nella tabella indicano che il tasto usa la funzione del livello attivo sottostante più vicino. I tasti in azzurro indicano quali tasti tenere premuti per attivare il livello.
+Entrambe le versioni offrono otto livelli. I livelli 0–3 seguono l’assegnazione originale di Forager, con Colemak-DH come livello base.
+
+[0 · Base](#layer-0) · [1 · Navigation](#layer-1) · [2 · Symbols](#layer-2) · [3 · Adjust](#layer-3) · [4–7](#reserved-layers) · [Combos](#combos) · [Macros](#macros)
+
+Al centro del tasto è indicata l’azione di una pressione breve. Il testo più piccolo in basso indica l’azione di una pressione prolungata. `▽` passa al livello attivo immediatamente inferiore. I tasti in azzurro vanno tenuti premuti.
 
 [Esplora l’assegnazione interattiva](https://customkeymap.com/?load=https%3A%2F%2Fraw.githubusercontent.com%2FPandaKBLab%2Fforager-zmk-config%2Fsuper-nrf52840%2Fboards%2Fshields%2Fforager%2Fforager.keymap&view=single&layer=0)
+Le schede del visualizzatore interattivo mostrano un livello configurato alla volta.
 
-Entrambe le versioni hanno quattro livelli. Le tabelle mostrano i tasti da sinistra a destra dal punto di vista di chi digita.
+<a name="layer-0"></a>
 
-### 0 · Base (QWERTY)
+### 0 · Base (Colemak-DH)
 
 Questo è il livello predefinito per la digitazione.
 
-![Base (QWERTY)](../keymap/base.svg)
+![Base (Colemak-DH)](../keymap/base.svg)
 
-<details>
-<summary>Visualizza le posizioni dei tasti in formato testo</summary>
-
-| Fila | Metà sinistra | Metà destra |
-| --- | --- | --- |
-| Superiore | <kbd>Q</kbd> <kbd>W</kbd> <kbd>E</kbd> <kbd>R</kbd> <kbd>T</kbd> | <kbd>Y</kbd> <kbd>U</kbd> <kbd>I</kbd> <kbd>O</kbd> <kbd>P</kbd> |
-| Centrale | <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> <kbd>F</kbd> <kbd>G</kbd> | <kbd>H</kbd> <kbd>J</kbd> <kbd>K</kbd> <kbd>L</kbd> <kbd>;</kbd> |
-| Inferiore | <kbd>Z</kbd> <kbd>X</kbd> <kbd>C</kbd> <kbd>V</kbd> <kbd>B</kbd> | <kbd>N</kbd> <kbd>M</kbd> <kbd>,</kbd> <kbd>.</kbd> <kbd>/</kbd> |
-| Pollici | <kbd>Backspace / SYM</kbd> <kbd>Shift</kbd> | <kbd>Shift</kbd> <kbd>Space / NAV</kbd> |
-
-</details>
+<a name="layer-1"></a>
 
 ### 1 · Navigazione
 
@@ -76,17 +71,7 @@ Tieni premuta la **barra spaziatrice (Space)** con il pollice destro.
 
 ![Navigazione](../keymap/navigation.svg)
 
-<details>
-<summary>Visualizza le posizioni dei tasti in formato testo</summary>
-
-| Fila | Metà sinistra | Metà destra |
-| --- | --- | --- |
-| Superiore | — — — — — | <kbd>PgUp</kbd> <kbd>Ctrl+PgUp</kbd> <kbd>↑</kbd> <kbd>Ctrl+PgDn</kbd> <kbd>Delete</kbd> |
-| Centrale | — <kbd>Ctrl</kbd> <kbd>Alt</kbd> <kbd>GUI</kbd> — | <kbd>PgDn</kbd> <kbd>←</kbd> <kbd>↓</kbd> <kbd>→</kbd> <kbd>&#92;</kbd> |
-| Inferiore | — — — — — | — <kbd>Home</kbd> <kbd>End</kbd> <kbd>Ctrl+Space</kbd> <kbd>Ctrl+Space</kbd> |
-| Pollici | <kbd>SYM</kbd> <kbd>Shift</kbd> | — — |
-
-</details>
+<a name="layer-2"></a>
 
 ### 2 · Simboli
 
@@ -94,17 +79,7 @@ Tieni premuto **Backspace** con il pollice sinistro.
 
 ![Simboli](../keymap/symbols.svg)
 
-<details>
-<summary>Visualizza le posizioni dei tasti in formato testo</summary>
-
-| Fila | Metà sinistra | Metà destra |
-| --- | --- | --- |
-| Superiore | <kbd>1 / !</kbd> <kbd>2 / @</kbd> <kbd>3 / #</kbd> <kbd>4 / $</kbd> <kbd>5 / %</kbd> | <kbd>6 / ^</kbd> <kbd>7 / &amp;</kbd> <kbd>8 / &#42;</kbd> <kbd>9 / (</kbd> <kbd>0 / )</kbd> |
-| Centrale | <kbd>&#96; / ~</kbd> <kbd>Sticky Ctrl</kbd> <kbd>Sticky Alt</kbd> <kbd>Sticky GUI</kbd> <kbd>Sticky Ctrl+Alt</kbd> | <kbd>&#92; / &#124;</kbd> <kbd>- / &#95;</kbd> <kbd>= / +</kbd> <kbd>&#91; / {</kbd> <kbd>&#93; / }</kbd> |
-| Inferiore | — — — — — | — — — — <kbd>Enter</kbd> |
-| Pollici | — — | <kbd>Shift</kbd> <kbd>NAV</kbd> |
-
-</details>
+<a name="layer-3"></a>
 
 ### 3 · Regolazioni
 
@@ -112,27 +87,33 @@ Tieni premuti contemporaneamente **Backspace** con il pollice sinistro e la **ba
 
 ![Regolazioni](../keymap/adjust.svg)
 
-<details>
-<summary>Visualizza le posizioni dei tasti in formato testo</summary>
-
-| Fila | Metà sinistra | Metà destra |
-| --- | --- | --- |
-| Superiore | <kbd>BT 1</kbd> <kbd>BT 2</kbd> <kbd>BT 3</kbd> <kbd>BT 4</kbd> <kbd>Clear BT</kbd> | <kbd>Sleep</kbd> — — <kbd>Brightness −</kbd> <kbd>Brightness +</kbd> |
-| Centrale | — — — — — | — — — <kbd>Volume −</kbd> <kbd>Volume +</kbd> |
-| Inferiore | <kbd>Bootloader</kbd> — — — — | — — — — <kbd>Bootloader</kbd> |
-| Pollici | — — | — — |
-
-</details>
-
 GUI corrisponde al tasto Windows su Windows e a Comando (⌘) su macOS. BT 1–4 sono i profili Bluetooth. Clear BT cancella gli abbinamenti salvati.
 
-## Tasti dei pollici e scorciatoie
+<a name="reserved-layers"></a>
 
+### 4–7 · Livelli riservati
+
+I livelli 4–7 sono vuoti. Aggiungi un livello in ZMK Studio o DYA Studio e configura i tasti e il modo in cui si attiva.
+
+## Combos
+
+L’assegnazione predefinita non contiene combinazioni ZMK dedicate. Tieni premuti insieme Backspace con il pollice sinistro e Spazio con quello destro per attivare il livello condizionale Adjust.
+
+## Macros
+
+L’assegnazione predefinita non contiene macro di esecuzione.
+
+## Altre funzioni dei tasti
+
+- **Modificatori della riga di riposo.** Premi brevemente per digitare la lettera. Tieni premuto il tasto mentre premi un tasto della metà opposta per usare il modificatore indicato in basso.
+- **Smart Shift.** Premi brevemente uno dei tasti interni del pollice per applicare Maiusc al tasto successivo. Premi Smart Shift con Maiusc attivo per attivare Caps Word.
+- **Auto Shift.** Premi brevemente per il carattere principale. Tieni premuto per il carattere mostrato in basso. I segni di punteggiatura nei diagrammi seguono la disposizione statunitense.
+- **Modificatori monouso.** In Symbols, premi Sticky Ctrl, Alt, GUI o Ctrl+Alt per applicarlo al tasto successivo.
 - Tieni premuto Maiusc e premi brevemente Backspace per inviare Alt + Backspace (Opzione + Backspace su macOS).
-- Sul livello Simboli, premi brevemente un tasto con due caratteri per inserire il primo o tienilo premuto per inserire il carattere con Maiusc. I modificatori monouso si applicano al tasto successivo. Le coppie di caratteri sono mostrate per la disposizione statunitense.
-- Adjust rimane attivo finché Navigation e Symbols sono attivi contemporaneamente.
 
 ## Codice sorgente e compilazioni
+
+L’assegnazione predefinita segue il layout originale di Forager pubblicato da carrefinho. [Forager ZMK keymap](https://github.com/carrefinho/forager-zmk-module/blob/3cafe6b7b26d7b538949e138fc00a148def4b2ed/boards/shields/forager/forager.keymap)
 
 L’assegnazione dei tasti e il layout fisico si trovano in [`boards/shields/forager`](../../boards/shields/forager). La matrice di compilazione si trova in [`build.yaml`](../../build.yaml). Esegui il push delle modifiche per attivare GitHub Actions o avvia una compilazione manualmente con Run workflow. La tastiera usa l’indicatore di stato a LED RGB di [caksoylar](https://github.com/caksoylar/zmk-rgbled-widget).
 
