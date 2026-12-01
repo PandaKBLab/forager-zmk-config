@@ -46,29 +46,24 @@ Jeśli po wgraniu nadal wyświetla się zapisana mapa, wybierz **Restore Stock S
 | Wpisać cyfry lub symbole | Przytrzymaj **Backspace** lewym kciukiem i użyj odpowiednich klawiszy na warstwie Symbols. |
 | Przełączyć urządzenie Bluetooth | Przytrzymaj jednocześnie **Backspace** lewym kciukiem i **Space** prawym, a następnie naciśnij jeden z klawiszy **BT 1–4** w górnym rzędzie lewej połowy. |
 
-Napis na środku klawisza oznacza działanie po krótkim naciśnięciu, a mniejszy napis na dole oznacza działanie po przytrzymaniu. `▽` na schemacie i `—` w tabeli oznaczają działanie z najbliższej niższej aktywnej warstwy. Niebieskie klawisze wskazują, które klawisze trzeba przytrzymać, aby włączyć warstwę.
+Obie wersje udostępniają osiem warstw. Warstwy 0–3 korzystają z pierwotnej mapy Forager, z Colemak-DH jako warstwą bazową.
+
+[0 · Base](#layer-0) · [1 · Navigation](#layer-1) · [2 · Symbols](#layer-2) · [3 · Adjust](#layer-3) · [4–7](#reserved-layers) · [Combos](#combos) · [Macros](#macros)
+
+Środek klawisza pokazuje działanie krótkiego naciśnięcia, a mniejszy napis na dole — przytrzymania. `▽` przekazuje naciśnięcie do następnej aktywnej warstwy poniżej. Niebieskie klawisze należy przytrzymywać.
 
 [Otwórz interaktywną mapę klawiszy](https://customkeymap.com/?load=https%3A%2F%2Fraw.githubusercontent.com%2FPandaKBLab%2Fforager-zmk-config%2Fmain%2Fboards%2Fshields%2Fforager%2Fforager.keymap&view=single&layer=0)
+Zakładki w interaktywnym podglądzie wyświetlają pojedyncze skonfigurowane warstwy.
 
-Obie wersje mają cztery warstwy. Klawisze pokazano od lewej do prawej z perspektywy użytkownika.
+<a name="layer-0"></a>
 
-### 0 · Base (QWERTY)
+### 0 · Base (Colemak-DH)
 
 Domyślna warstwa do zwykłego pisania.
 
-![Base (QWERTY)](../keymap/base.svg)
+![Base (Colemak-DH)](../keymap/base.svg)
 
-<details>
-<summary>Rozmieszczenie klawiszy w formie tekstowej</summary>
-
-| Rząd | Lewa połówka | Prawa połówka |
-| --- | --- | --- |
-| Górny | <kbd>Q</kbd> <kbd>W</kbd> <kbd>E</kbd> <kbd>R</kbd> <kbd>T</kbd> | <kbd>Y</kbd> <kbd>U</kbd> <kbd>I</kbd> <kbd>O</kbd> <kbd>P</kbd> |
-| Środkowy | <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> <kbd>F</kbd> <kbd>G</kbd> | <kbd>H</kbd> <kbd>J</kbd> <kbd>K</kbd> <kbd>L</kbd> <kbd>;</kbd> |
-| Dolny | <kbd>Z</kbd> <kbd>X</kbd> <kbd>C</kbd> <kbd>V</kbd> <kbd>B</kbd> | <kbd>N</kbd> <kbd>M</kbd> <kbd>,</kbd> <kbd>.</kbd> <kbd>/</kbd> |
-| Pod kciuki | <kbd>Backspace / SYM</kbd> <kbd>Shift</kbd> | <kbd>Shift</kbd> <kbd>Space / NAV</kbd> |
-
-</details>
+<a name="layer-1"></a>
 
 ### 1 · Navigation (nawigacja)
 
@@ -76,17 +71,7 @@ Przytrzymaj **Space** prawym kciukiem.
 
 ![Navigation (nawigacja)](../keymap/navigation.svg)
 
-<details>
-<summary>Rozmieszczenie klawiszy w formie tekstowej</summary>
-
-| Rząd | Lewa połówka | Prawa połówka |
-| --- | --- | --- |
-| Górny | — — — — — | <kbd>PgUp</kbd> <kbd>Ctrl+PgUp</kbd> <kbd>↑</kbd> <kbd>Ctrl+PgDn</kbd> <kbd>Delete</kbd> |
-| Środkowy | — <kbd>Ctrl</kbd> <kbd>Alt</kbd> <kbd>GUI</kbd> — | <kbd>PgDn</kbd> <kbd>←</kbd> <kbd>↓</kbd> <kbd>→</kbd> <kbd>&#92;</kbd> |
-| Dolny | — — — — — | — <kbd>Home</kbd> <kbd>End</kbd> <kbd>Ctrl+Space</kbd> <kbd>Ctrl+Space</kbd> |
-| Pod kciuki | <kbd>SYM</kbd> <kbd>Shift</kbd> | — — |
-
-</details>
+<a name="layer-2"></a>
 
 ### 2 · Symbols (symbole)
 
@@ -94,17 +79,7 @@ Przytrzymaj **Backspace** lewym kciukiem.
 
 ![Symbols (symbole)](../keymap/symbols.svg)
 
-<details>
-<summary>Rozmieszczenie klawiszy w formie tekstowej</summary>
-
-| Rząd | Lewa połówka | Prawa połówka |
-| --- | --- | --- |
-| Górny | <kbd>1 / !</kbd> <kbd>2 / @</kbd> <kbd>3 / #</kbd> <kbd>4 / $</kbd> <kbd>5 / %</kbd> | <kbd>6 / ^</kbd> <kbd>7 / &amp;</kbd> <kbd>8 / &#42;</kbd> <kbd>9 / (</kbd> <kbd>0 / )</kbd> |
-| Środkowy | <kbd>&#96; / ~</kbd> <kbd>Sticky Ctrl</kbd> <kbd>Sticky Alt</kbd> <kbd>Sticky GUI</kbd> <kbd>Sticky Ctrl+Alt</kbd> | <kbd>&#92; / &#124;</kbd> <kbd>- / &#95;</kbd> <kbd>= / +</kbd> <kbd>&#91; / {</kbd> <kbd>&#93; / }</kbd> |
-| Dolny | — — — — — | — — — — <kbd>Enter</kbd> |
-| Pod kciuki | — — | <kbd>Shift</kbd> <kbd>NAV</kbd> |
-
-</details>
+<a name="layer-3"></a>
 
 ### 3 · Adjust (ustawienia)
 
@@ -112,27 +87,33 @@ Przytrzymaj jednocześnie **Backspace** lewym kciukiem i **Space** prawym.
 
 ![Adjust (ustawienia)](../keymap/adjust.svg)
 
-<details>
-<summary>Rozmieszczenie klawiszy w formie tekstowej</summary>
-
-| Rząd | Lewa połówka | Prawa połówka |
-| --- | --- | --- |
-| Górny | <kbd>BT 1</kbd> <kbd>BT 2</kbd> <kbd>BT 3</kbd> <kbd>BT 4</kbd> <kbd>Clear BT</kbd> | <kbd>Sleep</kbd> — — <kbd>Brightness −</kbd> <kbd>Brightness +</kbd> |
-| Środkowy | — — — — — | — — — <kbd>Volume −</kbd> <kbd>Volume +</kbd> |
-| Dolny | <kbd>Bootloader</kbd> — — — — | — — — — <kbd>Bootloader</kbd> |
-| Pod kciuki | — — | — — |
-
-</details>
-
 GUI to klawisz Windows w systemie Windows lub Command (⌘) w macOS. BT 1–4 to profile Bluetooth. Clear BT usuwa zapisane parowania.
 
-## Klawisze kciukowe i skróty
+<a name="reserved-layers"></a>
 
+### 4–7 · Warstwy rezerwowe
+
+Warstwy 4–7 są puste. Dodaj warstwę w ZMK Studio lub DYA Studio, a potem przypisz klawisze i ustaw sposób jej aktywowania.
+
+## Combos
+
+Domyślna mapa nie zawiera osobnych kombinacji ZMK. Przytrzymaj jednocześnie Backspace lewym kciukiem i spację prawym, aby włączyć warstwę warunkową Adjust.
+
+## Macros
+
+Domyślna mapa nie zawiera makr uruchamianych klawiszem.
+
+## Inne funkcje klawiszy
+
+- **Modyfikatory w rzędzie spoczynkowym.** Krótkie naciśnięcie wpisuje literę. Przytrzymaj klawisz przy naciśnięciu klawisza z przeciwnej połowy, aby użyć modyfikatora widocznego na dole.
+- **Smart Shift.** Naciśnij krótko wewnętrzny klawisz kciukowy, aby zastosować Shift do następnego klawisza. Użyj Smart Shift przy aktywnym Shift, aby włączyć Caps Word.
+- **Auto Shift.** Krótkie naciśnięcie wpisuje znak główny. Przytrzymanie wpisuje znak widoczny na dole. Znaki interpunkcyjne na diagramach odpowiadają układowi amerykańskiemu.
+- **Modyfikatory jednorazowe.** W warstwie Symbols naciśnij Sticky Ctrl, Alt, GUI lub Ctrl+Alt, aby zastosować modyfikator do następnego klawisza.
 - Przytrzymaj Shift i naciśnij krótko Backspace, by wysłać Alt + Backspace (Option + Backspace w systemie macOS).
-- W warstwie Symbols krótkie naciśnięcie klawisza z parą znaków wprowadza pierwszy znak, a przytrzymanie wprowadza znak z Shift. W tabeli podano znaki układu amerykańskiego. Modyfikatory jednokrotne działają na następny klawisz.
-- Warstwa Adjust jest aktywna, gdy jednocześnie aktywne są Navigation i Symbols.
 
 ## Kod źródłowy i kompilacja
+
+Mapa domyślna jest oparta na oryginalnym układzie Forager opublikowanym przez carrefinho. [Forager ZMK keymap](https://github.com/carrefinho/forager-zmk-module/blob/3cafe6b7b26d7b538949e138fc00a148def4b2ed/boards/shields/forager/forager.keymap)
 
 Mapa klawiszy i układ fizyczny są w [`boards/shields/forager`](../../boards/shields/forager), a macierz kompilacji w [`build.yaml`](../../build.yaml). Wypchnięcie zmian uruchamia GitHub Actions. Kompilację można również uruchomić ręcznie przez **Run workflow**. Oprogramowanie używa widżetu stanu RGB LED autorstwa [caksoylar](https://github.com/caksoylar/zmk-rgbled-widget).
 

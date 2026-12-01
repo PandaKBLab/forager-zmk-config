@@ -46,29 +46,24 @@ USB データケーブルで左側を接続します。対応ブラウザーで 
 | 数字や記号を入力する | 左親指の **Backspace** を押したまま、Symbols レイヤーで目的のキーを押します。 |
 | Bluetooth 接続先を切り替える | 左親指の **Backspace** と右親指の **Space** を同時に押したまま、左半分の最上段にある **BT 1–4** のいずれかを押します。 |
 
-キー中央の表示は短押し、下部の小さな表示は長押しの動作です。図の `▽` と表の `—` は、その下にある有効なレイヤーのうち、最も近いレイヤーの動作を使うことを示します。水色は、そのレイヤーを使うために押し続けるキーを示します。
+どちらのビルドにも 8 レイヤーあります。レイヤー 0〜3 はオリジナルの Forager の既定配列に基づき、ベースは Colemak-DH です。
+
+[0 · Base](#layer-0) · [1 · Navigation](#layer-1) · [2 · Symbols](#layer-2) · [3 · Adjust](#layer-3) · [4–7](#reserved-layers) · [Combos](#combos) · [Macros](#macros)
+
+キー中央は短く押したとき、下部の小さな文字は長押ししたときの動作です。`▽` は下位の有効なレイヤーに入力を渡します。水色は押し続けるキーを示します。
 
 [インタラクティブなキーマップを見る](https://customkeymap.com/?load=https%3A%2F%2Fraw.githubusercontent.com%2FPandaKBLab%2Fforager-zmk-config%2Fmain%2Fboards%2Fshields%2Fforager%2Fforager.keymap&view=single&layer=0)
+インタラクティブビューアーのタブから、設定済みのレイヤーを一つずつ表示できます。
 
-両方のビルドに 4 つのレイヤーがあります。表はタイピング時の向きで左から右に並べています。
+<a name="layer-0"></a>
 
-### 0 · Base（QWERTY）
+### 0 · Base（Colemak-DH）
 
 通常の入力に使う既定のレイヤーです。
 
-![Base（QWERTY）](../keymap/base.svg)
+![Base（Colemak-DH）](../keymap/base.svg)
 
-<details>
-<summary>キーの配置をテキストで見る</summary>
-
-| 行 | 左側 | 右側 |
-| --- | --- | --- |
-| 上段 | <kbd>Q</kbd> <kbd>W</kbd> <kbd>E</kbd> <kbd>R</kbd> <kbd>T</kbd> | <kbd>Y</kbd> <kbd>U</kbd> <kbd>I</kbd> <kbd>O</kbd> <kbd>P</kbd> |
-| 中段 | <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> <kbd>F</kbd> <kbd>G</kbd> | <kbd>H</kbd> <kbd>J</kbd> <kbd>K</kbd> <kbd>L</kbd> <kbd>;</kbd> |
-| 下段 | <kbd>Z</kbd> <kbd>X</kbd> <kbd>C</kbd> <kbd>V</kbd> <kbd>B</kbd> | <kbd>N</kbd> <kbd>M</kbd> <kbd>,</kbd> <kbd>.</kbd> <kbd>/</kbd> |
-| 親指キー | <kbd>Backspace / SYM</kbd> <kbd>Shift</kbd> | <kbd>Shift</kbd> <kbd>Space / NAV</kbd> |
-
-</details>
+<a name="layer-1"></a>
 
 ### 1 · Navigation（ナビゲーション）
 
@@ -76,17 +71,7 @@ USB データケーブルで左側を接続します。対応ブラウザーで 
 
 ![Navigation（ナビゲーション）](../keymap/navigation.svg)
 
-<details>
-<summary>キーの配置をテキストで見る</summary>
-
-| 行 | 左側 | 右側 |
-| --- | --- | --- |
-| 上段 | — — — — — | <kbd>PgUp</kbd> <kbd>Ctrl+PgUp</kbd> <kbd>↑</kbd> <kbd>Ctrl+PgDn</kbd> <kbd>Delete</kbd> |
-| 中段 | — <kbd>Ctrl</kbd> <kbd>Alt</kbd> <kbd>GUI</kbd> — | <kbd>PgDn</kbd> <kbd>←</kbd> <kbd>↓</kbd> <kbd>→</kbd> <kbd>&#92;</kbd> |
-| 下段 | — — — — — | — <kbd>Home</kbd> <kbd>End</kbd> <kbd>Ctrl+Space</kbd> <kbd>Ctrl+Space</kbd> |
-| 親指キー | <kbd>SYM</kbd> <kbd>Shift</kbd> | — — |
-
-</details>
+<a name="layer-2"></a>
 
 ### 2 · Symbols（記号）
 
@@ -94,17 +79,7 @@ USB データケーブルで左側を接続します。対応ブラウザーで 
 
 ![Symbols（記号）](../keymap/symbols.svg)
 
-<details>
-<summary>キーの配置をテキストで見る</summary>
-
-| 行 | 左側 | 右側 |
-| --- | --- | --- |
-| 上段 | <kbd>1 / !</kbd> <kbd>2 / @</kbd> <kbd>3 / #</kbd> <kbd>4 / $</kbd> <kbd>5 / %</kbd> | <kbd>6 / ^</kbd> <kbd>7 / &amp;</kbd> <kbd>8 / &#42;</kbd> <kbd>9 / (</kbd> <kbd>0 / )</kbd> |
-| 中段 | <kbd>&#96; / ~</kbd> <kbd>Sticky Ctrl</kbd> <kbd>Sticky Alt</kbd> <kbd>Sticky GUI</kbd> <kbd>Sticky Ctrl+Alt</kbd> | <kbd>&#92; / &#124;</kbd> <kbd>- / &#95;</kbd> <kbd>= / +</kbd> <kbd>&#91; / {</kbd> <kbd>&#93; / }</kbd> |
-| 下段 | — — — — — | — — — — <kbd>Enter</kbd> |
-| 親指キー | — — | <kbd>Shift</kbd> <kbd>NAV</kbd> |
-
-</details>
+<a name="layer-3"></a>
 
 ### 3 · Adjust（設定）
 
@@ -112,27 +87,33 @@ USB データケーブルで左側を接続します。対応ブラウザーで 
 
 ![Adjust（設定）](../keymap/adjust.svg)
 
-<details>
-<summary>キーの配置をテキストで見る</summary>
-
-| 行 | 左側 | 右側 |
-| --- | --- | --- |
-| 上段 | <kbd>BT 1</kbd> <kbd>BT 2</kbd> <kbd>BT 3</kbd> <kbd>BT 4</kbd> <kbd>Clear BT</kbd> | <kbd>Sleep</kbd> — — <kbd>Brightness −</kbd> <kbd>Brightness +</kbd> |
-| 中段 | — — — — — | — — — <kbd>Volume −</kbd> <kbd>Volume +</kbd> |
-| 下段 | <kbd>Bootloader</kbd> — — — — | — — — — <kbd>Bootloader</kbd> |
-| 親指キー | — — | — — |
-
-</details>
-
 GUI は Windows では Windows キー、macOS では Command（⌘）キーです。BT 1〜4 は Bluetooth プロファイル、Clear BT は保存済みのペアリングを消去します。
 
-## 親指キーとショートカット
+<a name="reserved-layers"></a>
 
+### 4–7 · 予約レイヤー
+
+レイヤー 4〜7 は空きスロットです。ZMK Studio または DYA Studio でレイヤーを追加し、キーと切り替え方法を設定できます。
+
+## Combos
+
+既定のキーマップに専用の ZMK コンボはありません。左親指の Backspace と右親指の Space を同時に押し続けると、条件付きレイヤー Adjust が有効になります。
+
+## Macros
+
+既定のキーマップにランタイムマクロはありません。
+
+## その他のキー動作
+
+- **ホーム列の修飾キー。** 短く押すと文字を入力します。押し続けながら反対側のキーを押すと、キー下部に表示された修飾キーが働きます。
+- **Smart Shift。** 内側の親指キーをどちらか短く押すと、次のキーに Shift がかかります。Shift が有効な状態で Smart Shift を押すと Caps Word が有効になります。
+- **Auto Shift。** 文字が二つあるキーは短く押すと中央の文字、長押しすると下部の文字を入力します。図の記号は米国配列に基づきます。
+- **スティッキー修飾キー。** Symbols で Sticky Ctrl、Alt、GUI、または Ctrl+Alt を短く押すと、次のキーにその修飾キーがかかります。
 - Shift を押しながら Backspace を短く押すと Alt + Backspace（macOS では Option + Backspace）を送信します。
-- Symbols で文字が 2 つ表示されたキーは、短く押すと前の文字、押し続けると Shift 付きの文字を入力します。表は米国配列に基づきます。スティッキー修飾キーは次のキーに適用されます。
-- Navigation と Symbols の両方が有効な間、Adjust が有効になります。
 
 ## ソースコードとビルド
+
+既定のキー配列は、carrefinho が公開したオリジナルの Forager 配列に基づいています。 [Forager ZMK keymap](https://github.com/carrefinho/forager-zmk-module/blob/3cafe6b7b26d7b538949e138fc00a148def4b2ed/boards/shields/forager/forager.keymap)
 
 キーマップと物理レイアウトは [`boards/shields/forager`](../../boards/shields/forager)、ビルドマトリックスは [`build.yaml`](../../build.yaml) にあります。変更をプッシュすると GitHub Actions が実行されます。**Run workflow** での手動ビルドにも対応します。ファームウェアは [caksoylar](https://github.com/caksoylar/zmk-rgbled-widget) の RGB LED ステータスウィジェットを使用します。
 

@@ -46,29 +46,24 @@ Si la disposition enregistrée est toujours active après le flashage, choisisse
 | Saisir des chiffres ou des symboles | Maintenez **Retour arrière (Backspace)** avec le pouce gauche, puis utilisez la couche Symboles. |
 | Changer d’appareil Bluetooth | Maintenez **Retour arrière + Espace** ensemble, puis appuyez sur **BT 1–4** sur la rangée du haut de la moitié gauche. |
 
-L’inscription au centre correspond à un appui bref et la petite inscription en bas à un appui prolongé. `▽` sur une image et `—` dans un tableau indiquent que la touche reprend la fonction de la prochaine couche active en dessous. Les touches bleues indiquent celles à maintenir pour accéder à la couche.
+Les deux versions proposent huit couches. Les couches 0 à 3 suivent la disposition originale du Forager, avec Colemak-DH comme couche de base.
+
+[0 · Base](#layer-0) · [1 · Navigation](#layer-1) · [2 · Symbols](#layer-2) · [3 · Adjust](#layer-3) · [4–7](#reserved-layers) · [Combos](#combos) · [Macros](#macros)
+
+Le centre d’une touche indique l’action d’un appui bref. Le petit texte dessous indique l’action d’un appui prolongé. `▽` transmet l’appui à la prochaine couche active en dessous. Les touches à maintenir sont en bleu.
 
 [Explorer la disposition interactive](https://customkeymap.com/?load=https%3A%2F%2Fraw.githubusercontent.com%2FPandaKBLab%2Fforager-zmk-config%2Fmain%2Fboards%2Fshields%2Fforager%2Fforager.keymap&view=single&layer=0)
+Les onglets de la vue interactive affichent les couches configurées une par une.
 
-Les deux versions comportent quatre couches. Les tableaux présentent les touches de gauche à droite, dans le sens de la frappe.
+<a name="layer-0"></a>
 
-### 0 · Base (QWERTY)
+### 0 · Base (Colemak-DH)
 
 Cette couche est active par défaut pour la saisie.
 
-![Base (QWERTY)](../keymap/base.svg)
+![Base (Colemak-DH)](../keymap/base.svg)
 
-<details>
-<summary>Voir les positions des touches en texte</summary>
-
-| Rangée | Moitié gauche | Moitié droite |
-| --- | --- | --- |
-| Haute | <kbd>Q</kbd> <kbd>W</kbd> <kbd>E</kbd> <kbd>R</kbd> <kbd>T</kbd> | <kbd>Y</kbd> <kbd>U</kbd> <kbd>I</kbd> <kbd>O</kbd> <kbd>P</kbd> |
-| Centrale | <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> <kbd>F</kbd> <kbd>G</kbd> | <kbd>H</kbd> <kbd>J</kbd> <kbd>K</kbd> <kbd>L</kbd> <kbd>;</kbd> |
-| Basse | <kbd>Z</kbd> <kbd>X</kbd> <kbd>C</kbd> <kbd>V</kbd> <kbd>B</kbd> | <kbd>N</kbd> <kbd>M</kbd> <kbd>,</kbd> <kbd>.</kbd> <kbd>/</kbd> |
-| Pouces | <kbd>Backspace / SYM</kbd> <kbd>Shift</kbd> | <kbd>Shift</kbd> <kbd>Space / NAV</kbd> |
-
-</details>
+<a name="layer-1"></a>
 
 ### 1 · Navigation
 
@@ -76,17 +71,7 @@ Maintenez **Espace (Space)** avec le pouce droit.
 
 ![Navigation](../keymap/navigation.svg)
 
-<details>
-<summary>Voir les positions des touches en texte</summary>
-
-| Rangée | Moitié gauche | Moitié droite |
-| --- | --- | --- |
-| Haute | — — — — — | <kbd>PgUp</kbd> <kbd>Ctrl+PgUp</kbd> <kbd>↑</kbd> <kbd>Ctrl+PgDn</kbd> <kbd>Delete</kbd> |
-| Centrale | — <kbd>Ctrl</kbd> <kbd>Alt</kbd> <kbd>GUI</kbd> — | <kbd>PgDn</kbd> <kbd>←</kbd> <kbd>↓</kbd> <kbd>→</kbd> <kbd>&#92;</kbd> |
-| Basse | — — — — — | — <kbd>Home</kbd> <kbd>End</kbd> <kbd>Ctrl+Space</kbd> <kbd>Ctrl+Space</kbd> |
-| Pouces | <kbd>SYM</kbd> <kbd>Shift</kbd> | — — |
-
-</details>
+<a name="layer-2"></a>
 
 ### 2 · Symboles
 
@@ -94,17 +79,7 @@ Maintenez **Retour arrière (Backspace)** avec le pouce gauche.
 
 ![Symboles](../keymap/symbols.svg)
 
-<details>
-<summary>Voir les positions des touches en texte</summary>
-
-| Rangée | Moitié gauche | Moitié droite |
-| --- | --- | --- |
-| Haute | <kbd>1 / !</kbd> <kbd>2 / @</kbd> <kbd>3 / #</kbd> <kbd>4 / $</kbd> <kbd>5 / %</kbd> | <kbd>6 / ^</kbd> <kbd>7 / &amp;</kbd> <kbd>8 / &#42;</kbd> <kbd>9 / (</kbd> <kbd>0 / )</kbd> |
-| Centrale | <kbd>&#96; / ~</kbd> <kbd>Sticky Ctrl</kbd> <kbd>Sticky Alt</kbd> <kbd>Sticky GUI</kbd> <kbd>Sticky Ctrl+Alt</kbd> | <kbd>&#92; / &#124;</kbd> <kbd>- / &#95;</kbd> <kbd>= / +</kbd> <kbd>&#91; / {</kbd> <kbd>&#93; / }</kbd> |
-| Basse | — — — — — | — — — — <kbd>Enter</kbd> |
-| Pouces | — — | <kbd>Shift</kbd> <kbd>NAV</kbd> |
-
-</details>
+<a name="layer-3"></a>
 
 ### 3 · Réglages
 
@@ -112,27 +87,33 @@ Maintenez **Retour arrière (Backspace)** à gauche et **Espace (Space)** à dro
 
 ![Réglages](../keymap/adjust.svg)
 
-<details>
-<summary>Voir les positions des touches en texte</summary>
-
-| Rangée | Moitié gauche | Moitié droite |
-| --- | --- | --- |
-| Haute | <kbd>BT 1</kbd> <kbd>BT 2</kbd> <kbd>BT 3</kbd> <kbd>BT 4</kbd> <kbd>Clear BT</kbd> | <kbd>Sleep</kbd> — — <kbd>Brightness −</kbd> <kbd>Brightness +</kbd> |
-| Centrale | — — — — — | — — — <kbd>Volume −</kbd> <kbd>Volume +</kbd> |
-| Basse | <kbd>Bootloader</kbd> — — — — | — — — — <kbd>Bootloader</kbd> |
-| Pouces | — — | — — |
-
-</details>
-
 GUI correspond à la touche Windows sous Windows et à Commande (⌘) sous macOS. BT 1–4 désignent les profils Bluetooth. Clear BT efface les associations enregistrées.
 
-## Touches des pouces et raccourcis
+<a name="reserved-layers"></a>
 
+### 4–7 · Couches réservées
+
+Les couches 4 à 7 sont libres. Ajoutez une couche dans ZMK Studio ou DYA Studio, puis attribuez-lui des touches et un mode d’activation.
+
+## Combos
+
+La disposition par défaut ne comporte aucune combinaison ZMK dédiée. Maintenez ensemble Retour arrière du pouce gauche et Espace du pouce droit pour activer la couche conditionnelle Adjust.
+
+## Macros
+
+La disposition par défaut ne comporte aucune macro d’exécution.
+
+## Autres fonctions des touches
+
+- **Modificateurs de la rangée de repos.** Appuyez brièvement pour saisir la lettre. Maintenez la touche en appuyant sur une touche de la moitié opposée pour utiliser le modificateur indiqué en bas.
+- **Smart Shift.** Appuyez brièvement sur l’une des touches intérieures des pouces pour appliquer Maj à la touche suivante. Appuyez sur Smart Shift avec Maj déjà active pour activer Caps Word.
+- **Auto Shift.** Appuyez brièvement pour le caractère principal, ou maintenez pour le caractère indiqué en bas. La ponctuation des schémas suit la disposition américaine.
+- **Modificateurs à usage unique.** Dans Symbols, appuyez brièvement sur Sticky Ctrl, Alt, GUI ou Ctrl+Alt pour l’appliquer à la touche suivante.
 - Maintenez Maj et appuyez brièvement sur Retour arrière pour envoyer Alt + Retour arrière (Option + Retour arrière sous macOS).
-- Dans Symboles, appuyez brièvement sur une touche à deux caractères pour saisir le premier, ou maintenez-la pour saisir le caractère avec Maj. Les modificateurs à usage unique s’appliquent à la touche suivante. Les paires de caractères correspondent à la disposition américaine.
-- Adjust reste active tant que Navigation et Symbols sont actives en même temps.
 
 ## Code source et builds
+
+La disposition par défaut suit la disposition Forager d’origine publiée par carrefinho. [Forager ZMK keymap](https://github.com/carrefinho/forager-zmk-module/blob/3cafe6b7b26d7b538949e138fc00a148def4b2ed/boards/shields/forager/forager.keymap)
 
 La disposition des touches et leur implantation physique se trouvent dans [`boards/shields/forager`](../../boards/shields/forager). La matrice de build se trouve dans [`build.yaml`](../../build.yaml). Poussez vos modifications pour déclencher GitHub Actions ou lancez une compilation manuellement via Run workflow. Le clavier utilise l’indicateur d’état à LED RGB de [caksoylar](https://github.com/caksoylar/zmk-rgbled-widget).
 

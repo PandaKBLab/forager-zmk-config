@@ -46,29 +46,24 @@
 | 输入数字或符号 | 按住左拇指的 **退格（Backspace）**，再按 Symbols 层的对应按键。 |
 | 切换蓝牙设备 | 同时按住 **退格 + 空格**，再按左半上排的 **BT 1–4**。 |
 
-图中，键中央显示轻按功能，底部的小字显示长按功能。图中的 `▽` 和文字表中的 `—` 都表示沿用下面最近一个仍处于激活状态的层。浅蓝色标出进入该层时需要按住的键。
+两个分支均提供八层。第 0–3 层沿用原版 Forager 的默认键位，基础层采用 Colemak-DH。
+
+[0 · Base](#layer-0) · [1 · Navigation](#layer-1) · [2 · Symbols](#layer-2) · [3 · Adjust](#layer-3) · [4–7](#reserved-layers) · [Combos](#combos) · [Macros](#macros)
+
+键帽中央显示轻按功能，底部的小字显示长按功能。`▽` 表示沿用下方最近的激活层。浅蓝色标出需要持续按住的键。
 
 [交互查看键位](https://customkeymap.com/?load=https%3A%2F%2Fraw.githubusercontent.com%2FPandaKBLab%2Fforager-zmk-config%2Fmain%2Fboards%2Fshields%2Fforager%2Fforager.keymap&view=single&layer=0)
+交互页面的层标签可以逐层查看已经配置的键位。
 
-两个分支均有四层。键位按打字视角从左到右排列。
+<a name="layer-0"></a>
 
-### 0 · Base（QWERTY 基础层）
+### 0 · Base（Colemak-DH 基础层）
 
 日常打字使用的默认层。
 
-![Base（QWERTY 基础层）](../keymap/base.svg)
+![Base（Colemak-DH 基础层）](../keymap/base.svg)
 
-<details>
-<summary>查看文字键位表</summary>
-
-| 行 | 左半 | 右半 |
-| --- | --- | --- |
-| 上排 | <kbd>Q</kbd> <kbd>W</kbd> <kbd>E</kbd> <kbd>R</kbd> <kbd>T</kbd> | <kbd>Y</kbd> <kbd>U</kbd> <kbd>I</kbd> <kbd>O</kbd> <kbd>P</kbd> |
-| 中排 | <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> <kbd>F</kbd> <kbd>G</kbd> | <kbd>H</kbd> <kbd>J</kbd> <kbd>K</kbd> <kbd>L</kbd> <kbd>;</kbd> |
-| 下排 | <kbd>Z</kbd> <kbd>X</kbd> <kbd>C</kbd> <kbd>V</kbd> <kbd>B</kbd> | <kbd>N</kbd> <kbd>M</kbd> <kbd>,</kbd> <kbd>.</kbd> <kbd>/</kbd> |
-| 拇指键 | <kbd>Backspace / SYM</kbd> <kbd>Shift</kbd> | <kbd>Shift</kbd> <kbd>Space / NAV</kbd> |
-
-</details>
+<a name="layer-1"></a>
 
 ### 1 · Navigation（导航层）
 
@@ -76,17 +71,7 @@
 
 ![Navigation（导航层）](../keymap/navigation.svg)
 
-<details>
-<summary>查看文字键位表</summary>
-
-| 行 | 左半 | 右半 |
-| --- | --- | --- |
-| 上排 | — — — — — | <kbd>PgUp</kbd> <kbd>Ctrl+PgUp</kbd> <kbd>↑</kbd> <kbd>Ctrl+PgDn</kbd> <kbd>Delete</kbd> |
-| 中排 | — <kbd>Ctrl</kbd> <kbd>Alt</kbd> <kbd>GUI</kbd> — | <kbd>PgDn</kbd> <kbd>←</kbd> <kbd>↓</kbd> <kbd>→</kbd> <kbd>&#92;</kbd> |
-| 下排 | — — — — — | — <kbd>Home</kbd> <kbd>End</kbd> <kbd>Ctrl+Space</kbd> <kbd>Ctrl+Space</kbd> |
-| 拇指键 | <kbd>SYM</kbd> <kbd>Shift</kbd> | — — |
-
-</details>
+<a name="layer-2"></a>
 
 ### 2 · Symbols（符号层）
 
@@ -94,17 +79,7 @@
 
 ![Symbols（符号层）](../keymap/symbols.svg)
 
-<details>
-<summary>查看文字键位表</summary>
-
-| 行 | 左半 | 右半 |
-| --- | --- | --- |
-| 上排 | <kbd>1 / !</kbd> <kbd>2 / @</kbd> <kbd>3 / #</kbd> <kbd>4 / $</kbd> <kbd>5 / %</kbd> | <kbd>6 / ^</kbd> <kbd>7 / &amp;</kbd> <kbd>8 / &#42;</kbd> <kbd>9 / (</kbd> <kbd>0 / )</kbd> |
-| 中排 | <kbd>&#96; / ~</kbd> <kbd>Sticky Ctrl</kbd> <kbd>Sticky Alt</kbd> <kbd>Sticky GUI</kbd> <kbd>Sticky Ctrl+Alt</kbd> | <kbd>&#92; / &#124;</kbd> <kbd>- / &#95;</kbd> <kbd>= / +</kbd> <kbd>&#91; / {</kbd> <kbd>&#93; / }</kbd> |
-| 下排 | — — — — — | — — — — <kbd>Enter</kbd> |
-| 拇指键 | — — | <kbd>Shift</kbd> <kbd>NAV</kbd> |
-
-</details>
+<a name="layer-3"></a>
 
 ### 3 · Adjust（设置层）
 
@@ -112,27 +87,33 @@
 
 ![Adjust（设置层）](../keymap/adjust.svg)
 
-<details>
-<summary>查看文字键位表</summary>
-
-| 行 | 左半 | 右半 |
-| --- | --- | --- |
-| 上排 | <kbd>BT 1</kbd> <kbd>BT 2</kbd> <kbd>BT 3</kbd> <kbd>BT 4</kbd> <kbd>Clear BT</kbd> | <kbd>Sleep</kbd> — — <kbd>Brightness −</kbd> <kbd>Brightness +</kbd> |
-| 中排 | — — — — — | — — — <kbd>Volume −</kbd> <kbd>Volume +</kbd> |
-| 下排 | <kbd>Bootloader</kbd> — — — — | — — — — <kbd>Bootloader</kbd> |
-| 拇指键 | — — | — — |
-
-</details>
-
 GUI 在 Windows 上是 Windows 键，在 macOS 上是 Command（⌘）键。BT 1–4 是蓝牙配置，Clear BT 清除已保存的主机配对。
 
-## 拇指键与快捷操作
+<a name="reserved-layers"></a>
 
+### 4–7 · 自定义预留层
+
+第 4–7 层是空白预留层。在 ZMK Studio 或 DYA Studio 中添加层，再分配按键并设置进入方法。
+
+## Combos
+
+默认键位没有单独配置 ZMK Combos。同时按住左拇指的退格和右拇指的空格，会进入 Adjust 条件层。
+
+## Macros
+
+默认键位没有配置运行时宏。
+
+## 其他按键功能
+
+- **主行修饰键。** 轻按输出字母，按住并按另一半的键，就会使用键帽底部标出的修饰键。
+- **Smart Shift。** 轻按任一内侧拇指键，为下一键加 Shift。Shift 已激活时再按 Smart Shift，会开启 Caps Word。
+- **Auto Shift。** 带有两个字符的键，轻按输出主字符，长按输出底部标出的字符。图中的标点按美式键盘布局显示。
+- **黏滞修饰键。** 在 Symbols 层轻按 Sticky Ctrl、Alt、GUI 或 Ctrl+Alt，将对应修饰键用于下一键。
 - 按住 Shift 再轻按退格，发送 Alt + Backspace（macOS 上为 Option + Backspace）。
-- 在符号层，带两个字符的按键轻按输出第一个字符，按住输出加 Shift 后的字符。表中的字符按美式键盘布局显示。黏滞修饰键作用于下一键。
-- Adjust 是条件层。Navigation 和 Symbols 同时启用时，Adjust 生效。
 
 ## 源码与构建
+
+默认键位参考 carrefinho 发布的原版 Forager 键位。 [Forager ZMK keymap](https://github.com/carrefinho/forager-zmk-module/blob/3cafe6b7b26d7b538949e138fc00a148def4b2ed/boards/shields/forager/forager.keymap)
 
 键位和物理布局位于 [`boards/shields/forager`](../../boards/shields/forager)，构建矩阵位于 [`build.yaml`](../../build.yaml)。将改动推送到 GitHub 可自动触发 Actions，也可选择 **Run workflow** 手动构建。固件使用 [caksoylar](https://github.com/caksoylar/zmk-rgbled-widget) 的 RGB LED 状态指示组件。
 

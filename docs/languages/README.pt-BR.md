@@ -46,29 +46,24 @@ Se o mapa salvo continuar aparecendo após instalar o firmware, selecione **Rest
 | Digitar números ou símbolos | Mantenha **Backspace** pressionado com o polegar esquerdo e use a camada de símbolos. |
 | Trocar de dispositivo Bluetooth | Mantenha **Backspace + Espaço** pressionados ao mesmo tempo e pressione **BT 1–4** na fileira superior da metade esquerda. |
 
-A legenda central indica o toque breve e a legenda pequena na parte de baixo indica a ação ao manter a tecla pressionada. `▽` na imagem e `—` na tabela indicam que a tecla usa a função da próxima camada ativa abaixo. As teclas azuis indicam quais devem ficar pressionadas para acessar a camada.
+As duas versões oferecem oito camadas. As camadas 0–3 seguem o padrão original do Forager, com Colemak-DH como camada base.
+
+[0 · Base](#layer-0) · [1 · Navigation](#layer-1) · [2 · Symbols](#layer-2) · [3 · Adjust](#layer-3) · [4–7](#reserved-layers) · [Combos](#combos) · [Macros](#macros)
+
+O centro da tecla indica a ação de um toque. O texto pequeno embaixo indica a ação ao manter a tecla pressionada. `▽` passa o toque à próxima camada ativa abaixo. As teclas azuis devem ficar pressionadas.
 
 [Explorar o mapeamento interativo](https://customkeymap.com/?load=https%3A%2F%2Fraw.githubusercontent.com%2FPandaKBLab%2Fforager-zmk-config%2Fmain%2Fboards%2Fshields%2Fforager%2Fforager.keymap&view=single&layer=0)
+As abas da visualização interativa mostram uma camada configurada por vez.
 
-As duas versões têm quatro camadas. As tabelas mostram as teclas da esquerda para a direita, na posição de digitação.
+<a name="layer-0"></a>
 
-### 0 · Base (QWERTY)
+### 0 · Base (Colemak-DH)
 
 Esta é a camada padrão de digitação.
 
-![Base (QWERTY)](../keymap/base.svg)
+![Base (Colemak-DH)](../keymap/base.svg)
 
-<details>
-<summary>Ver as posições das teclas em texto</summary>
-
-| Fileira | Metade esquerda | Metade direita |
-| --- | --- | --- |
-| Superior | <kbd>Q</kbd> <kbd>W</kbd> <kbd>E</kbd> <kbd>R</kbd> <kbd>T</kbd> | <kbd>Y</kbd> <kbd>U</kbd> <kbd>I</kbd> <kbd>O</kbd> <kbd>P</kbd> |
-| Central | <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> <kbd>F</kbd> <kbd>G</kbd> | <kbd>H</kbd> <kbd>J</kbd> <kbd>K</kbd> <kbd>L</kbd> <kbd>;</kbd> |
-| Inferior | <kbd>Z</kbd> <kbd>X</kbd> <kbd>C</kbd> <kbd>V</kbd> <kbd>B</kbd> | <kbd>N</kbd> <kbd>M</kbd> <kbd>,</kbd> <kbd>.</kbd> <kbd>/</kbd> |
-| Polegares | <kbd>Backspace / SYM</kbd> <kbd>Shift</kbd> | <kbd>Shift</kbd> <kbd>Space / NAV</kbd> |
-
-</details>
+<a name="layer-1"></a>
 
 ### 1 · Navegação
 
@@ -76,17 +71,7 @@ Mantenha **Espaço (Space)** pressionado com o polegar direito.
 
 ![Navegação](../keymap/navigation.svg)
 
-<details>
-<summary>Ver as posições das teclas em texto</summary>
-
-| Fileira | Metade esquerda | Metade direita |
-| --- | --- | --- |
-| Superior | — — — — — | <kbd>PgUp</kbd> <kbd>Ctrl+PgUp</kbd> <kbd>↑</kbd> <kbd>Ctrl+PgDn</kbd> <kbd>Delete</kbd> |
-| Central | — <kbd>Ctrl</kbd> <kbd>Alt</kbd> <kbd>GUI</kbd> — | <kbd>PgDn</kbd> <kbd>←</kbd> <kbd>↓</kbd> <kbd>→</kbd> <kbd>&#92;</kbd> |
-| Inferior | — — — — — | — <kbd>Home</kbd> <kbd>End</kbd> <kbd>Ctrl+Space</kbd> <kbd>Ctrl+Space</kbd> |
-| Polegares | <kbd>SYM</kbd> <kbd>Shift</kbd> | — — |
-
-</details>
+<a name="layer-2"></a>
 
 ### 2 · Símbolos
 
@@ -94,17 +79,7 @@ Mantenha **Backspace** pressionado com o polegar esquerdo.
 
 ![Símbolos](../keymap/symbols.svg)
 
-<details>
-<summary>Ver as posições das teclas em texto</summary>
-
-| Fileira | Metade esquerda | Metade direita |
-| --- | --- | --- |
-| Superior | <kbd>1 / !</kbd> <kbd>2 / @</kbd> <kbd>3 / #</kbd> <kbd>4 / $</kbd> <kbd>5 / %</kbd> | <kbd>6 / ^</kbd> <kbd>7 / &amp;</kbd> <kbd>8 / &#42;</kbd> <kbd>9 / (</kbd> <kbd>0 / )</kbd> |
-| Central | <kbd>&#96; / ~</kbd> <kbd>Sticky Ctrl</kbd> <kbd>Sticky Alt</kbd> <kbd>Sticky GUI</kbd> <kbd>Sticky Ctrl+Alt</kbd> | <kbd>&#92; / &#124;</kbd> <kbd>- / &#95;</kbd> <kbd>= / +</kbd> <kbd>&#91; / {</kbd> <kbd>&#93; / }</kbd> |
-| Inferior | — — — — — | — — — — <kbd>Enter</kbd> |
-| Polegares | — — | <kbd>Shift</kbd> <kbd>NAV</kbd> |
-
-</details>
+<a name="layer-3"></a>
 
 ### 3 · Ajustes
 
@@ -112,27 +87,33 @@ Mantenha **Backspace** com o polegar esquerdo e **Espaço (Space)** com o direit
 
 ![Ajustes](../keymap/adjust.svg)
 
-<details>
-<summary>Ver as posições das teclas em texto</summary>
-
-| Fileira | Metade esquerda | Metade direita |
-| --- | --- | --- |
-| Superior | <kbd>BT 1</kbd> <kbd>BT 2</kbd> <kbd>BT 3</kbd> <kbd>BT 4</kbd> <kbd>Clear BT</kbd> | <kbd>Sleep</kbd> — — <kbd>Brightness −</kbd> <kbd>Brightness +</kbd> |
-| Central | — — — — — | — — — <kbd>Volume −</kbd> <kbd>Volume +</kbd> |
-| Inferior | <kbd>Bootloader</kbd> — — — — | — — — — <kbd>Bootloader</kbd> |
-| Polegares | — — | — — |
-
-</details>
-
 GUI é a tecla Windows no Windows e Command (⌘) no macOS. BT 1–4 são perfis Bluetooth. Clear BT limpa os pareamentos salvos.
 
-## Teclas dos polegares e atalhos
+<a name="reserved-layers"></a>
 
+### 4–7 · Camadas reservadas
+
+As camadas 4–7 estão vazias. Adicione uma camada no ZMK Studio ou DYA Studio, depois atribua as teclas e a forma de ativá-la.
+
+## Combos
+
+O mapeamento padrão não tem combinações ZMK dedicadas. Segure Backspace com o polegar esquerdo e Espaço com o direito ao mesmo tempo para ativar a camada condicional Adjust.
+
+## Macros
+
+O mapeamento padrão não tem macros de execução.
+
+## Outras funções das teclas
+
+- **Modificadores da fileira de repouso.** Toque para digitar a letra. Segure a tecla ao apertar uma tecla da metade oposta para usar o modificador indicado embaixo.
+- **Smart Shift.** Toque em uma das teclas internas de polegar para aplicar Shift à próxima tecla. Acione Smart Shift quando Shift já estiver ativo para ligar Caps Word.
+- **Auto Shift.** Toque para digitar o caractere principal. Segure para digitar o caractere indicado embaixo. Os sinais de pontuação dos diagramas seguem o padrão dos Estados Unidos.
+- **Modificadores de uso único.** Em Symbols, toque em Sticky Ctrl, Alt, GUI ou Ctrl+Alt para aplicar o modificador à próxima tecla.
 - Mantenha Shift pressionado e toque em Backspace para enviar Alt + Backspace (Option + Backspace no macOS).
-- Em Símbolos, toque em uma tecla com dois caracteres para inserir o primeiro ou mantenha-a pressionada para inserir o caractere com Shift. Os modificadores de uso único se aplicam à próxima tecla. Os pares de caracteres seguem o layout de teclado dos Estados Unidos.
-- Adjust fica ativa enquanto Navigation e Symbols estiverem ativas ao mesmo tempo.
 
 ## Código-fonte e compilações
+
+O mapeamento padrão segue o layout original do Forager publicado por carrefinho. [Forager ZMK keymap](https://github.com/carrefinho/forager-zmk-module/blob/3cafe6b7b26d7b538949e138fc00a148def4b2ed/boards/shields/forager/forager.keymap)
 
 O mapeamento das teclas e o layout físico estão em [`boards/shields/forager`](../../boards/shields/forager). A matriz de compilação está em [`build.yaml`](../../build.yaml). Envie as alterações para acionar o GitHub Actions ou inicie uma compilação manualmente com Run workflow. O teclado usa o indicador de status de LED RGB de [caksoylar](https://github.com/caksoylar/zmk-rgbled-widget).
 

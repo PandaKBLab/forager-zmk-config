@@ -46,29 +46,24 @@ Si la distribución guardada sigue apareciendo tras instalar el firmware, selecc
 | Escribir números o símbolos | Mantén pulsado **Retroceso (Backspace)** con el pulgar izquierdo y usa la capa de símbolos. |
 | Cambiar de dispositivo Bluetooth | Mantén pulsados **Retroceso y la barra espaciadora** a la vez y después pulsa **BT 1–4** en la fila superior de la mitad izquierda. |
 
-La etiqueta central indica la pulsación breve y la etiqueta pequeña inferior indica la pulsación prolongada. `▽` en la imagen y `—` en la tabla indican que se usa la función de la siguiente capa activa por debajo. Las teclas azules indican cuáles debes mantener pulsadas para activar la capa.
+Ambas versiones ofrecen ocho capas. Las capas 0–3 siguen la configuración original de Forager, con Colemak-DH como capa base.
+
+[0 · Base](#layer-0) · [1 · Navigation](#layer-1) · [2 · Symbols](#layer-2) · [3 · Adjust](#layer-3) · [4–7](#reserved-layers) · [Combos](#combos) · [Macros](#macros)
+
+El centro de la tecla indica qué hace al pulsarla brevemente. El texto pequeño de abajo indica qué hace al mantenerla pulsada. `▽` remite a la siguiente capa activa inferior. Las teclas azules se deben mantener pulsadas.
 
 [Explorar la asignación interactiva](https://customkeymap.com/?load=https%3A%2F%2Fraw.githubusercontent.com%2FPandaKBLab%2Fforager-zmk-config%2Fmain%2Fboards%2Fshields%2Fforager%2Fforager.keymap&view=single&layer=0)
+Las pestañas del visor interactivo permiten ver cada capa configurada por separado.
 
-Ambas versiones tienen cuatro capas. Las tablas muestran las teclas de izquierda a derecha desde la posición de escritura.
+<a name="layer-0"></a>
 
-### 0 · Base (QWERTY)
+### 0 · Base (Colemak-DH)
 
 Esta es la capa predeterminada para escribir.
 
-![Base (QWERTY)](../keymap/base.svg)
+![Base (Colemak-DH)](../keymap/base.svg)
 
-<details>
-<summary>Ver las posiciones de las teclas en texto</summary>
-
-| Fila | Mitad izquierda | Mitad derecha |
-| --- | --- | --- |
-| Superior | <kbd>Q</kbd> <kbd>W</kbd> <kbd>E</kbd> <kbd>R</kbd> <kbd>T</kbd> | <kbd>Y</kbd> <kbd>U</kbd> <kbd>I</kbd> <kbd>O</kbd> <kbd>P</kbd> |
-| Central | <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> <kbd>F</kbd> <kbd>G</kbd> | <kbd>H</kbd> <kbd>J</kbd> <kbd>K</kbd> <kbd>L</kbd> <kbd>;</kbd> |
-| Inferior | <kbd>Z</kbd> <kbd>X</kbd> <kbd>C</kbd> <kbd>V</kbd> <kbd>B</kbd> | <kbd>N</kbd> <kbd>M</kbd> <kbd>,</kbd> <kbd>.</kbd> <kbd>/</kbd> |
-| Pulgares | <kbd>Backspace / SYM</kbd> <kbd>Shift</kbd> | <kbd>Shift</kbd> <kbd>Space / NAV</kbd> |
-
-</details>
+<a name="layer-1"></a>
 
 ### 1 · Navegación
 
@@ -76,17 +71,7 @@ Mantén pulsada la **barra espaciadora (Space)** con el pulgar derecho.
 
 ![Navegación](../keymap/navigation.svg)
 
-<details>
-<summary>Ver las posiciones de las teclas en texto</summary>
-
-| Fila | Mitad izquierda | Mitad derecha |
-| --- | --- | --- |
-| Superior | — — — — — | <kbd>PgUp</kbd> <kbd>Ctrl+PgUp</kbd> <kbd>↑</kbd> <kbd>Ctrl+PgDn</kbd> <kbd>Delete</kbd> |
-| Central | — <kbd>Ctrl</kbd> <kbd>Alt</kbd> <kbd>GUI</kbd> — | <kbd>PgDn</kbd> <kbd>←</kbd> <kbd>↓</kbd> <kbd>→</kbd> <kbd>&#92;</kbd> |
-| Inferior | — — — — — | — <kbd>Home</kbd> <kbd>End</kbd> <kbd>Ctrl+Space</kbd> <kbd>Ctrl+Space</kbd> |
-| Pulgares | <kbd>SYM</kbd> <kbd>Shift</kbd> | — — |
-
-</details>
+<a name="layer-2"></a>
 
 ### 2 · Símbolos
 
@@ -94,17 +79,7 @@ Mantén pulsado **Retroceso (Backspace)** con el pulgar izquierdo.
 
 ![Símbolos](../keymap/symbols.svg)
 
-<details>
-<summary>Ver las posiciones de las teclas en texto</summary>
-
-| Fila | Mitad izquierda | Mitad derecha |
-| --- | --- | --- |
-| Superior | <kbd>1 / !</kbd> <kbd>2 / @</kbd> <kbd>3 / #</kbd> <kbd>4 / $</kbd> <kbd>5 / %</kbd> | <kbd>6 / ^</kbd> <kbd>7 / &amp;</kbd> <kbd>8 / &#42;</kbd> <kbd>9 / (</kbd> <kbd>0 / )</kbd> |
-| Central | <kbd>&#96; / ~</kbd> <kbd>Sticky Ctrl</kbd> <kbd>Sticky Alt</kbd> <kbd>Sticky GUI</kbd> <kbd>Sticky Ctrl+Alt</kbd> | <kbd>&#92; / &#124;</kbd> <kbd>- / &#95;</kbd> <kbd>= / +</kbd> <kbd>&#91; / {</kbd> <kbd>&#93; / }</kbd> |
-| Inferior | — — — — — | — — — — <kbd>Enter</kbd> |
-| Pulgares | — — | <kbd>Shift</kbd> <kbd>NAV</kbd> |
-
-</details>
+<a name="layer-3"></a>
 
 ### 3 · Ajustes
 
@@ -112,27 +87,33 @@ Mantén pulsados **Retroceso (Backspace)** con el pulgar izquierdo y la **barra 
 
 ![Ajustes](../keymap/adjust.svg)
 
-<details>
-<summary>Ver las posiciones de las teclas en texto</summary>
-
-| Fila | Mitad izquierda | Mitad derecha |
-| --- | --- | --- |
-| Superior | <kbd>BT 1</kbd> <kbd>BT 2</kbd> <kbd>BT 3</kbd> <kbd>BT 4</kbd> <kbd>Clear BT</kbd> | <kbd>Sleep</kbd> — — <kbd>Brightness −</kbd> <kbd>Brightness +</kbd> |
-| Central | — — — — — | — — — <kbd>Volume −</kbd> <kbd>Volume +</kbd> |
-| Inferior | <kbd>Bootloader</kbd> — — — — | — — — — <kbd>Bootloader</kbd> |
-| Pulgares | — — | — — |
-
-</details>
-
 GUI corresponde a la tecla Windows en Windows y a Comando (⌘) en macOS. BT 1–4 son perfiles Bluetooth. Clear BT borra los emparejamientos guardados.
 
-## Teclas de pulgar y atajos
+<a name="reserved-layers"></a>
 
+### 4–7 · Capas reservadas
+
+Las capas 4–7 están vacías. Añade una capa en ZMK Studio o DYA Studio y asigna sus teclas y la forma de activarla.
+
+## Combos
+
+La asignación predeterminada no incluye combinaciones ZMK específicas. Mantén pulsadas a la vez Retroceso con el pulgar izquierdo y Espacio con el derecho para activar la capa condicional Adjust.
+
+## Macros
+
+La asignación predeterminada no incluye macros de ejecución.
+
+## Otras funciones de las teclas
+
+- **Modificadores de la fila de inicio.** Pulsa brevemente para escribir la letra. Mantén la tecla pulsada al pulsar una tecla de la mitad opuesta para usar el modificador indicado abajo.
+- **Smart Shift.** Pulsa brevemente cualquiera de las teclas interiores de pulgar para aplicar Mayús a la tecla siguiente. Pulsa Smart Shift mientras Mayús está activa para activar Caps Word.
+- **Auto Shift.** Pulsa brevemente para escribir el carácter principal o mantén pulsada la tecla para escribir el carácter indicado abajo. Los signos de los diagramas siguen la distribución estadounidense.
+- **Modificadores de un solo uso.** En Symbols, pulsa Sticky Ctrl, Alt, GUI o Ctrl+Alt para aplicarlo a la siguiente tecla.
 - Mantén pulsada Mayús y toca Retroceso para enviar Alt + Retroceso (Opción + Retroceso en macOS).
-- En Símbolos, toca una tecla con dos caracteres para escribir el primero o mantenla pulsada para escribir el carácter con Mayús. Los modificadores de un solo uso se aplican a la siguiente tecla. Los pares de caracteres se muestran según la distribución estadounidense.
-- Adjust permanece activa mientras Navigation y Symbols estén activas a la vez.
 
 ## Código fuente y compilaciones
+
+La asignación predeterminada sigue la distribución original de Forager publicada por carrefinho. [Forager ZMK keymap](https://github.com/carrefinho/forager-zmk-module/blob/3cafe6b7b26d7b538949e138fc00a148def4b2ed/boards/shields/forager/forager.keymap)
 
 La asignación de teclas y la disposición física están en [`boards/shields/forager`](../../boards/shields/forager). La matriz de compilación está en [`build.yaml`](../../build.yaml). Sube los cambios para activar GitHub Actions o inicia una compilación manualmente con Run workflow. El teclado usa el indicador de estado LED RGB de [caksoylar](https://github.com/caksoylar/zmk-rgbled-widget).
 
