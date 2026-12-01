@@ -129,20 +129,44 @@
             >;
         };
 
-        extra_4 {
-            status = "reserved";
+        layer_4 {
+            display-name = "Layer 4";
+            bindings = <
+            &trans &trans &trans &trans &trans    &trans &trans &trans &trans &trans
+            &trans &trans &trans &trans &trans    &trans &trans &trans &trans &trans
+            &trans &trans &trans &trans &trans    &trans &trans &trans &trans &trans
+                                 &trans &trans    &trans &trans
+            >;
         };
 
-        extra_5 {
-            status = "reserved";
+        layer_5 {
+            display-name = "Layer 5";
+            bindings = <
+            &trans &trans &trans &trans &trans    &trans &trans &trans &trans &trans
+            &trans &trans &trans &trans &trans    &trans &trans &trans &trans &trans
+            &trans &trans &trans &trans &trans    &trans &trans &trans &trans &trans
+                                 &trans &trans    &trans &trans
+            >;
         };
 
-        extra_6 {
-            status = "reserved";
+        layer_6 {
+            display-name = "Layer 6";
+            bindings = <
+            &trans &trans &trans &trans &trans    &trans &trans &trans &trans &trans
+            &trans &trans &trans &trans &trans    &trans &trans &trans &trans &trans
+            &trans &trans &trans &trans &trans    &trans &trans &trans &trans &trans
+                                 &trans &trans    &trans &trans
+            >;
         };
 
-        extra_7 {
-            status = "reserved";
+        layer_7 {
+            display-name = "Layer 7";
+            bindings = <
+            &trans &trans &trans &trans &trans    &trans &trans &trans &trans &trans
+            &trans &trans &trans &trans &trans    &trans &trans &trans &trans &trans
+            &trans &trans &trans &trans &trans    &trans &trans &trans &trans &trans
+                                 &trans &trans    &trans &trans
+            >;
         };
     };
 };
