@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 335" role="img" aria-labelledby="title desc">
+  <title id="title">Forager physical reset buttons</title>
+  <desc id="desc">The left reset button is above its USB-C port. The right reset button is below its USB-C port. Red arrows point to the pressable ends of the plastic reset tabs, next to the inward edges of the two halves.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 10 5 0 10Z" fill="#cf222e"/>
+    </marker>
+    <linearGradient id="metal" x2="0" y2="1">
+      <stop stop-color="#e5e7eb"/>
+      <stop offset="1" stop-color="#9ca3af"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="335" rx="14" fill="#f7f6f3"/>
+  <path d="M0 92h209a33 33 0 0 1 33 33v210H0zM800 84H593a33 33 0 0 0-33 33v218h240z" fill="#303338"/>
+  <path d="M0 96h209a29 29 0 0 1 29 29v210M800 88H593a29 29 0 0 0-29 29v218" fill="none" stroke="#4d535a" stroke-width="2"/>
+
+  <g fill="#171a1d">
+    <rect x="153" y="127" width="84" height="74" rx="8"/>
+    <rect x="565" y="119" width="84" height="74" rx="8"/>
+  </g>
+  <g fill="url(#metal)" stroke="#707780" stroke-width="2">
+    <rect x="159" y="135" width="74" height="58" rx="5"/>
+    <rect x="569" y="127" width="74" height="58" rx="5"/>
+  </g>
+  <g fill="#555b65">
+    <rect x="166" y="144" width="9" height="8" rx="2"/>
+    <rect x="166" y="175" width="9" height="8" rx="2"/>
+    <rect x="628" y="136" width="9" height="8" rx="2"/>
+    <rect x="628" y="167" width="9" height="8" rx="2"/>
+  </g>
+  <g fill="#1f2328" font-family="system-ui, sans-serif" font-size="13" font-weight="650" text-anchor="middle">
+    <text x="196" y="168">USB-C</text>
+    <text x="606" y="160">USB-C</text>
+  </g>
+
+  <path d="M144 108h65a11 11 0 0 1 0 22h-51M653 197h-57a11 11 0 0 0 0 22h64" fill="none" stroke="#14171a" stroke-width="5" stroke-linecap="round"/>
+  <path d="M151 113h55a5 5 0 0 1 0 10h-50M653 203h-55a5 5 0 0 0 0 10h61" fill="none" stroke="#5b6269" stroke-width="3" stroke-linecap="round"/>
+
+  <g fill="none" stroke="#cf222e" stroke-width="4" stroke-linecap="round" marker-end="url(#arrow)">
+    <path d="M381 63 215 117"/>
+    <path d="M423 269 588 208"/>
+  </g>
+  <g fill="#a40e26" font-family="system-ui, sans-serif" font-size="18" font-weight="700">
+    <text x="307" y="49">RESET</text>
+    <text x="424" y="295">RESET</text>
+  </g>
+</svg>
