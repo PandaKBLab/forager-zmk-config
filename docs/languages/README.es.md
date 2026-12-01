@@ -34,7 +34,9 @@ Para recuperar el emparejamiento entre mitades, borra primero los ajustes de las
 
 Conecta la mitad izquierda con un cable USB de datos. Abre [ZMK Studio](https://zmk.studio/) o [DYA Studio](https://studio.dya.cormoran.works/) en un navegador compatible, selecciona el puerto serie USB del teclado y guarda los cambios. Ambos editores usan el protocolo de asignación de teclas de ZMK Studio a través de USB. Puedes editar directamente sin realizar un gesto de desbloqueo. Usa Chrome o Edge para conectar por USB desde el navegador.
 
-Si la distribución guardada sigue apareciendo tras instalar el firmware, selecciona **Restore Stock Settings** en ZMK Studio para recuperar la distribución predeterminada.
+Si Studio sigue mostrando cuatro capas tras instalar el firmware, selecciona **Add Layer** hasta que aparezcan las ocho y guarda los cambios. Se conservarán las asignaciones actuales.
+
+Para restaurar la distribución de fábrica, selecciona **Restore Stock Settings** en ZMK Studio. Se restablecerán tus asignaciones personalizadas.
 
 ## Asignación de teclas predeterminada
 
@@ -46,14 +48,14 @@ Si la distribución guardada sigue apareciendo tras instalar el firmware, selecc
 | Escribir números o símbolos | Mantén pulsado **Retroceso (Backspace)** con el pulgar izquierdo y usa la capa de símbolos. |
 | Cambiar de dispositivo Bluetooth | Mantén pulsados **Retroceso y la barra espaciadora** a la vez y después pulsa **BT 1–4** en la fila superior de la mitad izquierda. |
 
-Ambas versiones ofrecen ocho capas. Las capas 0–3 siguen la configuración original de Forager, con Colemak-DH como capa base.
+Ambas versiones muestran las ocho capas de forma predeterminada. Las capas 0–3 siguen la configuración original de Forager, con Colemak-DH como capa base.
 
-[0 · Base](#layer-0) · [1 · Navigation](#layer-1) · [2 · Symbols](#layer-2) · [3 · Adjust](#layer-3) · [4–7](#reserved-layers) · [Combos](#combos) · [Macros](#macros)
+[0 · Base](#layer-0) · [1 · Navigation](#layer-1) · [2 · Symbols](#layer-2) · [3 · Adjust](#layer-3) · [4 · Layer 4](#layer-4) · [5 · Layer 5](#layer-5) · [6 · Layer 6](#layer-6) · [7 · Layer 7](#layer-7) · [Combos](#combos) · [Macros](#macros)
 
 El centro de la tecla indica qué hace al pulsarla brevemente. El texto pequeño de abajo indica qué hace al mantenerla pulsada. `▽` remite a la siguiente capa activa inferior. Las teclas azules se deben mantener pulsadas.
 
 [Explorar la asignación interactiva](https://customkeymap.com/?load=https%3A%2F%2Fraw.githubusercontent.com%2FPandaKBLab%2Fforager-zmk-config%2Fmain%2Fboards%2Fshields%2Fforager%2Fforager.keymap&view=single&layer=0)
-Las pestañas del visor interactivo permiten ver cada capa configurada por separado.
+Las pestañas del visor interactivo permiten abrir cualquiera de las ocho capas.
 
 <a name="layer-0"></a>
 
@@ -91,9 +93,33 @@ GUI corresponde a la tecla Windows en Windows y a Comando (⌘) en macOS. BT 1�
 
 <a name="reserved-layers"></a>
 
-### 4–7 · Capas reservadas
+### 4–7 · Capas personalizadas
 
-Las capas 4–7 están vacías. Añade una capa en ZMK Studio o DYA Studio y asigna sus teclas y la forma de activarla.
+Las capas 4–7 se muestran de forma predeterminada. Todas sus teclas son transparentes (`▽`) y remiten a la siguiente capa activa inferior. Asigna las teclas en ZMK Studio o DYA Studio y configura una tecla en una capa existente para activar la capa personalizada.
+
+<a name="layer-4"></a>
+
+#### 4 · Layer 4
+
+Vacía de forma predeterminada.
+
+<a name="layer-5"></a>
+
+#### 5 · Layer 5
+
+Vacía de forma predeterminada.
+
+<a name="layer-6"></a>
+
+#### 6 · Layer 6
+
+Vacía de forma predeterminada.
+
+<a name="layer-7"></a>
+
+#### 7 · Layer 7
+
+Vacía de forma predeterminada.
 
 ## Combos
 

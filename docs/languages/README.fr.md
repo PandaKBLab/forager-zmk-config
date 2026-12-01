@@ -34,7 +34,9 @@ Pour rétablir l’appairage entre les deux moitiés, effacez les réglages des 
 
 Connectez la moitié gauche avec un câble USB de données. Ouvrez [ZMK Studio](https://zmk.studio/) ou [DYA Studio](https://studio.dya.cormoran.works/) dans un navigateur compatible, sélectionnez le port série USB du clavier et enregistrez vos modifications. Les deux éditeurs utilisent le protocole de configuration des touches de ZMK Studio sur USB. Vous pouvez modifier les touches immédiatement sans geste de déverrouillage. Utilisez Chrome ou Edge pour la connexion USB dans le navigateur.
 
-Si la disposition enregistrée est toujours active après le flashage, choisissez **Restore Stock Settings** dans ZMK Studio pour restaurer la disposition par défaut.
+Si Studio n’affiche encore que quatre couches après le flashage, sélectionnez **Add Layer** jusqu’à ce que les huit couches soient visibles, puis enregistrez. Vos affectations actuelles sont conservées.
+
+Pour restaurer la disposition d’usine, sélectionnez **Restore Stock Settings** dans ZMK Studio. Vos affectations personnalisées seront réinitialisées.
 
 ## Disposition par défaut
 
@@ -46,14 +48,14 @@ Si la disposition enregistrée est toujours active après le flashage, choisisse
 | Saisir des chiffres ou des symboles | Maintenez **Retour arrière (Backspace)** avec le pouce gauche, puis utilisez la couche Symboles. |
 | Changer d’appareil Bluetooth | Maintenez **Retour arrière + Espace** ensemble, puis appuyez sur **BT 1–4** sur la rangée du haut de la moitié gauche. |
 
-Les deux versions proposent huit couches. Les couches 0 à 3 suivent la disposition originale du Forager, avec Colemak-DH comme couche de base.
+Les deux versions affichent les huit couches par défaut. Les couches 0 à 3 suivent la disposition originale du Forager, avec Colemak-DH comme couche de base.
 
-[0 · Base](#layer-0) · [1 · Navigation](#layer-1) · [2 · Symbols](#layer-2) · [3 · Adjust](#layer-3) · [4–7](#reserved-layers) · [Combos](#combos) · [Macros](#macros)
+[0 · Base](#layer-0) · [1 · Navigation](#layer-1) · [2 · Symbols](#layer-2) · [3 · Adjust](#layer-3) · [4 · Layer 4](#layer-4) · [5 · Layer 5](#layer-5) · [6 · Layer 6](#layer-6) · [7 · Layer 7](#layer-7) · [Combos](#combos) · [Macros](#macros)
 
 Le centre d’une touche indique l’action d’un appui bref. Le petit texte dessous indique l’action d’un appui prolongé. `▽` transmet l’appui à la prochaine couche active en dessous. Les touches à maintenir sont en bleu.
 
 [Explorer la disposition interactive](https://customkeymap.com/?load=https%3A%2F%2Fraw.githubusercontent.com%2FPandaKBLab%2Fforager-zmk-config%2Fmain%2Fboards%2Fshields%2Fforager%2Fforager.keymap&view=single&layer=0)
-Les onglets de la vue interactive affichent les couches configurées une par une.
+Les onglets de la vue interactive permettent d’ouvrir chacune des huit couches.
 
 <a name="layer-0"></a>
 
@@ -91,9 +93,33 @@ GUI correspond à la touche Windows sous Windows et à Commande (⌘) sous macOS
 
 <a name="reserved-layers"></a>
 
-### 4–7 · Couches réservées
+### 4–7 · Couches personnalisées
 
-Les couches 4 à 7 sont libres. Ajoutez une couche dans ZMK Studio ou DYA Studio, puis attribuez-lui des touches et un mode d’activation.
+Les couches 4 à 7 sont visibles par défaut. Toutes leurs touches sont transparentes (`▽`) et transmettent l’appui à la prochaine couche active en dessous. Attribuez les touches dans ZMK Studio ou DYA Studio, puis configurez une touche d’une couche existante pour activer la couche personnalisée.
+
+<a name="layer-4"></a>
+
+#### 4 · Layer 4
+
+Vide par défaut.
+
+<a name="layer-5"></a>
+
+#### 5 · Layer 5
+
+Vide par défaut.
+
+<a name="layer-6"></a>
+
+#### 6 · Layer 6
+
+Vide par défaut.
+
+<a name="layer-7"></a>
+
+#### 7 · Layer 7
+
+Vide par défaut.
 
 ## Combos
 

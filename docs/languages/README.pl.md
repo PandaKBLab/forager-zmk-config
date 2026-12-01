@@ -34,7 +34,9 @@ Aby przywrócić parowanie połówek, usuń ustawienia obu połówek przed ponow
 
 Podłącz lewą połówkę przewodem USB do transmisji danych. W obsługiwanej przeglądarce otwórz [ZMK Studio](https://zmk.studio/) lub [DYA Studio](https://studio.dya.cormoran.works/), wybierz port szeregowy USB klawiatury i zapisz zmiany. Oba edytory używają protokołu mapy klawiszy ZMK Studio przez USB. Edycja jest dostępna od razu, bez odblokowywania klawiatury klawiszem. Do połączenia USB w przeglądarce użyj Chrome lub Edge.
 
-Jeśli po wgraniu nadal wyświetla się zapisana mapa, wybierz **Restore Stock Settings** w ZMK Studio, aby przywrócić mapę domyślną.
+Jeśli po wgraniu firmware’u Studio nadal pokazuje cztery warstwy, wybierz **Add Layer**, aż będą widoczne wszystkie osiem, a potem zapisz zmiany. Bieżące przypisania klawiszy pozostaną zachowane.
+
+Aby przywrócić fabryczną mapę, wybierz **Restore Stock Settings** w ZMK Studio. Spowoduje to zresetowanie własnych przypisań klawiszy.
 
 ## Domyślna mapa klawiszy
 
@@ -46,14 +48,14 @@ Jeśli po wgraniu nadal wyświetla się zapisana mapa, wybierz **Restore Stock S
 | Wpisać cyfry lub symbole | Przytrzymaj **Backspace** lewym kciukiem i użyj odpowiednich klawiszy na warstwie Symbols. |
 | Przełączyć urządzenie Bluetooth | Przytrzymaj jednocześnie **Backspace** lewym kciukiem i **Space** prawym, a następnie naciśnij jeden z klawiszy **BT 1–4** w górnym rzędzie lewej połowy. |
 
-Obie wersje udostępniają osiem warstw. Warstwy 0–3 korzystają z pierwotnej mapy Forager, z Colemak-DH jako warstwą bazową.
+Obie wersje domyślnie pokazują wszystkie osiem warstw. Warstwy 0–3 korzystają z pierwotnej mapy Forager, z Colemak-DH jako warstwą bazową.
 
-[0 · Base](#layer-0) · [1 · Navigation](#layer-1) · [2 · Symbols](#layer-2) · [3 · Adjust](#layer-3) · [4–7](#reserved-layers) · [Combos](#combos) · [Macros](#macros)
+[0 · Base](#layer-0) · [1 · Navigation](#layer-1) · [2 · Symbols](#layer-2) · [3 · Adjust](#layer-3) · [4 · Layer 4](#layer-4) · [5 · Layer 5](#layer-5) · [6 · Layer 6](#layer-6) · [7 · Layer 7](#layer-7) · [Combos](#combos) · [Macros](#macros)
 
 Środek klawisza pokazuje działanie krótkiego naciśnięcia, a mniejszy napis na dole — przytrzymania. `▽` przekazuje naciśnięcie do następnej aktywnej warstwy poniżej. Niebieskie klawisze należy przytrzymywać.
 
 [Otwórz interaktywną mapę klawiszy](https://customkeymap.com/?load=https%3A%2F%2Fraw.githubusercontent.com%2FPandaKBLab%2Fforager-zmk-config%2Fmain%2Fboards%2Fshields%2Fforager%2Fforager.keymap&view=single&layer=0)
-Zakładki w interaktywnym podglądzie wyświetlają pojedyncze skonfigurowane warstwy.
+Zakładki w interaktywnym podglądzie pozwalają otworzyć dowolną z ośmiu warstw.
 
 <a name="layer-0"></a>
 
@@ -91,9 +93,33 @@ GUI to klawisz Windows w systemie Windows lub Command (⌘) w macOS. BT 1–4 to
 
 <a name="reserved-layers"></a>
 
-### 4–7 · Warstwy rezerwowe
+### 4–7 · Warstwy własne
 
-Warstwy 4–7 są puste. Dodaj warstwę w ZMK Studio lub DYA Studio, a potem przypisz klawisze i ustaw sposób jej aktywowania.
+Warstwy 4–7 są domyślnie widoczne. Wszystkie klawisze są przezroczyste (`▽`) i przekazują naciśnięcie do następnej aktywnej warstwy poniżej. Przypisz ich działania w ZMK Studio lub DYA Studio, a następnie ustaw na istniejącej warstwie klawisz, który aktywuje własną warstwę.
+
+<a name="layer-4"></a>
+
+#### 4 · Layer 4
+
+Domyślnie pusta.
+
+<a name="layer-5"></a>
+
+#### 5 · Layer 5
+
+Domyślnie pusta.
+
+<a name="layer-6"></a>
+
+#### 6 · Layer 6
+
+Domyślnie pusta.
+
+<a name="layer-7"></a>
+
+#### 7 · Layer 7
+
+Domyślnie pusta.
 
 ## Combos
 

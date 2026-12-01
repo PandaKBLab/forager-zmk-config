@@ -34,7 +34,9 @@ Zur Wiederherstellung der Kopplung zwischen den Hälften lösche zuerst die Eins
 
 Verbinde die linke Hälfte per USB-Datenkabel. Öffne [ZMK Studio](https://zmk.studio/) oder [DYA Studio](https://studio.dya.cormoran.works/) in einem kompatiblen Browser, wähle den seriellen USB-Port der Tastatur und speichere deine Änderungen. Beide Editoren verwenden das Tastenbelegungsprotokoll von ZMK Studio über USB. Du kannst direkt mit der Bearbeitung beginnen, ohne die Tastatur zu entsperren. Verwende Chrome oder Edge für die USB-Verbindung im Browser.
 
-Wenn nach dem Flashen weiterhin deine gespeicherte Belegung erscheint, kannst du die Standardbelegung in ZMK Studio mit **Restore Stock Settings** wiederherstellen.
+Wenn Studio nach dem Flashen weiterhin vier Ebenen zeigt, wähle **Add Layer**, bis alle acht sichtbar sind, und speichere dann. Deine aktuelle Tastenbelegung bleibt erhalten.
+
+Mit **Restore Stock Settings** in ZMK Studio stellst du die Werksbelegung wieder her. Dadurch werden deine eigenen Tastenzuweisungen zurückgesetzt.
 
 ## Standard-Tastenbelegung
 
@@ -46,14 +48,14 @@ Wenn nach dem Flashen weiterhin deine gespeicherte Belegung erscheint, kannst du
 | Zahlen oder Symbole eingeben | Die **Rücktaste (Backspace)** unter dem linken Daumen gedrückt halten und die Symbolebene verwenden. |
 | Zwischen Bluetooth-Geräten wechseln | **Rücktaste und Leertaste** gleichzeitig gedrückt halten und dann **BT 1–4** in der obersten Reihe der linken Hälfte drücken. |
 
-Beide Builds bieten acht Ebenen. Ebenen 0–3 folgen der Originalbelegung von Forager mit Colemak-DH als Grundebene.
+Beide Builds zeigen standardmäßig alle acht Ebenen. Ebenen 0–3 folgen der Originalbelegung von Forager mit Colemak-DH als Grundebene.
 
-[0 · Base](#layer-0) · [1 · Navigation](#layer-1) · [2 · Symbols](#layer-2) · [3 · Adjust](#layer-3) · [4–7](#reserved-layers) · [Combos](#combos) · [Macros](#macros)
+[0 · Base](#layer-0) · [1 · Navigation](#layer-1) · [2 · Symbols](#layer-2) · [3 · Adjust](#layer-3) · [4 · Layer 4](#layer-4) · [5 · Layer 5](#layer-5) · [6 · Layer 6](#layer-6) · [7 · Layer 7](#layer-7) · [Combos](#combos) · [Macros](#macros)
 
 Die Mitte einer Taste zeigt die Aktion beim Tippen, der kleinere Text unten die Aktion beim Halten. `▽` reicht den Tastendruck an die nächste aktive Ebene darunter weiter. Blau markiert Tasten, die du gedrückt hältst.
 
 [Interaktive Tastenbelegung ansehen](https://customkeymap.com/?load=https%3A%2F%2Fraw.githubusercontent.com%2FPandaKBLab%2Fforager-zmk-config%2Fmain%2Fboards%2Fshields%2Fforager%2Fforager.keymap&view=single&layer=0)
-Über die Reiter in der interaktiven Ansicht lässt sich jede belegte Ebene einzeln anzeigen.
+Über die Reiter in der interaktiven Ansicht lässt sich jede der acht Ebenen öffnen.
 
 <a name="layer-0"></a>
 
@@ -91,9 +93,33 @@ GUI ist unter Windows die Windows-Taste und unter macOS die Befehlstaste (⌘). 
 
 <a name="reserved-layers"></a>
 
-### 4–7 · Reserviert
+### 4–7 · Eigene Ebenen
 
-Die Ebenen 4–7 sind frei. Füge in ZMK Studio oder DYA Studio eine Ebene hinzu und lege ihre Tasten und Aktivierung fest.
+Die Ebenen 4–7 sind standardmäßig sichtbar. Alle Tasten sind transparent (`▽`) und reichen die Eingabe an die nächste aktive Ebene darunter weiter. Belege die Tasten in ZMK Studio oder DYA Studio und weise auf einer bestehenden Ebene eine Taste zum Aktivieren der eigenen Ebene zu.
+
+<a name="layer-4"></a>
+
+#### 4 · Layer 4
+
+Standardmäßig leer.
+
+<a name="layer-5"></a>
+
+#### 5 · Layer 5
+
+Standardmäßig leer.
+
+<a name="layer-6"></a>
+
+#### 6 · Layer 6
+
+Standardmäßig leer.
+
+<a name="layer-7"></a>
+
+#### 7 · Layer 7
+
+Standardmäßig leer.
 
 ## Combos
 

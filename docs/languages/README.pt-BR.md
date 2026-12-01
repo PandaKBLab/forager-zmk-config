@@ -34,7 +34,9 @@ Para restaurar o pareamento entre as metades, limpe as configurações de ambas 
 
 Conecte a metade esquerda com um cabo USB de dados. Abra [ZMK Studio](https://zmk.studio/) ou [DYA Studio](https://studio.dya.cormoran.works/) em um navegador compatível, selecione a porta serial USB do teclado e salve as alterações. Os dois editores usam o protocolo de mapeamento de teclas do ZMK Studio via USB. Você pode editar diretamente, sem gesto de desbloqueio. Use Chrome ou Edge para conectar por USB no navegador.
 
-Se o mapa salvo continuar aparecendo após instalar o firmware, selecione **Restore Stock Settings** no ZMK Studio para restaurar o mapa padrão.
+Se o Studio ainda mostrar quatro camadas após instalar o firmware, selecione **Add Layer** até que as oito apareçam e salve. As atribuições de teclas atuais serão mantidas.
+
+Para restaurar o layout de fábrica, selecione **Restore Stock Settings** no ZMK Studio. Isso redefine suas atribuições de teclas personalizadas.
 
 ## Mapeamento padrão
 
@@ -46,14 +48,14 @@ Se o mapa salvo continuar aparecendo após instalar o firmware, selecione **Rest
 | Digitar números ou símbolos | Mantenha **Backspace** pressionado com o polegar esquerdo e use a camada de símbolos. |
 | Trocar de dispositivo Bluetooth | Mantenha **Backspace + Espaço** pressionados ao mesmo tempo e pressione **BT 1–4** na fileira superior da metade esquerda. |
 
-As duas versões oferecem oito camadas. As camadas 0–3 seguem o padrão original do Forager, com Colemak-DH como camada base.
+As duas versões mostram as oito camadas por padrão. As camadas 0–3 seguem o padrão original do Forager, com Colemak-DH como camada base.
 
-[0 · Base](#layer-0) · [1 · Navigation](#layer-1) · [2 · Symbols](#layer-2) · [3 · Adjust](#layer-3) · [4–7](#reserved-layers) · [Combos](#combos) · [Macros](#macros)
+[0 · Base](#layer-0) · [1 · Navigation](#layer-1) · [2 · Symbols](#layer-2) · [3 · Adjust](#layer-3) · [4 · Layer 4](#layer-4) · [5 · Layer 5](#layer-5) · [6 · Layer 6](#layer-6) · [7 · Layer 7](#layer-7) · [Combos](#combos) · [Macros](#macros)
 
 O centro da tecla indica a ação de um toque. O texto pequeno embaixo indica a ação ao manter a tecla pressionada. `▽` passa o toque à próxima camada ativa abaixo. As teclas azuis devem ficar pressionadas.
 
 [Explorar o mapeamento interativo](https://customkeymap.com/?load=https%3A%2F%2Fraw.githubusercontent.com%2FPandaKBLab%2Fforager-zmk-config%2Fmain%2Fboards%2Fshields%2Fforager%2Fforager.keymap&view=single&layer=0)
-As abas da visualização interativa mostram uma camada configurada por vez.
+As abas da visualização interativa permitem abrir qualquer uma das oito camadas.
 
 <a name="layer-0"></a>
 
@@ -91,9 +93,33 @@ GUI é a tecla Windows no Windows e Command (⌘) no macOS. BT 1–4 são perfis
 
 <a name="reserved-layers"></a>
 
-### 4–7 · Camadas reservadas
+### 4–7 · Camadas personalizadas
 
-As camadas 4–7 estão vazias. Adicione uma camada no ZMK Studio ou DYA Studio, depois atribua as teclas e a forma de ativá-la.
+As camadas 4–7 aparecem por padrão. Todas as teclas são transparentes (`▽`) e passam o toque à próxima camada ativa abaixo. Atribua as teclas no ZMK Studio ou DYA Studio e configure, em uma camada existente, uma tecla para ativar a camada personalizada.
+
+<a name="layer-4"></a>
+
+#### 4 · Layer 4
+
+Vazia por padrão.
+
+<a name="layer-5"></a>
+
+#### 5 · Layer 5
+
+Vazia por padrão.
+
+<a name="layer-6"></a>
+
+#### 6 · Layer 6
+
+Vazia por padrão.
+
+<a name="layer-7"></a>
+
+#### 7 · Layer 7
+
+Vazia por padrão.
 
 ## Combos
 
