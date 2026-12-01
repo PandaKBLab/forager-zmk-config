@@ -16,3 +16,8 @@
    , <&gpio1 14 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>
    ;
 };
+
+/* The studio-rpc-usb-uart snippet supplies the USB serial interface. */
+&board_cdc_acm_uart {
+    status = "disabled";
+};
