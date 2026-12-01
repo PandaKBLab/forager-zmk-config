@@ -14,6 +14,7 @@
 / {
     behaviors {
         as: auto_shift {
+            display-name = "Auto Shift";
             compatible = "zmk,behavior-hold-tap";
             #binding-cells = <2>;
             tapping-term-ms = <250>;
@@ -29,6 +30,7 @@
             bindings = <&kp>, <&kp>;
         };
         sabk: shift_to_alt_backspace {
+            display-name = "Backspace / Alt+Backspace";
             compatible = "zmk,behavior-mod-morph";
             #binding-cells = <0>;
             bindings = <&kp BSPC>, <&kp LA(BSPC)>;
@@ -41,6 +43,7 @@
             mods = <(MOD_LSFT|MOD_RSFT)>;
         };
         sym_bspc: left_thumb_hold_tap {
+            display-name = "Hold Symbols / Tap Backspace";
             compatible = "zmk,behavior-hold-tap";
             #binding-cells = <2>;
             flavor = "tap-preferred";
