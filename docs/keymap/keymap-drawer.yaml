@@ -1,0 +1,96 @@
+draw_config:
+  key_h: 64
+  outer_pad_w: 16
+  outer_pad_h: 36
+  append_colon_to_layer_header: false
+  separate_combo_diagrams: true
+  style_layer_activators: false
+  svg_extra_style: |
+    svg.keymap {
+      background-color: #ffffff;
+      fill: #162539;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 15px;
+    }
+    rect.key {
+      fill: #f6f8fc;
+      stroke: #adb9c9;
+    }
+    rect.key.held {
+      fill: #dbeafe;
+      stroke: #3b6bac;
+      stroke-width: 1.5;
+    }
+    text.label {
+      font-size: 18px;
+    }
+    text.hold {
+      fill: #224f8e;
+      font-weight: 650;
+    }
+    text.trans {
+      fill: #596777;
+    }
+
+parse_config:
+  trans_legend: {t: '▽', type: trans}
+  layer_legend_map:
+    Navigation: Nav
+  raw_binding_map:
+    # Keep Auto Shift's alternate character in the hold legend, following US QWERTY.
+    'AS(N1)': {t: '1', h: '!'}
+    'AS(N2)': {t: '2', h: '@'}
+    'AS(N3)': {t: '3', h: '#'}
+    'AS(N4)': {t: '4', h: '$'}
+    'AS(N5)': {t: '5', h: '%'}
+    'AS(N6)': {t: '6', h: '^'}
+    'AS(N7)': {t: '7', h: '&'}
+    'AS(N8)': {t: '8', h: '*'}
+    'AS(N9)': {t: '9', h: '('}
+    'AS(N0)': {t: '0', h: ')'}
+    'AS(GRAVE)': {t: '`', h: '~'}
+    'AS(BSLH)': {t: '\', h: '|'}
+    'AS(MINUS)': {t: '-', h: '_'}
+    'AS(EQUAL)': {t: '=', h: '+'}
+    'AS(LBKT)': {t: '[', h: '{'}
+    'AS(RBKT)': {t: ']', h: '}'}
+
+    # Display labels follow the customer-facing profile numbers, starting at 1.
+    '&bt BT_SEL 0': BT 1
+    '&bt BT_SEL 1': BT 2
+    '&bt BT_SEL 2': BT 3
+    '&bt BT_SEL 3': BT 4
+    '&bt BT_CLR_ALL': Clear BT
+    '&bootloader': Bootloader
+
+    # Keep one-shot modifiers in the main legend as tap actions.
+    '&sk LCTRL': Sticky Ctrl
+    '&sk LALT': Sticky Alt
+    '&sk LGUI': Sticky GUI
+    '&sk LC(LALT)': Sticky Ctrl+Alt
+
+    # The Shift + Backspace action is explained beside the Base diagram.
+    '&sabk': Backspace
+    '&kp SPACE': Space
+    '&kp LSHFT': Shift
+    '&kp LCTRL': Ctrl
+    '&kp LALT': Alt
+    '&kp LGUI': GUI
+    '&kp PAGE_UP': PgUp
+    '&kp PAGE_DOWN': PgDn
+    '&kp LC(PG_UP)': Ctrl+PgUp
+    '&kp LC(PG_DN)': Ctrl+PgDn
+    '&kp LC(SPACE)': Ctrl+Space
+    '&kp DELETE': Delete
+    '&kp UP': '↑'
+    '&kp DOWN': '↓'
+    '&kp LEFT': '←'
+    '&kp RIGHT': '→'
+    '&kp HOME': Home
+    '&kp END': End
+    '&kp ENTER': Enter
+    '&kp C_SLEEP': Sleep
+    '&kp C_BRI_DN': Brightness −
+    '&kp C_BRI_UP': Brightness +
+    '&kp C_VOL_DN': Volume −
+    '&kp C_VOL_UP': Volume +

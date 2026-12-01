@@ -1,0 +1,59 @@
+name: Draw keymap diagrams
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main, super-nrf52840]
+    paths:
+      - .github/workflows/draw-keymaps.yml
+      - boards/shields/forager/forager.keymap
+      - boards/shields/forager/forager.dtsi
+      - docs/keymap/keymap-drawer.yaml
+      - scripts/draw-keymap.sh
+
+concurrency:
+  group: keymap-diagrams-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  draw:
+    if: github.ref == 'refs/heads/main' || github.ref == 'refs/heads/super-nrf52840'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref }}
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - name: Install Keymap Drawer
+        run: python -m pip install keymap-drawer==0.23.0
+      - name: Draw and publish SVGs
+        shell: bash
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for attempt in 1 2 3; do
+            bash scripts/draw-keymap.sh
+            git add -- docs/keymap/{base,navigation,symbols,adjust}.svg
+            if git diff --cached --quiet; then
+              echo 'The keymap diagrams are up to date.'
+              exit 0
+            fi
+
+            git commit -m 'Update Forager keymap diagrams'
+            if git push origin "HEAD:$GITHUB_REF"; then
+              exit 0
+            fi
+
+            # A concurrent push may have updated the source. Regenerate at the new tip.
+            if [[ "$attempt" -lt 3 ]]; then
+              git fetch --no-tags origin "$GITHUB_REF"
+              git checkout --detach FETCH_HEAD
+            fi
+          done
+
+          echo 'Could not publish the keymap diagrams after three attempts.' >&2
+          exit 1
