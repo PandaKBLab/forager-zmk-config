@@ -34,7 +34,9 @@
 
 USB データケーブルで左側を接続します。対応ブラウザーで [ZMK Studio](https://zmk.studio/) または [DYA Studio](https://studio.dya.cormoran.works/) を開き、キーボードの USB シリアルポートを選択します。編集後に保存してください。どちらも USB 経由で ZMK Studio のキーマッププロトコルを使用します。ロック解除のキー操作なしで編集できます。 ブラウザーから USB に接続するには Chrome または Edge を使用してください。
 
-書き込み後も保存済みのキーマップが残っている場合は、ZMK Studio の **Restore Stock Settings** で既定のキーマップに戻せます。
+書き込み後も Studio に 4 レイヤーしか表示されない場合は、**Add Layer（レイヤーを追加）**で 8 レイヤーにしてから保存します。現在のキー割り当ては保持されます。
+
+出荷時の配列に戻すには、ZMK Studio で **Restore Stock Settings** を選びます。カスタムキー割り当てがリセットされます。
 
 ## 既定のキーマップ
 
@@ -46,14 +48,14 @@ USB データケーブルで左側を接続します。対応ブラウザーで 
 | 数字や記号を入力する | 左親指の **Backspace** を押したまま、Symbols レイヤーで目的のキーを押します。 |
 | Bluetooth 接続先を切り替える | 左親指の **Backspace** と右親指の **Space** を同時に押したまま、左半分の最上段にある **BT 1–4** のいずれかを押します。 |
 
-どちらのビルドにも 8 レイヤーあります。レイヤー 0〜3 はオリジナルの Forager の既定配列に基づき、ベースは Colemak-DH です。
+どちらのビルドでも初期状態で 8 レイヤーすべてが表示されます。レイヤー 0〜3 はオリジナルの Forager の既定配列に基づき、ベースは Colemak-DH です。
 
-[0 · Base](#layer-0) · [1 · Navigation](#layer-1) · [2 · Symbols](#layer-2) · [3 · Adjust](#layer-3) · [4–7](#reserved-layers) · [Combos](#combos) · [Macros](#macros)
+[0 · Base](#layer-0) · [1 · Navigation](#layer-1) · [2 · Symbols](#layer-2) · [3 · Adjust](#layer-3) · [4 · Layer 4](#layer-4) · [5 · Layer 5](#layer-5) · [6 · Layer 6](#layer-6) · [7 · Layer 7](#layer-7) · [Combos](#combos) · [Macros](#macros)
 
 キー中央は短く押したとき、下部の小さな文字は長押ししたときの動作です。`▽` は下位の有効なレイヤーに入力を渡します。水色は押し続けるキーを示します。
 
 [インタラクティブなキーマップを見る](https://customkeymap.com/?load=https%3A%2F%2Fraw.githubusercontent.com%2FPandaKBLab%2Fforager-zmk-config%2Fsuper-nrf52840%2Fboards%2Fshields%2Fforager%2Fforager.keymap&view=single&layer=0)
-インタラクティブビューアーのタブから、設定済みのレイヤーを一つずつ表示できます。
+インタラクティブビューアーのタブで、8 レイヤーのどれでも表示できます。
 
 <a name="layer-0"></a>
 
@@ -91,9 +93,33 @@ GUI は Windows では Windows キー、macOS では Command（⌘）キーで�
 
 <a name="reserved-layers"></a>
 
-### 4–7 · 予約レイヤー
+### 4–7 · カスタムレイヤー
 
-レイヤー 4〜7 は空きスロットです。ZMK Studio または DYA Studio でレイヤーを追加し、キーと切り替え方法を設定できます。
+レイヤー 4〜7 は初期状態から表示されます。すべてのキーが透過（`▽`）で、入力は下位の有効なレイヤーに渡ります。使用するには、ZMK Studio または DYA Studio でキーを割り当て、既存のレイヤーに切り替え用のキーを設定します。
+
+<a name="layer-4"></a>
+
+#### 4 · Layer 4
+
+初期状態では空白です。
+
+<a name="layer-5"></a>
+
+#### 5 · Layer 5
+
+初期状態では空白です。
+
+<a name="layer-6"></a>
+
+#### 6 · Layer 6
+
+初期状態では空白です。
+
+<a name="layer-7"></a>
+
+#### 7 · Layer 7
+
+初期状態では空白です。
 
 ## Combos
 

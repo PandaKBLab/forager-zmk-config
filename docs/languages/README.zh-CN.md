@@ -34,7 +34,9 @@
 
 用 USB 数据线连接左半。在支持的浏览器中打开 [ZMK Studio](https://zmk.studio/) 或 [DYA Studio](https://studio.dya.cormoran.works/)，选择键盘的 USB 串口，修改后保存。两者通过 USB 使用 ZMK Studio 的键位协议，连接后可直接改键，无需按键解锁。 浏览器改键请使用 Chrome 或 Edge，以便访问 USB 串口。
 
-如果刷写后仍显示以前保存的键位，可在 ZMK Studio 中选择 **Restore Stock Settings** 恢复默认键位。
+如果刷写后 Studio 仍只显示 4 层，可使用 **Add Layer（添加层）**，直到可见层数达到 8 层，然后保存。这样可保留现有键位。
+
+如需恢复出厂布局，可在 ZMK Studio 中选择 **Restore Stock Settings**。这会重置自定义键位。
 
 ## 默认键位
 
@@ -46,14 +48,14 @@
 | 输入数字或符号 | 按住左拇指的 **退格（Backspace）**，再按 Symbols 层的对应按键。 |
 | 切换蓝牙设备 | 同时按住 **退格 + 空格**，再按左半上排的 **BT 1–4**。 |
 
-两个分支均提供八层。第 0–3 层沿用原版 Forager 的默认键位，基础层采用 Colemak-DH。
+两个分支默认都显示全部八层。第 0–3 层沿用原版 Forager 的默认键位，基础层采用 Colemak-DH。
 
-[0 · Base](#layer-0) · [1 · Navigation](#layer-1) · [2 · Symbols](#layer-2) · [3 · Adjust](#layer-3) · [4–7](#reserved-layers) · [Combos](#combos) · [Macros](#macros)
+[0 · Base](#layer-0) · [1 · Navigation](#layer-1) · [2 · Symbols](#layer-2) · [3 · Adjust](#layer-3) · [4 · Layer 4](#layer-4) · [5 · Layer 5](#layer-5) · [6 · Layer 6](#layer-6) · [7 · Layer 7](#layer-7) · [Combos](#combos) · [Macros](#macros)
 
 键帽中央显示轻按功能，底部的小字显示长按功能。`▽` 表示沿用下方最近的激活层。浅蓝色标出需要持续按住的键。
 
 [交互查看键位](https://customkeymap.com/?load=https%3A%2F%2Fraw.githubusercontent.com%2FPandaKBLab%2Fforager-zmk-config%2Fsuper-nrf52840%2Fboards%2Fshields%2Fforager%2Fforager.keymap&view=single&layer=0)
-交互页面的层标签可以逐层查看已经配置的键位。
+在交互查看器中，可通过标签打开八层中的任意一层。
 
 <a name="layer-0"></a>
 
@@ -91,9 +93,33 @@ GUI 在 Windows 上是 Windows 键，在 macOS 上是 Command（⌘）键。BT 1
 
 <a name="reserved-layers"></a>
 
-### 4–7 · 自定义预留层
+### 4–7 · 自定义层
 
-第 4–7 层是空白预留层。在 ZMK Studio 或 DYA Studio 中添加层，再分配按键并设置进入方法。
+第 4–7 层默认可见，每个键均为透传（`▽`），按键会交给下方最近的激活层。使用自定义层时，可在 ZMK Studio 或 DYA Studio 直接分配键位，再在已有层上设置一个进入该层的键。
+
+<a name="layer-4"></a>
+
+#### 4 · Layer 4
+
+默认空白。
+
+<a name="layer-5"></a>
+
+#### 5 · Layer 5
+
+默认空白。
+
+<a name="layer-6"></a>
+
+#### 6 · Layer 6
+
+默认空白。
+
+<a name="layer-7"></a>
+
+#### 7 · Layer 7
+
+默认空白。
 
 ## Combos
 

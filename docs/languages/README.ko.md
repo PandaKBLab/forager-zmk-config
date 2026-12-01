@@ -34,7 +34,9 @@
 
 USB 데이터 케이블로 왼쪽 유닛을 연결합니다. 지원되는 브라우저에서 [ZMK Studio](https://zmk.studio/) 또는 [DYA Studio](https://studio.dya.cormoran.works/)를 연 뒤 키보드의 USB 직렬 포트를 선택하고 변경 사항을 저장합니다. 두 편집기 모두 USB를 통해 ZMK Studio 키맵 프로토콜을 사용합니다. 별도의 잠금 해제 조작 없이 편집할 수 있습니다. 브라우저에서 USB로 연결하려면 Chrome 또는 Edge를 사용하세요.
 
-펌웨어를 설치한 뒤에도 이전에 저장한 키맵이 표시되면 ZMK Studio에서 **Restore Stock Settings**를 선택하여 기본 키맵을 복원합니다.
+펌웨어를 설치한 뒤에도 Studio에 레이어가 4개만 표시되면 **Add Layer(레이어 추가)**를 눌러 8개를 표시한 뒤 저장하세요. 기존 키 지정은 유지됩니다.
+
+출고 시 키맵으로 복원하려면 ZMK Studio에서 **Restore Stock Settings**를 선택하세요. 사용자 지정 키 설정이 초기화됩니다.
 
 ## 기본 키맵
 
@@ -46,14 +48,14 @@ USB 데이터 케이블로 왼쪽 유닛을 연결합니다. 지원되는 브라
 | 숫자와 기호 입력 | 왼쪽 엄지의 **Backspace**를 누른 채 Symbols 레이어에서 원하는 키를 누릅니다. |
 | Bluetooth 기기 전환 | 왼쪽 엄지의 **Backspace**와 오른쪽 엄지의 **Space**를 동시에 누른 채, 왼쪽 절반의 맨 윗줄에서 **BT 1–4** 중 하나를 누릅니다. |
 
-두 빌드 모두 8개 레이어를 제공합니다. 0–3번은 기존 Forager의 기본 키맵을 따르며, 기본 배열은 Colemak-DH입니다.
+두 빌드 모두 기본적으로 8개 레이어를 모두 표시합니다. 0–3번은 기존 Forager의 기본 키맵을 따르며, 기본 배열은 Colemak-DH입니다.
 
-[0 · Base](#layer-0) · [1 · Navigation](#layer-1) · [2 · Symbols](#layer-2) · [3 · Adjust](#layer-3) · [4–7](#reserved-layers) · [Combos](#combos) · [Macros](#macros)
+[0 · Base](#layer-0) · [1 · Navigation](#layer-1) · [2 · Symbols](#layer-2) · [3 · Adjust](#layer-3) · [4 · Layer 4](#layer-4) · [5 · Layer 5](#layer-5) · [6 · Layer 6](#layer-6) · [7 · Layer 7](#layer-7) · [Combos](#combos) · [Macros](#macros)
 
 키 가운데는 짧게 누를 때, 아래의 작은 글자는 길게 누를 때의 동작을 나타냅니다. `▽`는 바로 아래의 활성 레이어로 입력을 전달합니다. 파란색은 계속 누를 키를 나타냅니다.
 
 [인터랙티브 키맵 보기](https://customkeymap.com/?load=https%3A%2F%2Fraw.githubusercontent.com%2FPandaKBLab%2Fforager-zmk-config%2Fsuper-nrf52840%2Fboards%2Fshields%2Fforager%2Fforager.keymap&view=single&layer=0)
-대화형 뷰어의 탭으로 설정된 레이어를 하나씩 볼 수 있습니다.
+대화형 뷰어의 탭에서 8개 레이어 중 원하는 레이어를 열 수 있습니다.
 
 <a name="layer-0"></a>
 
@@ -91,9 +93,33 @@ GUI는 Windows의 Windows 키, macOS의 Command(⌘) 키입니다. BT 1~4는 Blu
 
 <a name="reserved-layers"></a>
 
-### 4–7 · 예약 레이어
+### 4–7 · 사용자 지정 레이어
 
-4–7번은 비어 있습니다. ZMK Studio 또는 DYA Studio에서 레이어를 추가한 뒤 키와 활성화 동작을 지정할 수 있습니다.
+4–7번 레이어는 기본적으로 표시됩니다. 모든 키가 투명(`▽`)으로 설정되어 입력을 바로 아래의 활성 레이어로 전달합니다. ZMK Studio 또는 DYA Studio에서 키를 지정한 다음, 기존 레이어의 키 하나를 사용자 지정 레이어를 활성화하도록 설정하세요.
+
+<a name="layer-4"></a>
+
+#### 4 · Layer 4
+
+기본값은 비어 있습니다.
+
+<a name="layer-5"></a>
+
+#### 5 · Layer 5
+
+기본값은 비어 있습니다.
+
+<a name="layer-6"></a>
+
+#### 6 · Layer 6
+
+기본값은 비어 있습니다.
+
+<a name="layer-7"></a>
+
+#### 7 · Layer 7
+
+기본값은 비어 있습니다.
 
 ## Combos
 

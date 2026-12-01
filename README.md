@@ -34,7 +34,9 @@ For split pairing recovery, clear both halves before reflashing the regular firm
 
 Connect the left half using a USB data cable. Open [ZMK Studio](https://zmk.studio/) or [DYA Studio](https://studio.dya.cormoran.works/) in a compatible browser, select the keyboard’s USB serial port, and save your changes. Both editors use ZMK Studio’s keymap protocol over USB. You can edit immediately without an unlock gesture. Use Chrome or Edge for USB access in your browser.
 
-If your saved layout still appears after flashing, select **Restore Stock Settings** in ZMK Studio to restore the default keymap.
+If Studio still shows four layers after flashing, select **Add Layer** until all eight are visible, then save. This keeps your current key assignments.
+
+To restore the factory layout instead, select **Restore Stock Settings** in ZMK Studio. This resets your custom key assignments.
 
 ## Default keymap
 
@@ -46,14 +48,14 @@ If your saved layout still appears after flashing, select **Restore Stock Settin
 | Type numbers or symbols | Hold the left thumb **Backspace** key, then use the Symbols layer. |
 | Switch Bluetooth devices | Hold **Backspace + Space** together, then press **BT 1–4** on the left half’s top row. |
 
-Both builds provide eight layers. Layers 0–3 use the original Forager defaults, with Colemak-DH as the base layout.
+Both builds show all eight layers by default. Layers 0–3 use the original Forager defaults, with Colemak-DH as the base layout.
 
-[0 · Base](#layer-0) · [1 · Navigation](#layer-1) · [2 · Symbols](#layer-2) · [3 · Adjust](#layer-3) · [4–7](#reserved-layers) · [Combos](#combos) · [Macros](#macros)
+[0 · Base](#layer-0) · [1 · Navigation](#layer-1) · [2 · Symbols](#layer-2) · [3 · Adjust](#layer-3) · [4 · Layer 4](#layer-4) · [5 · Layer 5](#layer-5) · [6 · Layer 6](#layer-6) · [7 · Layer 7](#layer-7) · [Combos](#combos) · [Macros](#macros)
 
 The center of each key shows the tap action and the smaller text below shows the hold action. `▽` passes through to the next active layer below. Blue highlights show which keys to keep held.
 
 [Explore the interactive keymap](https://customkeymap.com/?load=https%3A%2F%2Fraw.githubusercontent.com%2FPandaKBLab%2Fforager-zmk-config%2Fsuper-nrf52840%2Fboards%2Fshields%2Fforager%2Fforager.keymap&view=single&layer=0)
-Use the layer tabs in the interactive viewer to show one populated layer at a time.
+Use the layer tabs in the interactive viewer to open any of the eight layers.
 
 <a name="layer-0"></a>
 
@@ -91,9 +93,33 @@ GUI is Windows on Windows or Command (⌘) on macOS. BT 1–4 are Bluetooth prof
 
 <a name="reserved-layers"></a>
 
-### 4–7 · Reserved
+### 4–7 · Custom layers
 
-Layers 4–7 are empty slots. Add a layer in ZMK Studio or DYA Studio, then assign its keys and a way to activate it.
+Layers 4–7 are visible by default. Every key on these layers is transparent (`▽`), so it passes through to the next active layer below. To use a custom layer, assign its keys in ZMK Studio or DYA Studio, then assign a key on a layer you already use to activate it.
+
+<a name="layer-4"></a>
+
+#### 4 · Layer 4
+
+Blank by default.
+
+<a name="layer-5"></a>
+
+#### 5 · Layer 5
+
+Blank by default.
+
+<a name="layer-6"></a>
+
+#### 6 · Layer 6
+
+Blank by default.
+
+<a name="layer-7"></a>
+
+#### 7 · Layer 7
+
+Blank by default.
 
 ## Combos
 

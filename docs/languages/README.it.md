@@ -34,7 +34,9 @@ Per ripristinare l’abbinamento tra le due metà, cancella le impostazioni di e
 
 Collega la metà sinistra con un cavo USB dati. Apri [ZMK Studio](https://zmk.studio/) o [DYA Studio](https://studio.dya.cormoran.works/) in un browser compatibile, seleziona la porta seriale USB della tastiera e salva le modifiche. Entrambi gli editor usano il protocollo di assegnazione dei tasti di ZMK Studio su USB. Puoi iniziare a modificare i tasti senza un gesto di sblocco. Usa Chrome o Edge per il collegamento USB dal browser.
 
-Se dopo l'installazione compare ancora la mappa salvata, seleziona **Restore Stock Settings** in ZMK Studio per ripristinare la mappa predefinita.
+Se Studio mostra ancora quattro livelli dopo l’installazione del firmware, seleziona **Add Layer** fino a visualizzarne otto, quindi salva. Le assegnazioni attuali vengono mantenute.
+
+Per ripristinare la mappa di fabbrica, seleziona **Restore Stock Settings** in ZMK Studio. Le assegnazioni personalizzate verranno ripristinate ai valori predefiniti.
 
 ## Assegnazione predefinita
 
@@ -46,14 +48,14 @@ Se dopo l'installazione compare ancora la mappa salvata, seleziona **Restore Sto
 | Digitare numeri o simboli | Tieni premuto **Backspace** con il pollice sinistro e usa il livello dei simboli. |
 | Cambiare dispositivo Bluetooth | Tieni premuti **Backspace e la barra spaziatrice** insieme, quindi premi **BT 1–4** sulla riga superiore della metà sinistra. |
 
-Entrambe le versioni offrono otto livelli. I livelli 0–3 seguono l’assegnazione originale di Forager, con Colemak-DH come livello base.
+Entrambe le versioni mostrano tutti gli otto livelli per impostazione predefinita. I livelli 0–3 seguono l’assegnazione originale di Forager, con Colemak-DH come livello base.
 
-[0 · Base](#layer-0) · [1 · Navigation](#layer-1) · [2 · Symbols](#layer-2) · [3 · Adjust](#layer-3) · [4–7](#reserved-layers) · [Combos](#combos) · [Macros](#macros)
+[0 · Base](#layer-0) · [1 · Navigation](#layer-1) · [2 · Symbols](#layer-2) · [3 · Adjust](#layer-3) · [4 · Layer 4](#layer-4) · [5 · Layer 5](#layer-5) · [6 · Layer 6](#layer-6) · [7 · Layer 7](#layer-7) · [Combos](#combos) · [Macros](#macros)
 
 Al centro del tasto è indicata l’azione di una pressione breve. Il testo più piccolo in basso indica l’azione di una pressione prolungata. `▽` passa al livello attivo immediatamente inferiore. I tasti in azzurro vanno tenuti premuti.
 
 [Esplora l’assegnazione interattiva](https://customkeymap.com/?load=https%3A%2F%2Fraw.githubusercontent.com%2FPandaKBLab%2Fforager-zmk-config%2Fsuper-nrf52840%2Fboards%2Fshields%2Fforager%2Fforager.keymap&view=single&layer=0)
-Le schede del visualizzatore interattivo mostrano un livello configurato alla volta.
+Le schede del visualizzatore interattivo permettono di aprire ciascuno degli otto livelli.
 
 <a name="layer-0"></a>
 
@@ -91,9 +93,33 @@ GUI corrisponde al tasto Windows su Windows e a Comando (⌘) su macOS. BT 1–4
 
 <a name="reserved-layers"></a>
 
-### 4–7 · Livelli riservati
+### 4–7 · Livelli personalizzati
 
-I livelli 4–7 sono vuoti. Aggiungi un livello in ZMK Studio o DYA Studio e configura i tasti e il modo in cui si attiva.
+I livelli 4–7 sono visibili per impostazione predefinita. Tutti i tasti sono trasparenti (`▽`) e passano l’input al livello attivo immediatamente inferiore. Assegna i tasti in ZMK Studio o DYA Studio e configura su un livello esistente un tasto che attivi il livello personalizzato.
+
+<a name="layer-4"></a>
+
+#### 4 · Layer 4
+
+Vuoto per impostazione predefinita.
+
+<a name="layer-5"></a>
+
+#### 5 · Layer 5
+
+Vuoto per impostazione predefinita.
+
+<a name="layer-6"></a>
+
+#### 6 · Layer 6
+
+Vuoto per impostazione predefinita.
+
+<a name="layer-7"></a>
+
+#### 7 · Layer 7
+
+Vuoto per impostazione predefinita.
 
 ## Combos
 
