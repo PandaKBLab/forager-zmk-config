@@ -4,6 +4,8 @@
 
 Firmware ZMK para o [teclado dividido Forager de 34 teclas](https://github.com/carrefinho/forager). A metade esquerda é a central e se conecta ao computador. A metade direita se comunica sem fio com a esquerda.
 
+[Mapeamento padrão e início rápido](#mapeamento-padrão)
+
 ## Escolha o firmware
 
 Se não souber qual é o controlador, pressione duas vezes seguidas o botão RESET e abra `INFO_UF2.TXT` na unidade de inicialização.
@@ -36,9 +38,28 @@ Se o mapa salvo continuar aparecendo após instalar o firmware, selecione **Rest
 
 ## Mapeamento padrão
 
-As duas versões têm quatro camadas. As tabelas mostram as teclas da esquerda para a direita, na posição de digitação. `—` significa que o firmware usa a próxima camada ativa abaixo.
+### Início rápido
+
+| O que você quer fazer | Como fazer |
+| --- | --- |
+| Mover o cursor | Mantenha **Espaço (Space)** pressionado com o polegar direito e use as setas da metade direita. |
+| Digitar números ou símbolos | Mantenha **Backspace** pressionado com o polegar esquerdo e use a camada de símbolos. |
+| Trocar de dispositivo Bluetooth | Mantenha **Backspace + Espaço** pressionados ao mesmo tempo e pressione **BT 1–4** na fileira superior da metade esquerda. |
+
+A legenda central indica o toque breve e a legenda pequena na parte de baixo indica a ação ao manter a tecla pressionada. `▽` na imagem e `—` na tabela indicam que a tecla usa a função da próxima camada ativa abaixo. As teclas azuis indicam quais devem ficar pressionadas para acessar a camada.
+
+[Explorar o mapeamento interativo](https://customkeymap.com/?load=https%3A%2F%2Fraw.githubusercontent.com%2FPandaKBLab%2Fforager-zmk-config%2Fsuper-nrf52840%2Fboards%2Fshields%2Fforager%2Fforager.keymap&view=single&layer=0)
+
+As duas versões têm quatro camadas. As tabelas mostram as teclas da esquerda para a direita, na posição de digitação.
 
 ### 0 · Base (QWERTY)
+
+Esta é a camada padrão de digitação.
+
+![Base (QWERTY)](../keymap/base.svg)
+
+<details>
+<summary>Ver as posições das teclas em texto</summary>
 
 | Fileira | Metade esquerda | Metade direita |
 | --- | --- | --- |
@@ -47,7 +68,16 @@ As duas versões têm quatro camadas. As tabelas mostram as teclas da esquerda p
 | Inferior | <kbd>Z</kbd> <kbd>X</kbd> <kbd>C</kbd> <kbd>V</kbd> <kbd>B</kbd> | <kbd>N</kbd> <kbd>M</kbd> <kbd>,</kbd> <kbd>.</kbd> <kbd>/</kbd> |
 | Polegares | <kbd>Backspace / SYM</kbd> <kbd>Shift</kbd> | <kbd>Shift</kbd> <kbd>Space / NAV</kbd> |
 
+</details>
+
 ### 1 · Navegação
+
+Mantenha **Espaço (Space)** pressionado com o polegar direito.
+
+![Navegação](../keymap/navigation.svg)
+
+<details>
+<summary>Ver as posições das teclas em texto</summary>
 
 | Fileira | Metade esquerda | Metade direita |
 | --- | --- | --- |
@@ -56,7 +86,16 @@ As duas versões têm quatro camadas. As tabelas mostram as teclas da esquerda p
 | Inferior | — — — — — | — <kbd>Home</kbd> <kbd>End</kbd> <kbd>Ctrl+Space</kbd> <kbd>Ctrl+Space</kbd> |
 | Polegares | <kbd>SYM</kbd> <kbd>Shift</kbd> | — — |
 
+</details>
+
 ### 2 · Símbolos
+
+Mantenha **Backspace** pressionado com o polegar esquerdo.
+
+![Símbolos](../keymap/symbols.svg)
+
+<details>
+<summary>Ver as posições das teclas em texto</summary>
 
 | Fileira | Metade esquerda | Metade direita |
 | --- | --- | --- |
@@ -65,7 +104,16 @@ As duas versões têm quatro camadas. As tabelas mostram as teclas da esquerda p
 | Inferior | — — — — — | — — — — <kbd>Enter</kbd> |
 | Polegares | — — | <kbd>Shift</kbd> <kbd>NAV</kbd> |
 
+</details>
+
 ### 3 · Ajustes
+
+Mantenha **Backspace** com o polegar esquerdo e **Espaço (Space)** com o direito pressionados ao mesmo tempo.
+
+![Ajustes](../keymap/adjust.svg)
+
+<details>
+<summary>Ver as posições das teclas em texto</summary>
 
 | Fileira | Metade esquerda | Metade direita |
 | --- | --- | --- |
@@ -74,16 +122,15 @@ As duas versões têm quatro camadas. As tabelas mostram as teclas da esquerda p
 | Inferior | <kbd>Bootloader</kbd> — — — — | — — — — <kbd>Bootloader</kbd> |
 | Polegares | — — | — — |
 
+</details>
+
 GUI é a tecla Windows no Windows e Command (⌘) no macOS. BT 1–4 são perfis Bluetooth. Clear BT limpa os pareamentos salvos.
 
 ## Teclas dos polegares e atalhos
 
-- Toque na tecla Backspace do polegar esquerdo para apagar para trás. Mantenha-a pressionada para ativar a camada Símbolos.
-- Toque na tecla Espaço do polegar direito para inserir um espaço. Mantenha-a pressionada para ativar a camada Navegação.
-- Mantenha Backspace e Espaço pressionados juntos para ativar Ajustes. A fileira superior esquerda seleciona os perfis Bluetooth 1–4 ou apaga todos os pareamentos com dispositivos anfitriões.
 - Mantenha Shift pressionado e toque em Backspace para enviar Alt + Backspace (Option + Backspace no macOS).
 - Em Símbolos, toque em uma tecla com dois caracteres para inserir o primeiro ou mantenha-a pressionada para inserir o caractere com Shift. Os modificadores de uso único se aplicam à próxima tecla. Os pares de caracteres seguem o layout de teclado dos Estados Unidos.
-- O mapeamento padrão não contém combinações posicionais do ZMK. O atalho de Ajustes funciona mantendo pressionadas as duas teclas de camada.
+- Adjust fica ativa enquanto Navigation e Symbols estiverem ativas ao mesmo tempo.
 
 ## Código-fonte e compilações
 

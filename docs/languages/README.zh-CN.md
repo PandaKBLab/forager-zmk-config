@@ -4,6 +4,8 @@
 
 [Forager 34 键分体键盘](https://github.com/carrefinho/forager)的 ZMK 固件。左半连接电脑，右半通过无线连接左半。
 
+[默认键位与快速上手](#默认键位)
+
 ## 选择固件
 
 如果不确定主控型号，快速按两次 RESET，再打开引导盘中的 `INFO_UF2.TXT`。
@@ -36,9 +38,28 @@
 
 ## 默认键位
 
-两个分支均有四层。键位按打字视角从左到右排列。`—` 表示使用下方最近一个激活层的绑定。
+### 快速上手
+
+| 想做什么 | 怎么按 |
+| --- | --- |
+| 使用方向键 | 按住右拇指的 **空格（Space）**，再按右半的方向键。 |
+| 输入数字或符号 | 按住左拇指的 **退格（Backspace）**，再按 Symbols 层的对应按键。 |
+| 切换蓝牙设备 | 同时按住 **退格 + 空格**，再按左半上排的 **BT 1–4**。 |
+
+图中，键中央显示轻按功能，底部的小字显示长按功能。图中的 `▽` 和文字表中的 `—` 都表示沿用下面最近一个仍处于激活状态的层。浅蓝色标出进入该层时需要按住的键。
+
+[交互查看键位](https://customkeymap.com/?load=https%3A%2F%2Fraw.githubusercontent.com%2FPandaKBLab%2Fforager-zmk-config%2Fsuper-nrf52840%2Fboards%2Fshields%2Fforager%2Fforager.keymap&view=single&layer=0)
+
+两个分支均有四层。键位按打字视角从左到右排列。
 
 ### 0 · Base（QWERTY 基础层）
+
+日常打字使用的默认层。
+
+![Base（QWERTY 基础层）](../keymap/base.svg)
+
+<details>
+<summary>查看文字键位表</summary>
 
 | 行 | 左半 | 右半 |
 | --- | --- | --- |
@@ -47,7 +68,16 @@
 | 下排 | <kbd>Z</kbd> <kbd>X</kbd> <kbd>C</kbd> <kbd>V</kbd> <kbd>B</kbd> | <kbd>N</kbd> <kbd>M</kbd> <kbd>,</kbd> <kbd>.</kbd> <kbd>/</kbd> |
 | 拇指键 | <kbd>Backspace / SYM</kbd> <kbd>Shift</kbd> | <kbd>Shift</kbd> <kbd>Space / NAV</kbd> |
 
+</details>
+
 ### 1 · Navigation（导航层）
+
+按住右拇指的 **空格（Space）**。
+
+![Navigation（导航层）](../keymap/navigation.svg)
+
+<details>
+<summary>查看文字键位表</summary>
 
 | 行 | 左半 | 右半 |
 | --- | --- | --- |
@@ -56,7 +86,16 @@
 | 下排 | — — — — — | — <kbd>Home</kbd> <kbd>End</kbd> <kbd>Ctrl+Space</kbd> <kbd>Ctrl+Space</kbd> |
 | 拇指键 | <kbd>SYM</kbd> <kbd>Shift</kbd> | — — |
 
+</details>
+
 ### 2 · Symbols（符号层）
+
+按住左拇指的 **退格（Backspace）**。
+
+![Symbols（符号层）](../keymap/symbols.svg)
+
+<details>
+<summary>查看文字键位表</summary>
 
 | 行 | 左半 | 右半 |
 | --- | --- | --- |
@@ -65,7 +104,16 @@
 | 下排 | — — — — — | — — — — <kbd>Enter</kbd> |
 | 拇指键 | — — | <kbd>Shift</kbd> <kbd>NAV</kbd> |
 
+</details>
+
 ### 3 · Adjust（设置层）
+
+同时按住左拇指的 **退格（Backspace）** 和右拇指的 **空格（Space）**。
+
+![Adjust（设置层）](../keymap/adjust.svg)
+
+<details>
+<summary>查看文字键位表</summary>
 
 | 行 | 左半 | 右半 |
 | --- | --- | --- |
@@ -74,16 +122,15 @@
 | 下排 | <kbd>Bootloader</kbd> — — — — | — — — — <kbd>Bootloader</kbd> |
 | 拇指键 | — — | — — |
 
+</details>
+
 GUI 在 Windows 上是 Windows 键，在 macOS 上是 Command（⌘）键。BT 1–4 是蓝牙配置，Clear BT 清除已保存的主机配对。
 
 ## 拇指键与快捷操作
 
-- 轻按左拇指的退格键（Backspace）输入退格，按住进入 Symbols 符号层。
-- 轻按右拇指的空格键（Space）输入空格，按住进入 Navigation 导航层。
-- 同时按住退格和空格进入 Adjust 设置层。左手上排可切换 1–4 号蓝牙设备或清除所有主机配对。
 - 按住 Shift 再轻按退格，发送 Alt + Backspace（macOS 上为 Option + Backspace）。
 - 在符号层，带两个字符的按键轻按输出第一个字符，按住输出加 Shift 后的字符。表中的字符按美式键盘布局显示。黏滞修饰键作用于下一键。
-- 默认键位未定义按位置触发的 ZMK Combo。同时按住两个层键触发 Adjust。
+- Adjust 是条件层。Navigation 和 Symbols 同时启用时，Adjust 生效。
 
 ## 源码与构建
 

@@ -4,6 +4,8 @@
 
 Micrologiciel ZMK pour le [clavier scindé Forager à 34 touches](https://github.com/carrefinho/forager). La moitié gauche joue le rôle central et se connecte à l’ordinateur. La moitié droite communique sans fil avec la gauche.
 
+[Disposition par défaut et prise en main](#disposition-par-défaut)
+
 ## Choisir le micrologiciel
 
 Si vous n’êtes pas sûr du contrôleur installé, appuyez deux fois rapidement sur son bouton RESET et ouvrez `INFO_UF2.TXT` sur le lecteur de démarrage.
@@ -36,9 +38,28 @@ Si la disposition enregistrée est toujours active après le flashage, choisisse
 
 ## Disposition par défaut
 
-Les deux versions comportent quatre couches. Les tableaux présentent les touches de gauche à droite, dans le sens de la frappe. `—` signifie que le micrologiciel utilise la couche active inférieure suivante.
+### Prise en main rapide
+
+| Action | Comment faire |
+| --- | --- |
+| Déplacer le curseur | Maintenez **Espace (Space)** avec le pouce droit et utilisez les flèches de la moitié droite. |
+| Saisir des chiffres ou des symboles | Maintenez **Retour arrière (Backspace)** avec le pouce gauche, puis utilisez la couche Symboles. |
+| Changer d’appareil Bluetooth | Maintenez **Retour arrière + Espace** ensemble, puis appuyez sur **BT 1–4** sur la rangée du haut de la moitié gauche. |
+
+L’inscription au centre correspond à un appui bref et la petite inscription en bas à un appui prolongé. `▽` sur une image et `—` dans un tableau indiquent que la touche reprend la fonction de la prochaine couche active en dessous. Les touches bleues indiquent celles à maintenir pour accéder à la couche.
+
+[Explorer la disposition interactive](https://customkeymap.com/?load=https%3A%2F%2Fraw.githubusercontent.com%2FPandaKBLab%2Fforager-zmk-config%2Fsuper-nrf52840%2Fboards%2Fshields%2Fforager%2Fforager.keymap&view=single&layer=0)
+
+Les deux versions comportent quatre couches. Les tableaux présentent les touches de gauche à droite, dans le sens de la frappe.
 
 ### 0 · Base (QWERTY)
+
+Cette couche est active par défaut pour la saisie.
+
+![Base (QWERTY)](../keymap/base.svg)
+
+<details>
+<summary>Voir les positions des touches en texte</summary>
 
 | Rangée | Moitié gauche | Moitié droite |
 | --- | --- | --- |
@@ -47,7 +68,16 @@ Les deux versions comportent quatre couches. Les tableaux présentent les touche
 | Basse | <kbd>Z</kbd> <kbd>X</kbd> <kbd>C</kbd> <kbd>V</kbd> <kbd>B</kbd> | <kbd>N</kbd> <kbd>M</kbd> <kbd>,</kbd> <kbd>.</kbd> <kbd>/</kbd> |
 | Pouces | <kbd>Backspace / SYM</kbd> <kbd>Shift</kbd> | <kbd>Shift</kbd> <kbd>Space / NAV</kbd> |
 
+</details>
+
 ### 1 · Navigation
+
+Maintenez **Espace (Space)** avec le pouce droit.
+
+![Navigation](../keymap/navigation.svg)
+
+<details>
+<summary>Voir les positions des touches en texte</summary>
 
 | Rangée | Moitié gauche | Moitié droite |
 | --- | --- | --- |
@@ -56,7 +86,16 @@ Les deux versions comportent quatre couches. Les tableaux présentent les touche
 | Basse | — — — — — | — <kbd>Home</kbd> <kbd>End</kbd> <kbd>Ctrl+Space</kbd> <kbd>Ctrl+Space</kbd> |
 | Pouces | <kbd>SYM</kbd> <kbd>Shift</kbd> | — — |
 
+</details>
+
 ### 2 · Symboles
+
+Maintenez **Retour arrière (Backspace)** avec le pouce gauche.
+
+![Symboles](../keymap/symbols.svg)
+
+<details>
+<summary>Voir les positions des touches en texte</summary>
 
 | Rangée | Moitié gauche | Moitié droite |
 | --- | --- | --- |
@@ -65,7 +104,16 @@ Les deux versions comportent quatre couches. Les tableaux présentent les touche
 | Basse | — — — — — | — — — — <kbd>Enter</kbd> |
 | Pouces | — — | <kbd>Shift</kbd> <kbd>NAV</kbd> |
 
+</details>
+
 ### 3 · Réglages
+
+Maintenez **Retour arrière (Backspace)** à gauche et **Espace (Space)** à droite en même temps.
+
+![Réglages](../keymap/adjust.svg)
+
+<details>
+<summary>Voir les positions des touches en texte</summary>
 
 | Rangée | Moitié gauche | Moitié droite |
 | --- | --- | --- |
@@ -74,16 +122,15 @@ Les deux versions comportent quatre couches. Les tableaux présentent les touche
 | Basse | <kbd>Bootloader</kbd> — — — — | — — — — <kbd>Bootloader</kbd> |
 | Pouces | — — | — — |
 
+</details>
+
 GUI correspond à la touche Windows sous Windows et à Commande (⌘) sous macOS. BT 1–4 désignent les profils Bluetooth. Clear BT efface les associations enregistrées.
 
 ## Touches des pouces et raccourcis
 
-- Appuyez brièvement sur la touche Retour arrière du pouce gauche pour envoyer Retour arrière. Maintenez-la pour activer la couche Symboles.
-- Appuyez brièvement sur la touche Espace du pouce droit pour saisir un espace. Maintenez-la pour activer la couche Navigation.
-- Maintenez Retour arrière et Espace ensemble pour activer Réglages. La rangée supérieure gauche permet de sélectionner les profils Bluetooth 1 à 4 ou d’effacer toutes les associations avec des appareils hôtes.
 - Maintenez Maj et appuyez brièvement sur Retour arrière pour envoyer Alt + Retour arrière (Option + Retour arrière sous macOS).
 - Dans Symboles, appuyez brièvement sur une touche à deux caractères pour saisir le premier, ou maintenez-la pour saisir le caractère avec Maj. Les modificateurs à usage unique s’appliquent à la touche suivante. Les paires de caractères correspondent à la disposition américaine.
-- La disposition par défaut ne contient aucune combinaison positionnelle ZMK. Le raccourci Réglages s’active en maintenant les deux touches de couche.
+- Adjust reste active tant que Navigation et Symbols sont actives en même temps.
 
 ## Code source et builds
 
