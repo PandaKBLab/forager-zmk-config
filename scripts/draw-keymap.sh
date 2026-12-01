@@ -22,7 +22,7 @@ draw_layer() {
     --select-layers "$name"
 }
 
-draw_layer base 'Base (QWERTY)'
+draw_layer base 'Base (Colemak-DH)'
 draw_layer navigation Navigation
 draw_layer symbols Symbols
 draw_layer adjust Adjust
