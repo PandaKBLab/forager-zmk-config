@@ -36,21 +36,26 @@ Conecta la mitad izquierda con un cable USB de datos. Abre [ZMK Studio](https://
 
 Si Studio sigue mostrando cuatro capas tras instalar el firmware, selecciona **Add Layer** hasta que aparezcan las ocho y guarda los cambios. Se conservarán las asignaciones actuales.
 
-Para restaurar la distribución de fábrica, selecciona **Restore Stock Settings** en ZMK Studio. Se restablecerán tus asignaciones personalizadas.
+Las asignaciones guardadas antes en Studio pueden seguir teniendo prioridad tras instalar el firmware. Para usar la nueva asignación predeterminada, elige **Restore Stock Settings** en ZMK Studio. Esto borra las asignaciones personalizadas.
+
+Si el puntero no responde por Bluetooth después de actualizar, elimina Forager en los ajustes Bluetooth del ordenador y vuelve a emparejarlo.
 
 ## Asignación de teclas predeterminada
 
 ### Inicio rápido
 
-| Qué quieres hacer | Cómo hacerlo |
+| Acción | Cómo hacerlo |
 | --- | --- |
-| Mover el cursor | Mantén pulsada la **barra espaciadora (Space)** con el pulgar derecho y usa las flechas de la mitad derecha. |
-| Escribir números o símbolos | Mantén pulsado **Retroceso (Backspace)** con el pulgar izquierdo y usa la capa de símbolos. |
-| Cambiar de dispositivo Bluetooth | Mantén pulsados **Retroceso y la barra espaciadora** a la vez y después pulsa **BT 1–4** en la fila superior de la mitad izquierda. |
+| Esc | Pulsa brevemente la tecla interior del pulgar izquierdo. |
+| Tab | Pulsa **U + I** a la vez en Base. |
+| Borrar hacia delante | Pulsa brevemente **X + C + V** a la vez en Base. |
+| Mover el cursor | Mantén **Backspace** y usa las flechas de la mitad derecha. |
+| Escribir números o símbolos | Mantén **Space** para usar Numbers + Symbols. |
+| Cambiar de perfil Bluetooth | Mantén **M + , + .** en Base y pulsa **J**, **K** o **L** en la fila central derecha para elegir el perfil **1**, **2** o **3**. |
 
-Ambas versiones muestran las ocho capas de forma predeterminada. Las capas 0–3 siguen la configuración original de Forager, con Colemak-DH como capa base.
+Ambas versiones muestran ocho capas. Las seis primeras usan la distribución QWERTY del diagrama de PandaKB Forager. Las capas 6 y 7 están libres.
 
-[0 · Base](#layer-0) · [1 · Navigation](#layer-1) · [2 · Symbols](#layer-2) · [3 · Adjust](#layer-3) · [4 · Layer 4](#layer-4) · [5 · Layer 5](#layer-5) · [6 · Layer 6](#layer-6) · [7 · Layer 7](#layer-7) · [Combos](#combos) · [Macros](#macros)
+[0 · Base](#layer-0) · [1 · Arrows + Braces](#layer-1) · [2 · Numbers + Symbols](#layer-2) · [3 · Functions + BT](#layer-3) · [4 · Media + Mouse](#layer-4) · [5 · System](#layer-5) · [6 · Layer 6](#layer-6) · [7 · Layer 7](#layer-7) · [Combos](#combos) · [Macros](#macros)
 
 El centro de la tecla indica qué hace al pulsarla brevemente. El texto pequeño de abajo indica qué hace al mantenerla pulsada. `▽` remite a la siguiente capa activa inferior. Las teclas azules se deben mantener pulsadas.
 
@@ -59,55 +64,57 @@ Las pestañas del visor interactivo permiten abrir cualquiera de las ocho capas.
 
 <a name="layer-0"></a>
 
-### 0 · Base (Colemak-DH)
+### 0 · Base (QWERTY)
 
-Esta es la capa predeterminada para escribir.
+Capa predeterminada para escribir.
 
-![Base (Colemak-DH)](../keymap/base.svg)
+![Base (QWERTY)](../keymap/base.svg)
 
 <a name="layer-1"></a>
 
-### 1 · Navegación
+### 1 · Arrows + Braces
 
-Mantén pulsada la **barra espaciadora (Space)** con el pulgar derecho.
+Mantén **Backspace**, la tecla exterior del pulgar izquierdo.
 
-![Navegación](../keymap/navigation.svg)
+![Arrows + Braces](../keymap/arrows.svg)
 
 <a name="layer-2"></a>
 
-### 2 · Símbolos
+### 2 · Numbers + Symbols
 
-Mantén pulsado **Retroceso (Backspace)** con el pulgar izquierdo.
+Mantén **Space**, la tecla exterior del pulgar derecho.
 
-![Símbolos](../keymap/symbols.svg)
+![Numbers + Symbols](../keymap/numbers.svg)
 
 <a name="layer-3"></a>
 
-### 3 · Ajustes
+### 3 · Functions + BT
 
-Mantén pulsados **Retroceso (Backspace)** con el pulgar izquierdo y la **barra espaciadora (Space)** con el derecho al mismo tiempo.
+Mantén **M + , + .** en Base. Las posiciones **J**, **K** y **L** a la derecha seleccionan los perfiles Bluetooth 1–3.
 
-![Ajustes](../keymap/adjust.svg)
-
-GUI corresponde a la tecla Windows en Windows y a Comando (⌘) en macOS. BT 1–4 son perfiles Bluetooth. Clear BT borra los emparejamientos guardados.
-
-<a name="reserved-layers"></a>
-
-### 4–7 · Capas personalizadas
-
-Las capas 4–7 se muestran de forma predeterminada. Todas sus teclas son transparentes (`▽`) y remiten a la siguiente capa activa inferior. Asigna las teclas en ZMK Studio o DYA Studio y configura una tecla en una capa existente para activar la capa personalizada.
+![Functions + BT](../keymap/functions.svg)
 
 <a name="layer-4"></a>
 
-#### 4 · Layer 4
+### 4 · Media + Mouse
 
-Vacía de forma predeterminada.
+Mantén **X + C + V** en Base. La mitad derecha controla el puntero, el desplazamiento, el volumen y la reproducción.
+
+![Media + Mouse](../keymap/media.svg)
 
 <a name="layer-5"></a>
 
-#### 5 · Layer 5
+### 5 · System
 
-Vacía de forma predeterminada.
+Esta capa incluye funciones de Bluetooth y del gestor de arranque. En Studio, asigna una tecla que active **System** mientras la mantienes pulsada.
+
+![System](../keymap/system.svg)
+
+<a name="reserved-layers"></a>
+
+### 6–7 · Capas personalizadas
+
+Las teclas de las capas 6 y 7 son transparentes (`▽`). Asígnales funciones en Studio y configura una tecla de acceso en una capa existente.
 
 <a name="layer-6"></a>
 
@@ -123,23 +130,48 @@ Vacía de forma predeterminada.
 
 ## Combos
 
-La asignación predeterminada no incluye combinaciones ZMK específicas. Mantén pulsadas a la vez Retroceso con el pulgar izquierdo y Espacio con el derecho para activar la capa condicional Adjust.
+Pulsa a la vez las teclas físicas en la capa indicada. Las letras se refieren a su posición en Base.
+
+![Combos](../keymap/combos.svg)
+
+| Capa | Teclas | Acción |
+| --- | --- | --- |
+| Base | U + I | Tab |
+| Base | X + C + V | **Pulsación breve** Delete · **Mantener** Media + Mouse |
+| Base | M + , + . | **Pulsación breve** GUI + Space · **Mantener** Functions + BT |
+| Base | W + E + R | Caps Word |
+| Base | J + K + L | Ctrl + Alt + Mayús + GUI + Espacio |
+| Arrows + Braces | U + I | `)` |
+| Arrows + Braces | I + O | `}` |
+| Arrows + Braces | Y + U | `]` |
+| Arrows + Braces | N + M | Insertar dos barras verticales y dejar el cursor entre ellas |
+| Numbers + Symbols | W + E | `->` |
+| Numbers + Symbols | E + R | `=>` |
+| Todas | X + C | Copiar (GUI + C) |
+| Todas | C + V | Pegar (GUI + V) |
+| Todas | S + D + F | Guardar (GUI + S) |
+
+GUI es Comando (⌘) en macOS y la tecla Windows en Windows. Los nombres de los atajos describen su acción habitual en macOS.
 
 ## Macros
 
-La asignación predeterminada no incluye macros de ejecución.
+Los combos correspondientes ejecutan estas macros integradas. DYA Studio permite editar las asignaciones normales. Las tablas indican los combos y macros incluidos.
+
+| Capa | Teclas | Acción |
+| --- | --- | --- |
+| Numbers + Symbols | W + E | `->` |
+| Numbers + Symbols | E + R | `=>` |
+| Arrows + Braces | N + M | &#124;&#124; · Insertar dos barras verticales y dejar el cursor entre ellas |
 
 ## Otras funciones de las teclas
 
-- **Modificadores de la fila de inicio.** Pulsa brevemente para escribir la letra. Mantén la tecla pulsada al pulsar una tecla de la mitad opuesta para usar el modificador indicado abajo.
-- **Smart Shift.** Pulsa brevemente cualquiera de las teclas interiores de pulgar para aplicar Mayús a la tecla siguiente. Pulsa Smart Shift mientras Mayús está activa para activar Caps Word.
-- **Auto Shift.** Pulsa brevemente para escribir el carácter principal o mantén pulsada la tecla para escribir el carácter indicado abajo. Los signos de los diagramas siguen la distribución estadounidense.
-- **Modificadores de un solo uso.** En Symbols, pulsa Sticky Ctrl, Alt, GUI o Ctrl+Alt para aplicarlo a la siguiente tecla.
-- Mantén pulsada Mayús y toca Retroceso para enviar Alt + Retroceso (Opción + Retroceso en macOS).
+- **Modificadores en la fila central.** Pulsa brevemente para escribir el carácter. Mantén la tecla al pulsar en la otra mitad para usar el modificador indicado.
+- **Teclas de pulgar.** Las dos interiores envían Esc y Enter con una pulsación breve, Ctrl + Alt + Mayús + GUI y Ctrl + Alt + Mayús al mantenerlas.
+- **Auto Shift.** Mantén `/` en Base para escribir `?` con la distribución estadounidense.
 
 ## Código fuente y compilaciones
 
-La asignación predeterminada sigue la distribución original de Forager publicada por carrefinho. [Forager ZMK keymap](https://github.com/carrefinho/forager-zmk-module/blob/3cafe6b7b26d7b538949e138fc00a148def4b2ed/boards/shields/forager/forager.keymap)
+La asignación predeterminada sigue la distribución anterior de PandaKB Forager. [Diagrama anterior de Forager](https://github.com/PandaKBLab/zmk-for-forager/blob/37d9fade59f98c8341ed2b3def4bc825a9b61905/keymap-drawer/forager.svg)
 
 La asignación de teclas y la disposición física están en [`boards/shields/forager`](../../boards/shields/forager). La matriz de compilación está en [`build.yaml`](../../build.yaml). Sube los cambios para activar GitHub Actions o inicia una compilación manualmente con Run workflow. El teclado usa el indicador de estado LED RGB de [caksoylar](https://github.com/caksoylar/zmk-rgbled-widget).
 

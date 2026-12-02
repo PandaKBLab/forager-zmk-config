@@ -36,21 +36,26 @@ Conecte a metade esquerda com um cabo USB de dados. Abra [ZMK Studio](https://zm
 
 Se o Studio ainda mostrar quatro camadas após instalar o firmware, selecione **Add Layer** até que as oito apareçam e salve. As atribuições de teclas atuais serão mantidas.
 
-Para restaurar o layout de fábrica, selecione **Restore Stock Settings** no ZMK Studio. Isso redefine suas atribuições de teclas personalizadas.
+As atribuições salvas anteriormente no Studio podem continuar tendo prioridade após a gravação. Para usar o novo layout padrão, selecione **Restore Stock Settings** no ZMK Studio. Isso apaga as atribuições personalizadas.
+
+Se o ponteiro não responder por Bluetooth após a atualização, remova o Forager dos dispositivos Bluetooth do computador e faça o pareamento novamente.
 
 ## Mapeamento padrão
 
 ### Início rápido
 
-| O que você quer fazer | Como fazer |
+| Ação | Como fazer |
 | --- | --- |
-| Mover o cursor | Mantenha **Espaço (Space)** pressionado com o polegar direito e use as setas da metade direita. |
-| Digitar números ou símbolos | Mantenha **Backspace** pressionado com o polegar esquerdo e use a camada de símbolos. |
-| Trocar de dispositivo Bluetooth | Mantenha **Backspace + Espaço** pressionados ao mesmo tempo e pressione **BT 1–4** na fileira superior da metade esquerda. |
+| Esc | Toque na tecla interna do polegar esquerdo. |
+| Tab | Pressione **U + I** juntas em Base. |
+| Apagar para a frente | Toque **X + C + V** juntas em Base. |
+| Mover o cursor | Segure **Backspace** e use as setas na metade direita. |
+| Digitar números ou símbolos | Segure **Space** para acessar Numbers + Symbols. |
+| Trocar o perfil Bluetooth | Segure **M + , + .** em Base e pressione **J**, **K** ou **L** na fileira central direita para escolher o perfil **1**, **2** ou **3**. |
 
-As duas versões mostram as oito camadas por padrão. As camadas 0–3 seguem o padrão original do Forager, com Colemak-DH como camada base.
+As duas versões exibem oito camadas. As seis primeiras usam o layout QWERTY do diagrama PandaKB Forager. As camadas 6 e 7 estão livres.
 
-[0 · Base](#layer-0) · [1 · Navigation](#layer-1) · [2 · Symbols](#layer-2) · [3 · Adjust](#layer-3) · [4 · Layer 4](#layer-4) · [5 · Layer 5](#layer-5) · [6 · Layer 6](#layer-6) · [7 · Layer 7](#layer-7) · [Combos](#combos) · [Macros](#macros)
+[0 · Base](#layer-0) · [1 · Arrows + Braces](#layer-1) · [2 · Numbers + Symbols](#layer-2) · [3 · Functions + BT](#layer-3) · [4 · Media + Mouse](#layer-4) · [5 · System](#layer-5) · [6 · Layer 6](#layer-6) · [7 · Layer 7](#layer-7) · [Combos](#combos) · [Macros](#macros)
 
 O centro da tecla indica a ação de um toque. O texto pequeno embaixo indica a ação ao manter a tecla pressionada. `▽` passa o toque à próxima camada ativa abaixo. As teclas azuis devem ficar pressionadas.
 
@@ -59,55 +64,57 @@ As abas da visualização interativa permitem abrir qualquer uma das oito camada
 
 <a name="layer-0"></a>
 
-### 0 · Base (Colemak-DH)
+### 0 · Base (QWERTY)
 
-Esta é a camada padrão de digitação.
+Camada usada por padrão para digitar.
 
-![Base (Colemak-DH)](../keymap/base.svg)
+![Base (QWERTY)](../keymap/base.svg)
 
 <a name="layer-1"></a>
 
-### 1 · Navegação
+### 1 · Arrows + Braces
 
-Mantenha **Espaço (Space)** pressionado com o polegar direito.
+Segure **Backspace**, a tecla externa do polegar esquerdo.
 
-![Navegação](../keymap/navigation.svg)
+![Arrows + Braces](../keymap/arrows.svg)
 
 <a name="layer-2"></a>
 
-### 2 · Símbolos
+### 2 · Numbers + Symbols
 
-Mantenha **Backspace** pressionado com o polegar esquerdo.
+Segure **Space**, a tecla externa do polegar direito.
 
-![Símbolos](../keymap/symbols.svg)
+![Numbers + Symbols](../keymap/numbers.svg)
 
 <a name="layer-3"></a>
 
-### 3 · Ajustes
+### 3 · Functions + BT
 
-Mantenha **Backspace** com o polegar esquerdo e **Espaço (Space)** com o direito pressionados ao mesmo tempo.
+Segure **M + , + .** em Base. As posições **J**, **K** e **L** à direita selecionam os perfis Bluetooth 1–3.
 
-![Ajustes](../keymap/adjust.svg)
-
-GUI é a tecla Windows no Windows e Command (⌘) no macOS. BT 1–4 são perfis Bluetooth. Clear BT limpa os pareamentos salvos.
-
-<a name="reserved-layers"></a>
-
-### 4–7 · Camadas personalizadas
-
-As camadas 4–7 aparecem por padrão. Todas as teclas são transparentes (`▽`) e passam o toque à próxima camada ativa abaixo. Atribua as teclas no ZMK Studio ou DYA Studio e configure, em uma camada existente, uma tecla para ativar a camada personalizada.
+![Functions + BT](../keymap/functions.svg)
 
 <a name="layer-4"></a>
 
-#### 4 · Layer 4
+### 4 · Media + Mouse
 
-Vazia por padrão.
+Segure **X + C + V** em Base. A metade direita controla o ponteiro, a rolagem, o volume e a reprodução.
+
+![Media + Mouse](../keymap/media.svg)
 
 <a name="layer-5"></a>
 
-#### 5 · Layer 5
+### 5 · System
 
-Vazia por padrão.
+Esta camada contém funções do Bluetooth e do carregador de inicialização. No Studio, atribua uma tecla que ative **System** enquanto estiver pressionada.
+
+![System](../keymap/system.svg)
+
+<a name="reserved-layers"></a>
+
+### 6–7 · Camadas personalizadas
+
+As teclas das camadas 6 e 7 são transparentes (`▽`). Atribua funções no Studio e configure em uma camada existente uma tecla de acesso.
 
 <a name="layer-6"></a>
 
@@ -123,23 +130,48 @@ Vazia por padrão.
 
 ## Combos
 
-O mapeamento padrão não tem combinações ZMK dedicadas. Segure Backspace com o polegar esquerdo e Espaço com o direito ao mesmo tempo para ativar a camada condicional Adjust.
+Pressione as teclas indicadas ao mesmo tempo na camada correspondente. As letras identificam as posições em Base.
+
+![Combos](../keymap/combos.svg)
+
+| Camada | Teclas | Ação |
+| --- | --- | --- |
+| Base | U + I | Tab |
+| Base | X + C + V | **Toque** Delete · **Segure** Media + Mouse |
+| Base | M + , + . | **Toque** GUI + Space · **Segure** Functions + BT |
+| Base | W + E + R | Caps Word |
+| Base | J + K + L | Ctrl + Alt + Shift + GUI + Espaço |
+| Arrows + Braces | U + I | `)` |
+| Arrows + Braces | I + O | `}` |
+| Arrows + Braces | Y + U | `]` |
+| Arrows + Braces | N + M | Inserir duas barras verticais e colocar o cursor entre elas |
+| Numbers + Symbols | W + E | `->` |
+| Numbers + Symbols | E + R | `=>` |
+| Todas | X + C | Copiar (GUI + C) |
+| Todas | C + V | Colar (GUI + V) |
+| Todas | S + D + F | Salvar (GUI + S) |
+
+GUI é Command (⌘) no macOS e a tecla Windows no Windows. Os nomes dos atalhos indicam a ação usual no macOS.
 
 ## Macros
 
-O mapeamento padrão não tem macros de execução.
+Os combos correspondentes executam estes macros integrados. O DYA Studio edita atribuições comuns de teclas. As tabelas descrevem os combos e macros incluídos.
+
+| Camada | Teclas | Ação |
+| --- | --- | --- |
+| Numbers + Symbols | W + E | `->` |
+| Numbers + Symbols | E + R | `=>` |
+| Arrows + Braces | N + M | &#124;&#124; · Inserir duas barras verticais e colocar o cursor entre elas |
 
 ## Outras funções das teclas
 
-- **Modificadores da fileira de repouso.** Toque para digitar a letra. Segure a tecla ao apertar uma tecla da metade oposta para usar o modificador indicado embaixo.
-- **Smart Shift.** Toque em uma das teclas internas de polegar para aplicar Shift à próxima tecla. Acione Smart Shift quando Shift já estiver ativo para ligar Caps Word.
-- **Auto Shift.** Toque para digitar o caractere principal. Segure para digitar o caractere indicado embaixo. Os sinais de pontuação dos diagramas seguem o padrão dos Estados Unidos.
-- **Modificadores de uso único.** Em Symbols, toque em Sticky Ctrl, Alt, GUI ou Ctrl+Alt para aplicar o modificador à próxima tecla.
-- Mantenha Shift pressionado e toque em Backspace para enviar Alt + Backspace (Option + Backspace no macOS).
+- **Modificadores da fileira central.** Toque para digitar o caractere. Segure e pressione na outra metade para usar o modificador indicado.
+- **Teclas de polegar.** As internas enviam Esc e Enter com um toque, Ctrl + Alt + Shift + GUI e Ctrl + Alt + Shift ao segurá-las.
+- **Auto Shift.** Segure `/` em Base para digitar `?` no layout dos EUA.
 
 ## Código-fonte e compilações
 
-O mapeamento padrão segue o layout original do Forager publicado por carrefinho. [Forager ZMK keymap](https://github.com/carrefinho/forager-zmk-module/blob/3cafe6b7b26d7b538949e138fc00a148def4b2ed/boards/shields/forager/forager.keymap)
+O mapeamento padrão segue o layout anterior do PandaKB Forager. [Diagrama anterior do Forager](https://github.com/PandaKBLab/zmk-for-forager/blob/37d9fade59f98c8341ed2b3def4bc825a9b61905/keymap-drawer/forager.svg)
 
 O mapeamento das teclas e o layout físico estão em [`boards/shields/forager`](../../boards/shields/forager). A matriz de compilação está em [`build.yaml`](../../build.yaml). Envie as alterações para acionar o GitHub Actions ou inicie uma compilação manualmente com Run workflow. O teclado usa o indicador de status de LED RGB de [caksoylar](https://github.com/caksoylar/zmk-rgbled-widget).
 

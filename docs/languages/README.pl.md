@@ -36,21 +36,26 @@ Podłącz lewą połówkę przewodem USB do transmisji danych. W obsługiwanej p
 
 Jeśli po wgraniu firmware’u Studio nadal pokazuje cztery warstwy, wybierz **Add Layer**, aż będą widoczne wszystkie osiem, a potem zapisz zmiany. Bieżące przypisania klawiszy pozostaną zachowane.
 
-Aby przywrócić fabryczną mapę, wybierz **Restore Stock Settings** w ZMK Studio. Spowoduje to zresetowanie własnych przypisań klawiszy.
+Po wgraniu mogą nadal obowiązywać wcześniej zapisane w Studio przypisania. Aby użyć nowego układu domyślnego, wybierz **Restore Stock Settings** w ZMK Studio. Spowoduje to usunięcie własnych przypisań.
+
+Jeśli po aktualizacji wskaźnik nie działa przez Bluetooth, usuń Foragera z ustawień Bluetooth komputera i sparuj go ponownie.
 
 ## Domyślna mapa klawiszy
 
 ### Szybki start
 
-| Co chcesz zrobić | Jak to zrobić |
+| Działanie | Jak nacisnąć |
 | --- | --- |
-| Przesunąć kursor | Przytrzymaj **Space** prawym kciukiem i użyj klawiszy strzałek na prawej połowie klawiatury. |
-| Wpisać cyfry lub symbole | Przytrzymaj **Backspace** lewym kciukiem i użyj odpowiednich klawiszy na warstwie Symbols. |
-| Przełączyć urządzenie Bluetooth | Przytrzymaj jednocześnie **Backspace** lewym kciukiem i **Space** prawym, a następnie naciśnij jeden z klawiszy **BT 1–4** w górnym rzędzie lewej połowy. |
+| Esc | Krótko naciśnij wewnętrzny klawisz lewego kciuka. |
+| Tab | Naciśnij jednocześnie **U + I** na warstwie Base. |
+| Usuń znak z prawej | Krótko naciśnij jednocześnie **X + C + V** na warstwie Base. |
+| Przesuń kursor | Przytrzymaj **Backspace** i użyj strzałek po prawej stronie. |
+| Wpisz cyfry lub symbole | Przytrzymaj **Space**, aby użyć Numbers + Symbols. |
+| Zmień profil Bluetooth | Przytrzymaj **M + , + .** na warstwie Base. Naciśnij **J**, **K** lub **L** w środkowym rzędzie po prawej, aby wybrać profil **1**, **2** lub **3**. |
 
-Obie wersje domyślnie pokazują wszystkie osiem warstw. Warstwy 0–3 korzystają z pierwotnej mapy Forager, z Colemak-DH jako warstwą bazową.
+Obie wersje pokazują osiem warstw. Pierwsze sześć używa układu QWERTY ze schematu PandaKB Forager. Warstwy 6 i 7 są wolne.
 
-[0 · Base](#layer-0) · [1 · Navigation](#layer-1) · [2 · Symbols](#layer-2) · [3 · Adjust](#layer-3) · [4 · Layer 4](#layer-4) · [5 · Layer 5](#layer-5) · [6 · Layer 6](#layer-6) · [7 · Layer 7](#layer-7) · [Combos](#combos) · [Macros](#macros)
+[0 · Base](#layer-0) · [1 · Arrows + Braces](#layer-1) · [2 · Numbers + Symbols](#layer-2) · [3 · Functions + BT](#layer-3) · [4 · Media + Mouse](#layer-4) · [5 · System](#layer-5) · [6 · Layer 6](#layer-6) · [7 · Layer 7](#layer-7) · [Combos](#combos) · [Macros](#macros)
 
 Środek klawisza pokazuje działanie krótkiego naciśnięcia, a mniejszy napis na dole — przytrzymania. `▽` przekazuje naciśnięcie do następnej aktywnej warstwy poniżej. Niebieskie klawisze należy przytrzymywać.
 
@@ -59,55 +64,57 @@ Zakładki w interaktywnym podglądzie pozwalają otworzyć dowolną z ośmiu war
 
 <a name="layer-0"></a>
 
-### 0 · Base (Colemak-DH)
+### 0 · Base (QWERTY)
 
-Domyślna warstwa do zwykłego pisania.
+Warstwa domyślna do pisania.
 
-![Base (Colemak-DH)](../keymap/base.svg)
+![Base (QWERTY)](../keymap/base.svg)
 
 <a name="layer-1"></a>
 
-### 1 · Navigation (nawigacja)
+### 1 · Arrows + Braces
 
-Przytrzymaj **Space** prawym kciukiem.
+Przytrzymaj **Backspace**, zewnętrzny klawisz lewego kciuka.
 
-![Navigation (nawigacja)](../keymap/navigation.svg)
+![Arrows + Braces](../keymap/arrows.svg)
 
 <a name="layer-2"></a>
 
-### 2 · Symbols (symbole)
+### 2 · Numbers + Symbols
 
-Przytrzymaj **Backspace** lewym kciukiem.
+Przytrzymaj **Space**, zewnętrzny klawisz prawego kciuka.
 
-![Symbols (symbole)](../keymap/symbols.svg)
+![Numbers + Symbols](../keymap/numbers.svg)
 
 <a name="layer-3"></a>
 
-### 3 · Adjust (ustawienia)
+### 3 · Functions + BT
 
-Przytrzymaj jednocześnie **Backspace** lewym kciukiem i **Space** prawym.
+Przytrzymaj **M + , + .** na warstwie Base. Pozycje **J**, **K** i **L** po prawej wybierają profile Bluetooth 1–3.
 
-![Adjust (ustawienia)](../keymap/adjust.svg)
-
-GUI to klawisz Windows w systemie Windows lub Command (⌘) w macOS. BT 1–4 to profile Bluetooth. Clear BT usuwa zapisane parowania.
-
-<a name="reserved-layers"></a>
-
-### 4–7 · Warstwy własne
-
-Warstwy 4–7 są domyślnie widoczne. Wszystkie klawisze są przezroczyste (`▽`) i przekazują naciśnięcie do następnej aktywnej warstwy poniżej. Przypisz ich działania w ZMK Studio lub DYA Studio, a następnie ustaw na istniejącej warstwie klawisz, który aktywuje własną warstwę.
+![Functions + BT](../keymap/functions.svg)
 
 <a name="layer-4"></a>
 
-#### 4 · Layer 4
+### 4 · Media + Mouse
 
-Domyślnie pusta.
+Przytrzymaj **X + C + V** na warstwie Base. Prawa połowa steruje wskaźnikiem, przewijaniem, głośnością i odtwarzaniem.
+
+![Media + Mouse](../keymap/media.svg)
 
 <a name="layer-5"></a>
 
-#### 5 · Layer 5
+### 5 · System
 
-Domyślnie pusta.
+Warstwa zawiera funkcje Bluetooth i programu rozruchowego. W Studio przypisz klawisz, który podczas przytrzymania włącza **System**.
+
+![System](../keymap/system.svg)
+
+<a name="reserved-layers"></a>
+
+### 6–7 · Warstwy własne
+
+Klawisze warstw 6 i 7 są przezroczyste (`▽`). Przypisz im działania w Studio i ustaw klawisz dostępu na istniejącej warstwie.
 
 <a name="layer-6"></a>
 
@@ -123,23 +130,48 @@ Domyślnie pusta.
 
 ## Combos
 
-Domyślna mapa nie zawiera osobnych kombinacji ZMK. Przytrzymaj jednocześnie Backspace lewym kciukiem i spację prawym, aby włączyć warstwę warunkową Adjust.
+Naciśnij jednocześnie wskazane fizyczne klawisze na odpowiedniej warstwie. Litery oznaczają ich położenie na warstwie Base.
+
+![Combos](../keymap/combos.svg)
+
+| Warstwa | Klawisze | Działanie |
+| --- | --- | --- |
+| Base | U + I | Tab |
+| Base | X + C + V | **Krótko** Delete · **Przytrzymaj** Media + Mouse |
+| Base | M + , + . | **Krótko** GUI + Space · **Przytrzymaj** Functions + BT |
+| Base | W + E + R | Caps Word |
+| Base | J + K + L | Ctrl + Alt + Shift + GUI + spacja |
+| Arrows + Braces | U + I | `)` |
+| Arrows + Braces | I + O | `}` |
+| Arrows + Braces | Y + U | `]` |
+| Arrows + Braces | N + M | Wstaw dwie kreski pionowe i przesuń kursor między nie |
+| Numbers + Symbols | W + E | `->` |
+| Numbers + Symbols | E + R | `=>` |
+| Wszystkie | X + C | Kopiuj (GUI + C) |
+| Wszystkie | C + V | Wklej (GUI + V) |
+| Wszystkie | S + D + F | Zapisz (GUI + S) |
+
+GUI to Command (⌘) na macOS lub klawisz Windows na Windows. Nazwy skrótów odpowiadają typowym działaniom w macOS.
 
 ## Macros
 
-Domyślna mapa nie zawiera makr uruchamianych klawiszem.
+Odpowiednie kombinacje uruchamiają wbudowane makra. DYA Studio pozwala zmieniać zwykłe przypisania klawiszy. Tabele opisują wbudowane kombinacje i makra.
+
+| Warstwa | Klawisze | Działanie |
+| --- | --- | --- |
+| Numbers + Symbols | W + E | `->` |
+| Numbers + Symbols | E + R | `=>` |
+| Arrows + Braces | N + M | &#124;&#124; · Wstaw dwie kreski pionowe i przesuń kursor między nie |
 
 ## Inne funkcje klawiszy
 
-- **Modyfikatory w rzędzie spoczynkowym.** Krótkie naciśnięcie wpisuje literę. Przytrzymaj klawisz przy naciśnięciu klawisza z przeciwnej połowy, aby użyć modyfikatora widocznego na dole.
-- **Smart Shift.** Naciśnij krótko wewnętrzny klawisz kciukowy, aby zastosować Shift do następnego klawisza. Użyj Smart Shift przy aktywnym Shift, aby włączyć Caps Word.
-- **Auto Shift.** Krótkie naciśnięcie wpisuje znak główny. Przytrzymanie wpisuje znak widoczny na dole. Znaki interpunkcyjne na diagramach odpowiadają układowi amerykańskiemu.
-- **Modyfikatory jednorazowe.** W warstwie Symbols naciśnij Sticky Ctrl, Alt, GUI lub Ctrl+Alt, aby zastosować modyfikator do następnego klawisza.
-- Przytrzymaj Shift i naciśnij krótko Backspace, by wysłać Alt + Backspace (Option + Backspace w systemie macOS).
+- **Modyfikatory w środkowym rzędzie.** Krótkie naciśnięcie wprowadza znak. Przytrzymaj i użyj klawisza na drugiej połowie, aby włączyć wskazany modyfikator.
+- **Klawisze kciuków.** Krótkie naciśnięcie wewnętrznych klawiszy daje Esc i Enter. Przytrzymanie włącza odpowiednio Ctrl + Alt + Shift + GUI i Ctrl + Alt + Shift.
+- **Auto Shift.** Przytrzymaj `/` na warstwie Base, aby wpisać `?` w układzie amerykańskim.
 
 ## Kod źródłowy i kompilacja
 
-Mapa domyślna jest oparta na oryginalnym układzie Forager opublikowanym przez carrefinho. [Forager ZMK keymap](https://github.com/carrefinho/forager-zmk-module/blob/3cafe6b7b26d7b538949e138fc00a148def4b2ed/boards/shields/forager/forager.keymap)
+Domyślna mapa odpowiada wcześniejszemu układowi PandaKB Forager. [Wcześniejszy schemat klawiszy Forager](https://github.com/PandaKBLab/zmk-for-forager/blob/37d9fade59f98c8341ed2b3def4bc825a9b61905/keymap-drawer/forager.svg)
 
 Mapa klawiszy i układ fizyczny są w [`boards/shields/forager`](../../boards/shields/forager), a macierz kompilacji w [`build.yaml`](../../build.yaml). Wypchnięcie zmian uruchamia GitHub Actions. Kompilację można również uruchomić ręcznie przez **Run workflow**. Oprogramowanie używa widżetu stanu RGB LED autorstwa [caksoylar](https://github.com/caksoylar/zmk-rgbled-widget).
 

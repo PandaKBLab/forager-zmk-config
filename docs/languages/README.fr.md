@@ -36,21 +36,26 @@ Connectez la moitié gauche avec un câble USB de données. Ouvrez [ZMK Studio](
 
 Si Studio n’affiche encore que quatre couches après le flashage, sélectionnez **Add Layer** jusqu’à ce que les huit couches soient visibles, puis enregistrez. Vos affectations actuelles sont conservées.
 
-Pour restaurer la disposition d’usine, sélectionnez **Restore Stock Settings** dans ZMK Studio. Vos affectations personnalisées seront réinitialisées.
+Les affectations enregistrées précédemment dans Studio peuvent rester prioritaires après le flashage. Sélectionnez **Restore Stock Settings** dans ZMK Studio pour utiliser la nouvelle disposition par défaut. Cette action efface les affectations personnalisées.
+
+Si le pointeur ne répond plus après la mise à jour Bluetooth, supprimez le Forager des appareils Bluetooth de l’ordinateur et associez-le à nouveau.
 
 ## Disposition par défaut
 
 ### Prise en main rapide
 
-| Action | Comment faire |
+| Action | Touches à utiliser |
 | --- | --- |
-| Déplacer le curseur | Maintenez **Espace (Space)** avec le pouce droit et utilisez les flèches de la moitié droite. |
-| Saisir des chiffres ou des symboles | Maintenez **Retour arrière (Backspace)** avec le pouce gauche, puis utilisez la couche Symboles. |
-| Changer d’appareil Bluetooth | Maintenez **Retour arrière + Espace** ensemble, puis appuyez sur **BT 1–4** sur la rangée du haut de la moitié gauche. |
+| Échap | Appuyez brièvement sur la touche intérieure du pouce gauche. |
+| Tab | Appuyez sur **U + I** simultanément sur Base. |
+| Supprimer vers l’avant | Appuyez brièvement sur **X + C + V** simultanément sur Base. |
+| Déplacer le curseur | Maintenez **Backspace** et utilisez les flèches sur la moitié droite. |
+| Saisir des chiffres ou symboles | Maintenez **Space** pour accéder à Numbers + Symbols. |
+| Changer de profil Bluetooth | Maintenez **M + , + .** sur Base. Appuyez sur **J**, **K** ou **L** à droite pour choisir le profil **1**, **2** ou **3**. |
 
-Les deux versions affichent les huit couches par défaut. Les couches 0 à 3 suivent la disposition originale du Forager, avec Colemak-DH comme couche de base.
+Les deux versions affichent huit couches. Les six premières reprennent la disposition QWERTY du schéma PandaKB Forager. Les couches 6 et 7 sont libres.
 
-[0 · Base](#layer-0) · [1 · Navigation](#layer-1) · [2 · Symbols](#layer-2) · [3 · Adjust](#layer-3) · [4 · Layer 4](#layer-4) · [5 · Layer 5](#layer-5) · [6 · Layer 6](#layer-6) · [7 · Layer 7](#layer-7) · [Combos](#combos) · [Macros](#macros)
+[0 · Base](#layer-0) · [1 · Arrows + Braces](#layer-1) · [2 · Numbers + Symbols](#layer-2) · [3 · Functions + BT](#layer-3) · [4 · Media + Mouse](#layer-4) · [5 · System](#layer-5) · [6 · Layer 6](#layer-6) · [7 · Layer 7](#layer-7) · [Combos](#combos) · [Macros](#macros)
 
 Le centre d’une touche indique l’action d’un appui bref. Le petit texte dessous indique l’action d’un appui prolongé. `▽` transmet l’appui à la prochaine couche active en dessous. Les touches à maintenir sont en bleu.
 
@@ -59,55 +64,57 @@ Les onglets de la vue interactive permettent d’ouvrir chacune des huit couches
 
 <a name="layer-0"></a>
 
-### 0 · Base (Colemak-DH)
+### 0 · Base (QWERTY)
 
-Cette couche est active par défaut pour la saisie.
+Couche utilisée par défaut pour la frappe.
 
-![Base (Colemak-DH)](../keymap/base.svg)
+![Base (QWERTY)](../keymap/base.svg)
 
 <a name="layer-1"></a>
 
-### 1 · Navigation
+### 1 · Arrows + Braces
 
-Maintenez **Espace (Space)** avec le pouce droit.
+Maintenez **Backspace**, sous le pouce gauche à l’extérieur.
 
-![Navigation](../keymap/navigation.svg)
+![Arrows + Braces](../keymap/arrows.svg)
 
 <a name="layer-2"></a>
 
-### 2 · Symboles
+### 2 · Numbers + Symbols
 
-Maintenez **Retour arrière (Backspace)** avec le pouce gauche.
+Maintenez **Space**, sous le pouce droit à l’extérieur.
 
-![Symboles](../keymap/symbols.svg)
+![Numbers + Symbols](../keymap/numbers.svg)
 
 <a name="layer-3"></a>
 
-### 3 · Réglages
+### 3 · Functions + BT
 
-Maintenez **Retour arrière (Backspace)** à gauche et **Espace (Space)** à droite en même temps.
+Maintenez **M + , + .** sur Base. Les positions **J**, **K** et **L** à droite sélectionnent les profils Bluetooth 1 à 3.
 
-![Réglages](../keymap/adjust.svg)
-
-GUI correspond à la touche Windows sous Windows et à Commande (⌘) sous macOS. BT 1–4 désignent les profils Bluetooth. Clear BT efface les associations enregistrées.
-
-<a name="reserved-layers"></a>
-
-### 4–7 · Couches personnalisées
-
-Les couches 4 à 7 sont visibles par défaut. Toutes leurs touches sont transparentes (`▽`) et transmettent l’appui à la prochaine couche active en dessous. Attribuez les touches dans ZMK Studio ou DYA Studio, puis configurez une touche d’une couche existante pour activer la couche personnalisée.
+![Functions + BT](../keymap/functions.svg)
 
 <a name="layer-4"></a>
 
-#### 4 · Layer 4
+### 4 · Media + Mouse
 
-Vide par défaut.
+Maintenez **X + C + V** sur Base. La moitié droite contrôle le pointeur, le défilement, le volume et les médias.
+
+![Media + Mouse](../keymap/media.svg)
 
 <a name="layer-5"></a>
 
-#### 5 · Layer 5
+### 5 · System
 
-Vide par défaut.
+Cette couche regroupe les fonctions Bluetooth et le chargeur de démarrage. Dans Studio, affectez une touche qui active **System** tant qu’elle est maintenue.
+
+![System](../keymap/system.svg)
+
+<a name="reserved-layers"></a>
+
+### 6–7 · Couches personnalisées
+
+Les touches des couches 6 et 7 sont transparentes (`▽`). Attribuez-leur des fonctions dans Studio et configurez une touche d’accès sur une couche existante.
 
 <a name="layer-6"></a>
 
@@ -123,23 +130,48 @@ Vide par défaut.
 
 ## Combos
 
-La disposition par défaut ne comporte aucune combinaison ZMK dédiée. Maintenez ensemble Retour arrière du pouce gauche et Espace du pouce droit pour activer la couche conditionnelle Adjust.
+Appuyez simultanément sur les touches physiques indiquées sur la couche voulue. Les lettres désignent leurs positions sur Base.
+
+![Combos](../keymap/combos.svg)
+
+| Couche | Touches | Action |
+| --- | --- | --- |
+| Base | U + I | Tab |
+| Base | X + C + V | **Appui bref** Delete · **Maintenir** Media + Mouse |
+| Base | M + , + . | **Appui bref** GUI + Space · **Maintenir** Functions + BT |
+| Base | W + E + R | Caps Word |
+| Base | J + K + L | Ctrl + Alt + Maj + GUI + Espace |
+| Arrows + Braces | U + I | `)` |
+| Arrows + Braces | I + O | `}` |
+| Arrows + Braces | Y + U | `]` |
+| Arrows + Braces | N + M | Insérer deux barres verticales et placer le curseur entre elles |
+| Numbers + Symbols | W + E | `->` |
+| Numbers + Symbols | E + R | `=>` |
+| Toutes | X + C | Copier (GUI + C) |
+| Toutes | C + V | Coller (GUI + V) |
+| Toutes | S + D + F | Enregistrer (GUI + S) |
+
+GUI correspond à Commande (⌘) sous macOS et à la touche Windows sous Windows. Les noms des raccourcis décrivent leur action habituelle sous macOS.
 
 ## Macros
 
-La disposition par défaut ne comporte aucune macro d’exécution.
+Les combos correspondants déclenchent ces macros intégrées. DYA Studio permet de modifier les affectations ordinaires. Les tableaux décrivent les macros et combos fournis.
+
+| Couche | Touches | Action |
+| --- | --- | --- |
+| Numbers + Symbols | W + E | `->` |
+| Numbers + Symbols | E + R | `=>` |
+| Arrows + Braces | N + M | &#124;&#124; · Insérer deux barres verticales et placer le curseur entre elles |
 
 ## Autres fonctions des touches
 
-- **Modificateurs de la rangée de repos.** Appuyez brièvement pour saisir la lettre. Maintenez la touche en appuyant sur une touche de la moitié opposée pour utiliser le modificateur indiqué en bas.
-- **Smart Shift.** Appuyez brièvement sur l’une des touches intérieures des pouces pour appliquer Maj à la touche suivante. Appuyez sur Smart Shift avec Maj déjà active pour activer Caps Word.
-- **Auto Shift.** Appuyez brièvement pour le caractère principal, ou maintenez pour le caractère indiqué en bas. La ponctuation des schémas suit la disposition américaine.
-- **Modificateurs à usage unique.** Dans Symbols, appuyez brièvement sur Sticky Ctrl, Alt, GUI ou Ctrl+Alt pour l’appliquer à la touche suivante.
-- Maintenez Maj et appuyez brièvement sur Retour arrière pour envoyer Alt + Retour arrière (Option + Retour arrière sous macOS).
+- **Modificateurs de la rangée de repos.** Appuyez brièvement pour saisir le caractère. Maintenez la touche en utilisant l’autre moitié pour appliquer le modificateur indiqué.
+- **Touches des pouces.** Les deux touches intérieures donnent Échap et Entrée en appui bref, Ctrl + Alt + Maj + GUI et Ctrl + Alt + Maj en appui prolongé.
+- **Auto Shift.** Sur un clavier en disposition US, maintenez `/` sur Base pour obtenir `?`.
 
 ## Code source et builds
 
-La disposition par défaut suit la disposition Forager d’origine publiée par carrefinho. [Forager ZMK keymap](https://github.com/carrefinho/forager-zmk-module/blob/3cafe6b7b26d7b538949e138fc00a148def4b2ed/boards/shields/forager/forager.keymap)
+La disposition par défaut suit l’ancien schéma Forager de PandaKB. [Ancien schéma des touches Forager](https://github.com/PandaKBLab/zmk-for-forager/blob/37d9fade59f98c8341ed2b3def4bc825a9b61905/keymap-drawer/forager.svg)
 
 La disposition des touches et leur implantation physique se trouvent dans [`boards/shields/forager`](../../boards/shields/forager). La matrice de build se trouve dans [`build.yaml`](../../build.yaml). Poussez vos modifications pour déclencher GitHub Actions ou lancez une compilation manuellement via Run workflow. Le clavier utilise l’indicateur d’état à LED RGB de [caksoylar](https://github.com/caksoylar/zmk-rgbled-widget).
 

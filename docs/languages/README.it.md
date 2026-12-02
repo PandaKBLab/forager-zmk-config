@@ -36,21 +36,26 @@ Collega la metà sinistra con un cavo USB dati. Apri [ZMK Studio](https://zmk.st
 
 Se Studio mostra ancora quattro livelli dopo l’installazione del firmware, seleziona **Add Layer** fino a visualizzarne otto, quindi salva. Le assegnazioni attuali vengono mantenute.
 
-Per ripristinare la mappa di fabbrica, seleziona **Restore Stock Settings** in ZMK Studio. Le assegnazioni personalizzate verranno ripristinate ai valori predefiniti.
+Dopo l’installazione, le assegnazioni salvate in precedenza in Studio possono restare prioritarie. Per usare il nuovo layout predefinito, seleziona **Restore Stock Settings** in ZMK Studio. Questa operazione cancella le assegnazioni personalizzate.
+
+Se il puntatore Bluetooth non risponde dopo l’aggiornamento, rimuovi Forager dalle impostazioni Bluetooth del computer e abbinalo di nuovo.
 
 ## Assegnazione predefinita
 
 ### Guida rapida
 
-| Cosa vuoi fare | Come fare |
+| Azione | Tasti da premere |
 | --- | --- |
-| Spostare il cursore | Tieni premuta la **barra spaziatrice (Space)** con il pollice destro e usa le frecce sulla metà destra. |
-| Digitare numeri o simboli | Tieni premuto **Backspace** con il pollice sinistro e usa il livello dei simboli. |
-| Cambiare dispositivo Bluetooth | Tieni premuti **Backspace e la barra spaziatrice** insieme, quindi premi **BT 1–4** sulla riga superiore della metà sinistra. |
+| Esc | Premi brevemente il tasto interno del pollice sinistro. |
+| Tab | Premi insieme **U + I** su Base. |
+| Eliminare in avanti | Premi brevemente **X + C + V** insieme su Base. |
+| Spostare il cursore | Tieni premuto **Backspace** e usa le frecce sulla metà destra. |
+| Digitare numeri o simboli | Tieni premuto **Space** per usare Numbers + Symbols. |
+| Cambiare profilo Bluetooth | Tieni premuti **M + , + .** su Base e premi **J**, **K** o **L** sulla fila centrale destra per il profilo **1**, **2** o **3**. |
 
-Entrambe le versioni mostrano tutti gli otto livelli per impostazione predefinita. I livelli 0–3 seguono l’assegnazione originale di Forager, con Colemak-DH come livello base.
+Entrambe le versioni mostrano otto livelli. I primi sei seguono il layout QWERTY del diagramma PandaKB Forager. I livelli 6 e 7 sono liberi.
 
-[0 · Base](#layer-0) · [1 · Navigation](#layer-1) · [2 · Symbols](#layer-2) · [3 · Adjust](#layer-3) · [4 · Layer 4](#layer-4) · [5 · Layer 5](#layer-5) · [6 · Layer 6](#layer-6) · [7 · Layer 7](#layer-7) · [Combos](#combos) · [Macros](#macros)
+[0 · Base](#layer-0) · [1 · Arrows + Braces](#layer-1) · [2 · Numbers + Symbols](#layer-2) · [3 · Functions + BT](#layer-3) · [4 · Media + Mouse](#layer-4) · [5 · System](#layer-5) · [6 · Layer 6](#layer-6) · [7 · Layer 7](#layer-7) · [Combos](#combos) · [Macros](#macros)
 
 Al centro del tasto è indicata l’azione di una pressione breve. Il testo più piccolo in basso indica l’azione di una pressione prolungata. `▽` passa al livello attivo immediatamente inferiore. I tasti in azzurro vanno tenuti premuti.
 
@@ -59,55 +64,57 @@ Le schede del visualizzatore interattivo permettono di aprire ciascuno degli ott
 
 <a name="layer-0"></a>
 
-### 0 · Base (Colemak-DH)
+### 0 · Base (QWERTY)
 
-Questo è il livello predefinito per la digitazione.
+Livello predefinito per la digitazione.
 
-![Base (Colemak-DH)](../keymap/base.svg)
+![Base (QWERTY)](../keymap/base.svg)
 
 <a name="layer-1"></a>
 
-### 1 · Navigazione
+### 1 · Arrows + Braces
 
-Tieni premuta la **barra spaziatrice (Space)** con il pollice destro.
+Tieni premuto **Backspace**, il tasto esterno del pollice sinistro.
 
-![Navigazione](../keymap/navigation.svg)
+![Arrows + Braces](../keymap/arrows.svg)
 
 <a name="layer-2"></a>
 
-### 2 · Simboli
+### 2 · Numbers + Symbols
 
-Tieni premuto **Backspace** con il pollice sinistro.
+Tieni premuto **Space**, il tasto esterno del pollice destro.
 
-![Simboli](../keymap/symbols.svg)
+![Numbers + Symbols](../keymap/numbers.svg)
 
 <a name="layer-3"></a>
 
-### 3 · Regolazioni
+### 3 · Functions + BT
 
-Tieni premuti contemporaneamente **Backspace** con il pollice sinistro e la **barra spaziatrice (Space)** con il destro.
+Tieni premuti **M + , + .** su Base. Le posizioni **J**, **K** e **L** a destra selezionano i profili Bluetooth 1–3.
 
-![Regolazioni](../keymap/adjust.svg)
-
-GUI corrisponde al tasto Windows su Windows e a Comando (⌘) su macOS. BT 1–4 sono i profili Bluetooth. Clear BT cancella gli abbinamenti salvati.
-
-<a name="reserved-layers"></a>
-
-### 4–7 · Livelli personalizzati
-
-I livelli 4–7 sono visibili per impostazione predefinita. Tutti i tasti sono trasparenti (`▽`) e passano l’input al livello attivo immediatamente inferiore. Assegna i tasti in ZMK Studio o DYA Studio e configura su un livello esistente un tasto che attivi il livello personalizzato.
+![Functions + BT](../keymap/functions.svg)
 
 <a name="layer-4"></a>
 
-#### 4 · Layer 4
+### 4 · Media + Mouse
 
-Vuoto per impostazione predefinita.
+Tieni premuti **X + C + V** su Base. La metà destra controlla il puntatore, lo scorrimento, il volume e la riproduzione.
+
+![Media + Mouse](../keymap/media.svg)
 
 <a name="layer-5"></a>
 
-#### 5 · Layer 5
+### 5 · System
 
-Vuoto per impostazione predefinita.
+Questo livello include le funzioni Bluetooth e del bootloader. In Studio, assegna un tasto che attivi **System** mentre lo tieni premuto.
+
+![System](../keymap/system.svg)
+
+<a name="reserved-layers"></a>
+
+### 6–7 · Livelli personalizzati
+
+I tasti dei livelli 6 e 7 sono trasparenti (`▽`). Assegna loro le funzioni in Studio e configura un tasto di accesso su un livello esistente.
 
 <a name="layer-6"></a>
 
@@ -123,23 +130,48 @@ Vuoto per impostazione predefinita.
 
 ## Combos
 
-L’assegnazione predefinita non contiene combinazioni ZMK dedicate. Tieni premuti insieme Backspace con il pollice sinistro e Spazio con quello destro per attivare il livello condizionale Adjust.
+Premi insieme i tasti fisici sul livello indicato. Le lettere identificano le posizioni su Base.
+
+![Combos](../keymap/combos.svg)
+
+| Livello | Tasti | Azione |
+| --- | --- | --- |
+| Base | U + I | Tab |
+| Base | X + C + V | **Pressione breve** Delete · **Tieni premuto** Media + Mouse |
+| Base | M + , + . | **Pressione breve** GUI + Space · **Tieni premuto** Functions + BT |
+| Base | W + E + R | Caps Word |
+| Base | J + K + L | Ctrl + Alt + Maiusc + GUI + Spazio |
+| Arrows + Braces | U + I | `)` |
+| Arrows + Braces | I + O | `}` |
+| Arrows + Braces | Y + U | `]` |
+| Arrows + Braces | N + M | Inserisce due barre verticali e sposta il cursore tra di esse |
+| Numbers + Symbols | W + E | `->` |
+| Numbers + Symbols | E + R | `=>` |
+| Tutti | X + C | Copia (GUI + C) |
+| Tutti | C + V | Incolla (GUI + V) |
+| Tutti | S + D + F | Salva (GUI + S) |
+
+GUI è Comando (⌘) su macOS e il tasto Windows su Windows. Le azioni indicate sono quelle tipiche di macOS.
 
 ## Macros
 
-L’assegnazione predefinita non contiene macro di esecuzione.
+Le combinazioni corrispondenti avviano queste macro integrate. DYA Studio permette di modificare le assegnazioni normali. Le tabelle descrivono le combinazioni e le macro integrate.
+
+| Livello | Tasti | Azione |
+| --- | --- | --- |
+| Numbers + Symbols | W + E | `->` |
+| Numbers + Symbols | E + R | `=>` |
+| Arrows + Braces | N + M | &#124;&#124; · Inserisce due barre verticali e sposta il cursore tra di esse |
 
 ## Altre funzioni dei tasti
 
-- **Modificatori della riga di riposo.** Premi brevemente per digitare la lettera. Tieni premuto il tasto mentre premi un tasto della metà opposta per usare il modificatore indicato in basso.
-- **Smart Shift.** Premi brevemente uno dei tasti interni del pollice per applicare Maiusc al tasto successivo. Premi Smart Shift con Maiusc attivo per attivare Caps Word.
-- **Auto Shift.** Premi brevemente per il carattere principale. Tieni premuto per il carattere mostrato in basso. I segni di punteggiatura nei diagrammi seguono la disposizione statunitense.
-- **Modificatori monouso.** In Symbols, premi Sticky Ctrl, Alt, GUI o Ctrl+Alt per applicarlo al tasto successivo.
-- Tieni premuto Maiusc e premi brevemente Backspace per inviare Alt + Backspace (Opzione + Backspace su macOS).
+- **Modificatori sulla fila centrale.** Premi brevemente per il carattere. Tieni premuto e usa un tasto sull’altra metà per il modificatore indicato.
+- **Tasti del pollice.** Una pressione breve dei tasti interni invia Esc o Invio. Una pressione prolungata attiva rispettivamente Ctrl + Alt + Maiusc + GUI e Ctrl + Alt + Maiusc.
+- **Auto Shift.** Tieni premuto `/` su Base per digitare `?` con il layout USA.
 
 ## Codice sorgente e compilazioni
 
-L’assegnazione predefinita segue il layout originale di Forager pubblicato da carrefinho. [Forager ZMK keymap](https://github.com/carrefinho/forager-zmk-module/blob/3cafe6b7b26d7b538949e138fc00a148def4b2ed/boards/shields/forager/forager.keymap)
+L’assegnazione predefinita segue il precedente layout di PandaKB Forager. [Diagramma Forager precedente](https://github.com/PandaKBLab/zmk-for-forager/blob/37d9fade59f98c8341ed2b3def4bc825a9b61905/keymap-drawer/forager.svg)
 
 L’assegnazione dei tasti e il layout fisico si trovano in [`boards/shields/forager`](../../boards/shields/forager). La matrice di compilazione si trova in [`build.yaml`](../../build.yaml). Esegui il push delle modifiche per attivare GitHub Actions o avvia una compilazione manualmente con Run workflow. La tastiera usa l’indicatore di stato a LED RGB di [caksoylar](https://github.com/caksoylar/zmk-rgbled-widget).
 

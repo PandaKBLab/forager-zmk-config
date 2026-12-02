@@ -36,21 +36,26 @@ USB データケーブルで左側を接続します。対応ブラウザーで 
 
 書き込み後も Studio に 4 レイヤーしか表示されない場合は、**Add Layer（レイヤーを追加）**で 8 レイヤーにしてから保存します。現在のキー割り当ては保持されます。
 
-出荷時の配列に戻すには、ZMK Studio で **Restore Stock Settings** を選びます。カスタムキー割り当てがリセットされます。
+書き込み後も以前 Studio で保存した割り当てが優先される場合があります。新版の既定配列を使うには、ZMK Studio で **Restore Stock Settings** を選びます。カスタム割り当てが消去されます。
+
+更新後に Bluetooth 接続でポインターが動かない場合は、コンピューターの Bluetooth 設定から Forager を削除して再ペアリングしてください。
 
 ## 既定のキーマップ
 
 ### クイックスタート
 
-| やりたいこと | 操作 |
+| 操作 | 押すキー |
 | --- | --- |
-| カーソルを移動する | 右親指の **Space** を押したまま、右半分の矢印キーを押します。 |
-| 数字や記号を入力する | 左親指の **Backspace** を押したまま、Symbols レイヤーで目的のキーを押します。 |
-| Bluetooth 接続先を切り替える | 左親指の **Backspace** と右親指の **Space** を同時に押したまま、左半分の最上段にある **BT 1–4** のいずれかを押します。 |
+| Esc | 左手の内側の親指キーをタップします。 |
+| Tab | Base で **U + I** を同時に押します。 |
+| 前方削除（Delete） | Base で **X + C + V** を同時にタップします。 |
+| カーソル移動 | **Backspace** を押しながら右側の矢印キーを使います。 |
+| 数字・記号の入力 | **Space** を押しながら Numbers + Symbols を使います。 |
+| Bluetooth プロファイルの切り替え | Base で **M + , + .** を押しながら、右ホーム列の **J**・**K**・**L** でプロファイル **1**・**2**・**3** を選びます。 |
 
-どちらのビルドでも初期状態で 8 レイヤーすべてが表示されます。レイヤー 0〜3 はオリジナルの Forager の既定配列に基づき、ベースは Colemak-DH です。
+両方のビルドで8レイヤーを表示します。最初の6レイヤーは図にある PandaKB Forager の QWERTY 配列です。レイヤー6と7は空きレイヤーです。
 
-[0 · Base](#layer-0) · [1 · Navigation](#layer-1) · [2 · Symbols](#layer-2) · [3 · Adjust](#layer-3) · [4 · Layer 4](#layer-4) · [5 · Layer 5](#layer-5) · [6 · Layer 6](#layer-6) · [7 · Layer 7](#layer-7) · [Combos](#combos) · [Macros](#macros)
+[0 · Base](#layer-0) · [1 · Arrows + Braces](#layer-1) · [2 · Numbers + Symbols](#layer-2) · [3 · Functions + BT](#layer-3) · [4 · Media + Mouse](#layer-4) · [5 · System](#layer-5) · [6 · Layer 6](#layer-6) · [7 · Layer 7](#layer-7) · [Combos](#combos) · [Macros](#macros)
 
 キー中央は短く押したとき、下部の小さな文字は長押ししたときの動作です。`▽` は下位の有効なレイヤーに入力を渡します。水色は押し続けるキーを示します。
 
@@ -59,87 +64,114 @@ USB データケーブルで左側を接続します。対応ブラウザーで 
 
 <a name="layer-0"></a>
 
-### 0 · Base（Colemak-DH）
+### 0 · Base (QWERTY)
 
-通常の入力に使う既定のレイヤーです。
+通常の入力に使用します。
 
-![Base（Colemak-DH）](../keymap/base.svg)
+![Base (QWERTY)](../keymap/base.svg)
 
 <a name="layer-1"></a>
 
-### 1 · Navigation（ナビゲーション）
+### 1 · Arrows + Braces
 
-右親指の **Space** を押している間に使えます。
+左手外側の親指キー **Backspace** を長押しします。
 
-![Navigation（ナビゲーション）](../keymap/navigation.svg)
+![Arrows + Braces](../keymap/arrows.svg)
 
 <a name="layer-2"></a>
 
-### 2 · Symbols（記号）
+### 2 · Numbers + Symbols
 
-左親指の **Backspace** を押している間に使えます。
+右手外側の親指キー **Space** を長押しします。
 
-![Symbols（記号）](../keymap/symbols.svg)
+![Numbers + Symbols](../keymap/numbers.svg)
 
 <a name="layer-3"></a>
 
-### 3 · Adjust（設定）
+### 3 · Functions + BT
 
-左親指の **Backspace** と右親指の **Space** を同時に押している間に使えます。
+Base で **M + , + .** を長押しします。右ホーム列の **J**・**K**・**L** の位置で Bluetooth プロファイル1〜3を選びます。
 
-![Adjust（設定）](../keymap/adjust.svg)
-
-GUI は Windows では Windows キー、macOS では Command（⌘）キーです。BT 1〜4 は Bluetooth プロファイル、Clear BT は保存済みのペアリングを消去します。
-
-<a name="reserved-layers"></a>
-
-### 4–7 · カスタムレイヤー
-
-レイヤー 4〜7 は初期状態から表示されます。すべてのキーが透過（`▽`）で、入力は下位の有効なレイヤーに渡ります。使用するには、ZMK Studio または DYA Studio でキーを割り当て、既存のレイヤーに切り替え用のキーを設定します。
+![Functions + BT](../keymap/functions.svg)
 
 <a name="layer-4"></a>
 
-#### 4 · Layer 4
+### 4 · Media + Mouse
 
-初期状態では空白です。
+Base で **X + C + V** を長押しします。右側でポインター、スクロール、音量、メディアを操作できます。
+
+![Media + Mouse](../keymap/media.svg)
 
 <a name="layer-5"></a>
 
-#### 5 · Layer 5
+### 5 · System
 
-初期状態では空白です。
+System レイヤーには Bluetooth 管理とブートローダーの操作があります。既定の配列では切り替えキーが未割当です。必要に応じて Studio で **System** に切り替えるキーを割り当ててください。
+
+![System](../keymap/system.svg)
+
+<a name="reserved-layers"></a>
+
+### 6–7 · カスタムレイヤー
+
+レイヤー6と7の全キーは透過（`▽`）で、下位の有効なレイヤーの動作を使います。Studio でキーを割り当て、既存レイヤーからの切り替えキーを設定してください。
 
 <a name="layer-6"></a>
 
 #### 6 · Layer 6
 
-初期状態では空白です。
+既定では空きレイヤーです。
 
 <a name="layer-7"></a>
 
 #### 7 · Layer 7
 
-初期状態では空白です。
+既定では空きレイヤーです。
 
 ## Combos
 
-既定のキーマップに専用の ZMK コンボはありません。左親指の Backspace と右親指の Space を同時に押し続けると、条件付きレイヤー Adjust が有効になります。
+指定されたレイヤーで物理キーを同時に押します。文字は Base のキー位置を示します。
+
+![Combos](../keymap/combos.svg)
+
+| レイヤー | キー | 動作 |
+| --- | --- | --- |
+| Base | U + I | Tab |
+| Base | X + C + V | **タップ** Delete · **長押し** Media + Mouse |
+| Base | M + , + . | **タップ** GUI + Space · **長押し** Functions + BT |
+| Base | W + E + R | Caps Word |
+| Base | J + K + L | Ctrl + Alt + Shift + GUI + Space |
+| Arrows + Braces | U + I | `)` |
+| Arrows + Braces | I + O | `}` |
+| Arrows + Braces | Y + U | `]` |
+| Arrows + Braces | N + M | 縦線2本を入力し、カーソルを間に移動 |
+| Numbers + Symbols | W + E | `->` |
+| Numbers + Symbols | E + R | `=>` |
+| すべて | X + C | コピー (GUI + C) |
+| すべて | C + V | ペースト (GUI + V) |
+| すべて | S + D + F | 保存 (GUI + S) |
+
+GUI は macOS の Command（⌘）または Windows キーです。ショートカット名は一般的な macOS の動作を示します。
 
 ## Macros
 
-既定のキーマップにランタイムマクロはありません。
+対応するコンボでファームウェア内蔵マクロが動作します。DYA Studio では通常のキー割り当てを編集できます。内蔵マクロとコンボは以下の表で確認できます。
+
+| レイヤー | キー | 動作 |
+| --- | --- | --- |
+| Numbers + Symbols | W + E | `->` |
+| Numbers + Symbols | E + R | `=>` |
+| Arrows + Braces | N + M | &#124;&#124; · 縦線2本を入力し、カーソルを間に移動 |
 
 ## その他のキー動作
 
-- **ホーム列の修飾キー。** 短く押すと文字を入力します。押し続けながら反対側のキーを押すと、キー下部に表示された修飾キーが働きます。
-- **Smart Shift。** 内側の親指キーをどちらか短く押すと、次のキーに Shift がかかります。Shift が有効な状態で Smart Shift を押すと Caps Word が有効になります。
-- **Auto Shift。** 文字が二つあるキーは短く押すと中央の文字、長押しすると下部の文字を入力します。図の記号は米国配列に基づきます。
-- **スティッキー修飾キー。** Symbols で Sticky Ctrl、Alt、GUI、または Ctrl+Alt を短く押すと、次のキーにその修飾キーがかかります。
-- Shift を押しながら Backspace を短く押すと Alt + Backspace（macOS では Option + Backspace）を送信します。
+- **ホーム列修飾キー。** タップで文字を入力します。反対側のキーと組み合わせて長押しすると、表示された修飾キーになります。
+- **親指キー。** 内側の左・右親指キーのタップはそれぞれ Esc・Enter、長押しは Ctrl + Alt + Shift + GUI・Ctrl + Alt + Shift です。
+- **Auto Shift。** US 配列では Base の `/` を長押しすると `?` を入力します。
 
 ## ソースコードとビルド
 
-既定のキー配列は、carrefinho が公開したオリジナルの Forager 配列に基づいています。 [Forager ZMK keymap](https://github.com/carrefinho/forager-zmk-module/blob/3cafe6b7b26d7b538949e138fc00a148def4b2ed/boards/shields/forager/forager.keymap)
+既定のキーマップは以前の PandaKB Forager 配列に従います。 [以前の Forager キーマップ図](https://github.com/PandaKBLab/zmk-for-forager/blob/37d9fade59f98c8341ed2b3def4bc825a9b61905/keymap-drawer/forager.svg)
 
 キーマップと物理レイアウトは [`boards/shields/forager`](../../boards/shields/forager)、ビルドマトリックスは [`build.yaml`](../../build.yaml) にあります。変更をプッシュすると GitHub Actions が実行されます。**Run workflow** での手動ビルドにも対応します。ファームウェアは [caksoylar](https://github.com/caksoylar/zmk-rgbled-widget) の RGB LED ステータスウィジェットを使用します。
 

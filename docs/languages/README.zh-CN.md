@@ -36,7 +36,9 @@
 
 如果刷写后 Studio 仍只显示 4 层，可使用 **Add Layer（添加层）**，直到可见层数达到 8 层，然后保存。这样可保留现有键位。
 
-如需恢复出厂布局，可在 ZMK Studio 中选择 **Restore Stock Settings**。这会重置自定义键位。
+刷写后仍可能沿用旧版在 Studio 中保存的改键。要使用新版默认键位，在 ZMK Studio 选择 **Restore Stock Settings**。这会清除自定义键位。
+
+如果更新后蓝牙模式下鼠标指针没有反应，请在电脑的蓝牙列表中移除 Forager，再重新配对。
 
 ## 默认键位
 
@@ -44,13 +46,16 @@
 
 | 想做什么 | 怎么按 |
 | --- | --- |
-| 使用方向键 | 按住右拇指的 **空格（Space）**，再按右半的方向键。 |
-| 输入数字或符号 | 按住左拇指的 **退格（Backspace）**，再按 Symbols 层的对应按键。 |
-| 切换蓝牙设备 | 同时按住 **退格 + 空格**，再按左半上排的 **BT 1–4**。 |
+| Escape（Esc） | 轻按左手内侧拇指键。 |
+| Tab | 在基础层同时按 **U + I**。 |
+| 向前删除（Delete） | 在基础层同时轻按 **X + C + V**。 |
+| 移动光标 | 按住 **退格**，再按右半的方向键。 |
+| 输入数字或符号 | 按住 **空格**，使用 Numbers + Symbols 层。 |
+| 切换蓝牙配置 | 在基础层同时按住 **M + 逗号 + 句号**，再按右半主行的 **J**、**K** 或 **L**，选择蓝牙配置 **1**、**2** 或 **3**。 |
 
-两个分支默认都显示全部八层。第 0–3 层沿用原版 Forager 的默认键位，基础层采用 Colemak-DH。
+两版固件默认显示八层。前六层采用链接图中 PandaKB Forager 的 QWERTY 系列布局，第 6 和第 7 层是空白可改层。
 
-[0 · Base](#layer-0) · [1 · Navigation](#layer-1) · [2 · Symbols](#layer-2) · [3 · Adjust](#layer-3) · [4 · Layer 4](#layer-4) · [5 · Layer 5](#layer-5) · [6 · Layer 6](#layer-6) · [7 · Layer 7](#layer-7) · [Combos](#combos) · [Macros](#macros)
+[0 · Base](#layer-0) · [1 · Arrows + Braces](#layer-1) · [2 · Numbers + Symbols](#layer-2) · [3 · Functions + BT](#layer-3) · [4 · Media + Mouse](#layer-4) · [5 · System](#layer-5) · [6 · Layer 6](#layer-6) · [7 · Layer 7](#layer-7) · [Combos](#combos) · [Macros](#macros)
 
 键帽中央显示轻按功能，底部的小字显示长按功能。`▽` 表示沿用下方最近的激活层。浅蓝色标出需要持续按住的键。
 
@@ -59,55 +64,57 @@
 
 <a name="layer-0"></a>
 
-### 0 · Base（Colemak-DH 基础层）
+### 0 · Base (QWERTY)
 
-日常打字使用的默认层。
+这是日常打字使用的基础层。
 
-![Base（Colemak-DH 基础层）](../keymap/base.svg)
+![Base (QWERTY)](../keymap/base.svg)
 
 <a name="layer-1"></a>
 
-### 1 · Navigation（导航层）
+### 1 · Arrows + Braces
 
-按住右拇指的 **空格（Space）**。
+按住左手外侧拇指键 **退格**。
 
-![Navigation（导航层）](../keymap/navigation.svg)
+![Arrows + Braces](../keymap/arrows.svg)
 
 <a name="layer-2"></a>
 
-### 2 · Symbols（符号层）
+### 2 · Numbers + Symbols
 
-按住左拇指的 **退格（Backspace）**。
+按住右手外侧拇指键 **空格**。
 
-![Symbols（符号层）](../keymap/symbols.svg)
+![Numbers + Symbols](../keymap/numbers.svg)
 
 <a name="layer-3"></a>
 
-### 3 · Adjust（设置层）
+### 3 · Functions + BT
 
-同时按住左拇指的 **退格（Backspace）** 和右拇指的 **空格（Space）**。
+在基础层同时按住 **M + 逗号 + 句号**。右半主行 **J、K、L** 的位置分别选择蓝牙配置 1–3。
 
-![Adjust（设置层）](../keymap/adjust.svg)
-
-GUI 在 Windows 上是 Windows 键，在 macOS 上是 Command（⌘）键。BT 1–4 是蓝牙配置，Clear BT 清除已保存的主机配对。
-
-<a name="reserved-layers"></a>
-
-### 4–7 · 自定义层
-
-第 4–7 层默认可见，每个键均为透传（`▽`），按键会交给下方最近的激活层。使用自定义层时，可在 ZMK Studio 或 DYA Studio 直接分配键位，再在已有层上设置一个进入该层的键。
+![Functions + BT](../keymap/functions.svg)
 
 <a name="layer-4"></a>
 
-#### 4 · Layer 4
+### 4 · Media + Mouse
 
-默认空白。
+在基础层同时按住 **X + C + V**。右半提供鼠标移动、滚动、音量和媒体控制。
+
+![Media + Mouse](../keymap/media.svg)
 
 <a name="layer-5"></a>
 
-#### 5 · Layer 5
+### 5 · System
 
-默认空白。
+System 层包含蓝牙管理、软关机和引导程序控制。在 Studio 分配一个按住时启用 **System** 的切层键，即可进入。
+
+![System](../keymap/system.svg)
+
+<a name="reserved-layers"></a>
+
+### 6–7 · 自定义层
+
+第 6 和第 7 层均为透传（`▽`），会沿用下方激活层的键位。在 Studio 分配按键后，再在已有层分配一个切层键。
 
 <a name="layer-6"></a>
 
@@ -123,23 +130,48 @@ GUI 在 Windows 上是 Windows 键，在 macOS 上是 Command（⌘）键。BT 1
 
 ## Combos
 
-默认键位没有单独配置 ZMK Combos。同时按住左拇指的退格和右拇指的空格，会进入 Adjust 条件层。
+在指定层同时按表中的物理按键。字母始终指基础层上的键帽位置。
+
+![Combos](../keymap/combos.svg)
+
+| 适用层 | 按键 | 功能 |
+| --- | --- | --- |
+| Base | U + I | Tab |
+| Base | X + C + V | **轻按** Delete · **按住** Media + Mouse |
+| Base | M + , + . | **轻按** GUI + Space · **按住** Functions + BT |
+| Base | W + E + R | Caps Word（单词大写） |
+| Base | J + K + L | Ctrl + Alt + Shift + GUI + 空格 |
+| Arrows + Braces | U + I | `)` |
+| Arrows + Braces | I + O | `}` |
+| Arrows + Braces | Y + U | `]` |
+| Arrows + Braces | N + M | 输入两个竖线，将光标移到中间 |
+| Numbers + Symbols | W + E | `->` |
+| Numbers + Symbols | E + R | `=>` |
+| 任意层 | X + C | 复制 (GUI + C) |
+| 任意层 | C + V | 粘贴 (GUI + V) |
+| 任意层 | S + D + F | 保存 (GUI + S) |
+
+GUI 在 macOS 上为 Command（⌘），在 Windows 上为 Windows 键。表中的快捷键名称按常见 macOS 行为说明。
 
 ## Macros
 
-默认键位没有配置运行时宏。
+对应组合键触发固件内置宏。DYA Studio 可编辑这版固件的普通键位，内置宏和组合键的按法见这两张表。
+
+| 适用层 | 按键 | 功能 |
+| --- | --- | --- |
+| Numbers + Symbols | W + E | `->` |
+| Numbers + Symbols | E + R | `=>` |
+| Arrows + Braces | N + M | &#124;&#124; · 输入两个竖线，将光标移到中间 |
 
 ## 其他按键功能
 
-- **主行修饰键。** 轻按输出字母，按住并按另一半的键，就会使用键帽底部标出的修饰键。
-- **Smart Shift。** 轻按任一内侧拇指键，为下一键加 Shift。Shift 已激活时再按 Smart Shift，会开启 Caps Word。
-- **Auto Shift。** 带有两个字符的键，轻按输出主字符，长按输出底部标出的字符。图中的标点按美式键盘布局显示。
-- **黏滞修饰键。** 在 Symbols 层轻按 Sticky Ctrl、Alt、GUI 或 Ctrl+Alt，将对应修饰键用于下一键。
-- 按住 Shift 再轻按退格，发送 Alt + Backspace（macOS 上为 Option + Backspace）。
+- **主行修饰键。** 轻按输出字符。按住并按另一半的键时，使用键帽底部显示的修饰键。
+- **拇指键。** 内侧左拇指键轻按为 Esc、按住为 Ctrl + Alt + Shift + GUI。内侧右拇指键轻按为 Enter、按住为 Ctrl + Alt + Shift。
+- **Auto Shift。** 使用美式键盘布局时，在基础层长按 `/` 输出 `?`。
 
 ## 源码与构建
 
-默认键位参考 carrefinho 发布的原版 Forager 键位。 [Forager ZMK keymap](https://github.com/carrefinho/forager-zmk-module/blob/3cafe6b7b26d7b538949e138fc00a148def4b2ed/boards/shields/forager/forager.keymap)
+默认键位参考 PandaKB 早期 Forager 键位图。 [早期 Forager 键位图](https://github.com/PandaKBLab/zmk-for-forager/blob/37d9fade59f98c8341ed2b3def4bc825a9b61905/keymap-drawer/forager.svg)
 
 键位和物理布局位于 [`boards/shields/forager`](../../boards/shields/forager)，构建矩阵位于 [`build.yaml`](../../build.yaml)。将改动推送到 GitHub 可自动触发 Actions，也可选择 **Run workflow** 手动构建。固件使用 [caksoylar](https://github.com/caksoylar/zmk-rgbled-widget) 的 RGB LED 状态指示组件。
 
