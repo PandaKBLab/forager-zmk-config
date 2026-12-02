@@ -36,21 +36,26 @@ USB 데이터 케이블로 왼쪽 유닛을 연결합니다. 지원되는 브라
 
 펌웨어를 설치한 뒤에도 Studio에 레이어가 4개만 표시되면 **Add Layer(레이어 추가)**를 눌러 8개를 표시한 뒤 저장하세요. 기존 키 지정은 유지됩니다.
 
-출고 시 키맵으로 복원하려면 ZMK Studio에서 **Restore Stock Settings**를 선택하세요. 사용자 지정 키 설정이 초기화됩니다.
+펌웨어 설치 후에도 이전 Studio에서 저장한 할당이 우선할 수 있습니다. 새로운 기본 키맵을 사용하려면 ZMK Studio에서 **Restore Stock Settings**를 선택하세요. 사용자 지정 키 할당이 지워집니다.
+
+업데이트 후 Bluetooth에서 포인터가 움직이지 않으면 컴퓨터의 Bluetooth 설정에서 Forager를 제거하고 다시 페어링하세요.
 
 ## 기본 키맵
 
 ### 빠른 시작
 
-| 하려는 작업 | 방법 |
+| 작업 | 누르는 방법 |
 | --- | --- |
-| 커서 이동 | 오른쪽 엄지의 **Space**를 누른 채 오른쪽 절반의 방향키를 누릅니다. |
-| 숫자와 기호 입력 | 왼쪽 엄지의 **Backspace**를 누른 채 Symbols 레이어에서 원하는 키를 누릅니다. |
-| Bluetooth 기기 전환 | 왼쪽 엄지의 **Backspace**와 오른쪽 엄지의 **Space**를 동시에 누른 채, 왼쪽 절반의 맨 윗줄에서 **BT 1–4** 중 하나를 누릅니다. |
+| Esc | 왼쪽 안쪽 엄지 키를 짧게 누릅니다. |
+| Tab | Base에서 **U + I**를 함께 누릅니다. |
+| 앞으로 삭제 | Base에서 **X + C + V**를 함께 짧게 누릅니다. |
+| 커서 이동 | **Backspace**를 누른 상태로 오른쪽 방향키를 사용합니다. |
+| 숫자나 기호 입력 | **Space**를 눌러 Numbers + Symbols를 사용합니다. |
+| Bluetooth 프로필 전환 | Base에서 **M + , + .**를 누른 상태로 오른쪽 홈 행의 **J**, **K**, **L**로 프로필 **1**, **2**, **3**을 선택합니다. |
 
-두 빌드 모두 기본적으로 8개 레이어를 모두 표시합니다. 0–3번은 기존 Forager의 기본 키맵을 따르며, 기본 배열은 Colemak-DH입니다.
+두 빌드 모두 8개 레이어를 표시합니다. 처음 6개는 PandaKB Forager 그림의 QWERTY 키맵이며, 6번과 7번은 비어 있습니다.
 
-[0 · Base](#layer-0) · [1 · Navigation](#layer-1) · [2 · Symbols](#layer-2) · [3 · Adjust](#layer-3) · [4 · Layer 4](#layer-4) · [5 · Layer 5](#layer-5) · [6 · Layer 6](#layer-6) · [7 · Layer 7](#layer-7) · [Combos](#combos) · [Macros](#macros)
+[0 · Base](#layer-0) · [1 · Arrows + Braces](#layer-1) · [2 · Numbers + Symbols](#layer-2) · [3 · Functions + BT](#layer-3) · [4 · Media + Mouse](#layer-4) · [5 · System](#layer-5) · [6 · Layer 6](#layer-6) · [7 · Layer 7](#layer-7) · [Combos](#combos) · [Macros](#macros)
 
 키 가운데는 짧게 누를 때, 아래의 작은 글자는 길게 누를 때의 동작을 나타냅니다. `▽`는 바로 아래의 활성 레이어로 입력을 전달합니다. 파란색은 계속 누를 키를 나타냅니다.
 
@@ -59,87 +64,114 @@ USB 데이터 케이블로 왼쪽 유닛을 연결합니다. 지원되는 브라
 
 <a name="layer-0"></a>
 
-### 0 · Base (Colemak-DH)
+### 0 · Base (QWERTY)
 
-일반 타이핑에 쓰는 기본 레이어입니다.
+일반 입력에 사용하는 기본 레이어입니다.
 
-![Base (Colemak-DH)](../keymap/base.svg)
+![Base (QWERTY)](../keymap/base.svg)
 
 <a name="layer-1"></a>
 
-### 1 · Navigation (탐색)
+### 1 · Arrows + Braces
 
-오른쪽 엄지의 **Space**를 누르고 있는 동안 사용할 수 있습니다.
+왼쪽 바깥쪽 엄지 키 **Backspace**를 길게 누릅니다.
 
-![Navigation (탐색)](../keymap/navigation.svg)
+![Arrows + Braces](../keymap/arrows.svg)
 
 <a name="layer-2"></a>
 
-### 2 · Symbols (기호)
+### 2 · Numbers + Symbols
 
-왼쪽 엄지의 **Backspace**를 누르고 있는 동안 사용할 수 있습니다.
+오른쪽 바깥쪽 엄지 키 **Space**를 길게 누릅니다.
 
-![Symbols (기호)](../keymap/symbols.svg)
+![Numbers + Symbols](../keymap/numbers.svg)
 
 <a name="layer-3"></a>
 
-### 3 · Adjust (설정)
+### 3 · Functions + BT
 
-왼쪽 엄지의 **Backspace**와 오른쪽 엄지의 **Space**를 동시에 누르고 있는 동안 사용할 수 있습니다.
+Base에서 **M + , + .**를 길게 누릅니다. 오른쪽 **J**, **K**, **L** 위치에서 Bluetooth 프로필 1–3을 선택합니다.
 
-![Adjust (설정)](../keymap/adjust.svg)
-
-GUI는 Windows의 Windows 키, macOS의 Command(⌘) 키입니다. BT 1~4는 Bluetooth 프로필입니다. Clear BT는 저장된 페어링을 지웁니다.
-
-<a name="reserved-layers"></a>
-
-### 4–7 · 사용자 지정 레이어
-
-4–7번 레이어는 기본적으로 표시됩니다. 모든 키가 투명(`▽`)으로 설정되어 입력을 바로 아래의 활성 레이어로 전달합니다. ZMK Studio 또는 DYA Studio에서 키를 지정한 다음, 기존 레이어의 키 하나를 사용자 지정 레이어를 활성화하도록 설정하세요.
+![Functions + BT](../keymap/functions.svg)
 
 <a name="layer-4"></a>
 
-#### 4 · Layer 4
+### 4 · Media + Mouse
 
-기본값은 비어 있습니다.
+Base에서 **X + C + V**를 길게 누릅니다. 오른쪽에서 포인터, 스크롤, 음량, 미디어를 조작합니다.
+
+![Media + Mouse](../keymap/media.svg)
 
 <a name="layer-5"></a>
 
-#### 5 · Layer 5
+### 5 · System
 
-기본값은 비어 있습니다.
+Bluetooth 관리 및 부트로더 기능이 있습니다. Studio에서 키를 길게 눌렀을 때 **System**을 여는 동작을 지정하세요.
+
+![System](../keymap/system.svg)
+
+<a name="reserved-layers"></a>
+
+### 6–7 · 사용자 지정 레이어
+
+6번과 7번의 키는 투과(`▽`)됩니다. Studio에서 키를 지정하고 기존 레이어에서 이 레이어를 여는 키를 설정하세요.
 
 <a name="layer-6"></a>
 
 #### 6 · Layer 6
 
-기본값은 비어 있습니다.
+기본적으로 비어 있습니다.
 
 <a name="layer-7"></a>
 
 #### 7 · Layer 7
 
-기본값은 비어 있습니다.
+기본적으로 비어 있습니다.
 
 ## Combos
 
-기본 키맵에는 별도의 ZMK 콤보가 없습니다. 왼손 엄지의 Backspace와 오른손 엄지의 Space를 함께 누르고 있으면 Adjust 조건부 레이어가 활성화됩니다.
+지정된 레이어에서 키를 함께 누릅니다. 표의 문자는 Base에서의 위치를 나타냅니다.
+
+![Combos](../keymap/combos.svg)
+
+| 레이어 | 키 | 동작 |
+| --- | --- | --- |
+| Base | U + I | Tab |
+| Base | X + C + V | **짧게** Delete · **길게** Media + Mouse |
+| Base | M + , + . | **짧게** GUI + Space · **길게** Functions + BT |
+| Base | W + E + R | Caps Word |
+| Base | J + K + L | Ctrl + Alt + Shift + GUI + Space |
+| Arrows + Braces | U + I | `)` |
+| Arrows + Braces | I + O | `}` |
+| Arrows + Braces | Y + U | `]` |
+| Arrows + Braces | N + M | 세로줄 두 개를 입력하고 그 사이로 커서 이동 |
+| Numbers + Symbols | W + E | `->` |
+| Numbers + Symbols | E + R | `=>` |
+| 모두 | X + C | 복사 (GUI + C) |
+| 모두 | C + V | 붙여넣기 (GUI + V) |
+| 모두 | S + D + F | 저장 (GUI + S) |
+
+GUI는 macOS에서 Command(⌘), Windows에서 Windows 키입니다. 단축키 이름은 macOS에서의 일반 동작을 뜻합니다.
 
 ## Macros
 
-기본 키맵에는 런타임 매크로가 없습니다.
+해당 조합으로 내장 매크로를 실행합니다. DYA Studio에서는 일반 키 할당을 편집합니다. 내장 조합과 매크로는 표를 참조하세요.
+
+| 레이어 | 키 | 동작 |
+| --- | --- | --- |
+| Numbers + Symbols | W + E | `->` |
+| Numbers + Symbols | E + R | `=>` |
+| Arrows + Braces | N + M | &#124;&#124; · 세로줄 두 개를 입력하고 그 사이로 커서 이동 |
 
 ## 기타 키 동작
 
-- **홈 행 보조 키.** 짧게 누르면 문자가 입력됩니다. 반대편 키를 함께 누르면 아래에 표시된 보조 키가 적용됩니다.
-- **Smart Shift.** 안쪽 엄지 키 중 하나를 짧게 누르면 다음 키에 Shift를 적용합니다. Shift가 활성화된 상태에서 Smart Shift를 누르면 Caps Word가 켜집니다.
-- **Auto Shift.** 짧게 누르면 기본 문자를 입력하고, 길게 누르면 아래의 문자를 입력합니다. 그림의 문장 부호는 미국식 배열을 따릅니다.
-- **한 번만 적용되는 보조 키.** Symbols에서 Sticky Ctrl, Alt, GUI 또는 Ctrl+Alt를 짧게 누르면 다음 키에 적용됩니다.
-- Shift를 누른 채 Backspace를 짧게 누르면 Alt + Backspace(macOS에서는 Option + Backspace)가 입력됩니다.
+- **홈 행 수정 키.** 짧게 눌러 문자를 입력하고 반대쪽 키와 함께 길게 눌러 표시된 수정 키를 사용합니다.
+- **엄지 키.** 왼쪽과 오른쪽 안쪽 키를 짧게 누르면 Esc와 Enter를 입력합니다. 길게 누르면 각각 Ctrl + Alt + Shift + GUI와 Ctrl + Alt + Shift가 적용됩니다.
+- **Auto Shift.** 미국 키보드 배열에서는 Base의 `/`를 길게 누르면 `?`가 입력됩니다.
 
 ## 소스 및 빌드
 
-기본 키맵은 carrefinho가 공개한 Forager의 원본 배열을 따릅니다. [Forager ZMK keymap](https://github.com/carrefinho/forager-zmk-module/blob/3cafe6b7b26d7b538949e138fc00a148def4b2ed/boards/shields/forager/forager.keymap)
+기본 키맵은 이전 PandaKB Forager 배열을 따릅니다. [이전 Forager 키맵 그림](https://github.com/PandaKBLab/zmk-for-forager/blob/37d9fade59f98c8341ed2b3def4bc825a9b61905/keymap-drawer/forager.svg)
 
 키맵과 물리 배열은 [`boards/shields/forager`](../../boards/shields/forager)에 있고 빌드 매트릭스는 [`build.yaml`](../../build.yaml)에 있습니다. 변경을 푸시하면 GitHub Actions가 실행되며 **Run workflow**에서 수동 빌드도 시작할 수 있습니다. 이 펌웨어는 [caksoylar](https://github.com/caksoylar/zmk-rgbled-widget)의 RGB LED 상태 위젯을 사용합니다.
 

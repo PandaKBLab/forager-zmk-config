@@ -36,7 +36,9 @@ Verbinde die linke Hälfte per USB-Datenkabel. Öffne [ZMK Studio](https://zmk.s
 
 Wenn Studio nach dem Flashen weiterhin vier Ebenen zeigt, wähle **Add Layer**, bis alle acht sichtbar sind, und speichere dann. Deine aktuelle Tastenbelegung bleibt erhalten.
 
-Mit **Restore Stock Settings** in ZMK Studio stellst du die Werksbelegung wieder her. Dadurch werden deine eigenen Tastenzuweisungen zurückgesetzt.
+Zuvor in Studio gespeicherte Belegungen können nach dem Flashen weiter Vorrang haben. Wähle in ZMK Studio **Restore Stock Settings**, um die neue Standardbelegung zu nutzen. Dadurch werden eigene Tastenzuweisungen gelöscht.
+
+Falls der Mauszeiger nach dem Bluetooth-Update nicht reagiert, entferne Forager aus den Bluetooth-Einstellungen des Computers und kopple die Tastatur erneut.
 
 ## Standard-Tastenbelegung
 
@@ -44,13 +46,16 @@ Mit **Restore Stock Settings** in ZMK Studio stellst du die Werksbelegung wieder
 
 | Aktion | So geht’s |
 | --- | --- |
-| Den Cursor bewegen | Die **Leertaste (Space)** unter dem rechten Daumen gedrückt halten und die Pfeiltasten auf der rechten Hälfte verwenden. |
-| Zahlen oder Symbole eingeben | Die **Rücktaste (Backspace)** unter dem linken Daumen gedrückt halten und die Symbolebene verwenden. |
-| Zwischen Bluetooth-Geräten wechseln | **Rücktaste und Leertaste** gleichzeitig gedrückt halten und dann **BT 1–4** in der obersten Reihe der linken Hälfte drücken. |
+| Escape | Tippe die innere linke Daumentaste an. |
+| Tab | Drücke auf Base **U + I** gleichzeitig. |
+| Vorwärts löschen | Tippe auf Base **X + C + V** gleichzeitig an. |
+| Cursor bewegen | Halte **Backspace** und nutze die Pfeiltasten rechts. |
+| Zahlen oder Symbole eingeben | Halte **Space** für Numbers + Symbols. |
+| Bluetooth-Profil wechseln | Halte auf Base **M + , + .** und drücke rechts in der Grundreihe **J**, **K** oder **L** für Profil **1**, **2** beziehungsweise **3**. |
 
-Beide Builds zeigen standardmäßig alle acht Ebenen. Ebenen 0–3 folgen der Originalbelegung von Forager mit Colemak-DH als Grundebene.
+Beide Builds zeigen acht Ebenen. Die ersten sechs entsprechen der QWERTY-Belegung aus der PandaKB-Forager-Grafik. Ebenen 6 und 7 sind frei belegbar.
 
-[0 · Base](#layer-0) · [1 · Navigation](#layer-1) · [2 · Symbols](#layer-2) · [3 · Adjust](#layer-3) · [4 · Layer 4](#layer-4) · [5 · Layer 5](#layer-5) · [6 · Layer 6](#layer-6) · [7 · Layer 7](#layer-7) · [Combos](#combos) · [Macros](#macros)
+[0 · Base](#layer-0) · [1 · Arrows + Braces](#layer-1) · [2 · Numbers + Symbols](#layer-2) · [3 · Functions + BT](#layer-3) · [4 · Media + Mouse](#layer-4) · [5 · System](#layer-5) · [6 · Layer 6](#layer-6) · [7 · Layer 7](#layer-7) · [Combos](#combos) · [Macros](#macros)
 
 Die Mitte einer Taste zeigt die Aktion beim Tippen, der kleinere Text unten die Aktion beim Halten. `▽` reicht den Tastendruck an die nächste aktive Ebene darunter weiter. Blau markiert Tasten, die du gedrückt hältst.
 
@@ -59,55 +64,57 @@ Die Mitte einer Taste zeigt die Aktion beim Tippen, der kleinere Text unten die 
 
 <a name="layer-0"></a>
 
-### 0 · Basis (Colemak-DH)
+### 0 · Base (QWERTY)
 
 Diese Ebene ist beim Tippen standardmäßig aktiv.
 
-![Basis (Colemak-DH)](../keymap/base.svg)
+![Base (QWERTY)](../keymap/base.svg)
 
 <a name="layer-1"></a>
 
-### 1 · Navigation
+### 1 · Arrows + Braces
 
-Die **Leertaste (Space)** unter dem rechten Daumen gedrückt halten.
+Halte die äußere linke Daumentaste **Backspace**.
 
-![Navigation](../keymap/navigation.svg)
+![Arrows + Braces](../keymap/arrows.svg)
 
 <a name="layer-2"></a>
 
-### 2 · Symbole
+### 2 · Numbers + Symbols
 
-Die **Rücktaste (Backspace)** unter dem linken Daumen gedrückt halten.
+Halte die äußere rechte Daumentaste **Space**.
 
-![Symbole](../keymap/symbols.svg)
+![Numbers + Symbols](../keymap/numbers.svg)
 
 <a name="layer-3"></a>
 
-### 3 · Einstellungen
+### 3 · Functions + BT
 
-Die linke **Rücktaste (Backspace)** und die rechte **Leertaste (Space)** gleichzeitig gedrückt halten.
+Halte auf Base **M + , + .**. Die Positionen **J**, **K** und **L** rechts wählen die Bluetooth-Profile 1–3.
 
-![Einstellungen](../keymap/adjust.svg)
-
-GUI ist unter Windows die Windows-Taste und unter macOS die Befehlstaste (⌘). BT 1–4 sind Bluetooth-Profile. Clear BT löscht gespeicherte Kopplungen.
-
-<a name="reserved-layers"></a>
-
-### 4–7 · Eigene Ebenen
-
-Die Ebenen 4–7 sind standardmäßig sichtbar. Alle Tasten sind transparent (`▽`) und reichen die Eingabe an die nächste aktive Ebene darunter weiter. Belege die Tasten in ZMK Studio oder DYA Studio und weise auf einer bestehenden Ebene eine Taste zum Aktivieren der eigenen Ebene zu.
+![Functions + BT](../keymap/functions.svg)
 
 <a name="layer-4"></a>
 
-#### 4 · Layer 4
+### 4 · Media + Mouse
 
-Standardmäßig leer.
+Halte auf Base **X + C + V**. Rechts steuerst du Zeiger, Scrollen, Lautstärke und Medien.
+
+![Media + Mouse](../keymap/media.svg)
 
 <a name="layer-5"></a>
 
-#### 5 · Layer 5
+### 5 · System
 
-Standardmäßig leer.
+Diese Ebene bietet Bluetooth- und Bootloader-Funktionen. Weise in Studio eine Taste zu, die beim Halten **System** aktiviert.
+
+![System](../keymap/system.svg)
+
+<a name="reserved-layers"></a>
+
+### 6–7 · Eigene Ebenen
+
+Die Ebenen 6 und 7 sind transparent (`▽`). Belege sie in Studio und weise auf einer bestehenden Ebene eine Taste zu, die sie aktiviert.
 
 <a name="layer-6"></a>
 
@@ -123,23 +130,48 @@ Standardmäßig leer.
 
 ## Combos
 
-In der Standardbelegung sind keine eigenen ZMK-Combos eingerichtet. Halte mit dem linken Daumen Backspace und mit dem rechten die Leertaste gleichzeitig, um die bedingte Ebene Adjust zu aktivieren.
+Drücke die angegebenen physischen Tasten gleichzeitig. Die Buchstaben beziehen sich auf die Positionen auf Base.
+
+![Combos](../keymap/combos.svg)
+
+| Ebene | Tasten | Aktion |
+| --- | --- | --- |
+| Base | U + I | Tab |
+| Base | X + C + V | **Tippen** Delete · **Halten** Media + Mouse |
+| Base | M + , + . | **Tippen** GUI + Space · **Halten** Functions + BT |
+| Base | W + E + R | Caps Word |
+| Base | J + K + L | Ctrl + Alt + Shift + GUI + Space |
+| Arrows + Braces | U + I | `)` |
+| Arrows + Braces | I + O | `}` |
+| Arrows + Braces | Y + U | `]` |
+| Arrows + Braces | N + M | Zwei senkrechte Striche einfügen und den Cursor dazwischen setzen |
+| Numbers + Symbols | W + E | `->` |
+| Numbers + Symbols | E + R | `=>` |
+| Alle | X + C | Kopieren (GUI + C) |
+| Alle | C + V | Einfügen (GUI + V) |
+| Alle | S + D + F | Speichern (GUI + S) |
+
+GUI ist unter macOS Command (⌘) und unter Windows die Windows-Taste. Die Kurzbefehle beschreiben die übliche macOS-Funktion.
 
 ## Macros
 
-Die Standardbelegung enthält keine Laufzeitmakros.
+Die passenden Combos lösen diese Firmware-Makros aus. In DYA Studio bearbeitest du die normalen Tastenzuweisungen. Die Tabellen erklären die integrierten Combos und Makros.
+
+| Ebene | Tasten | Aktion |
+| --- | --- | --- |
+| Numbers + Symbols | W + E | `->` |
+| Numbers + Symbols | E + R | `=>` |
+| Arrows + Braces | N + M | &#124;&#124; · Zwei senkrechte Striche einfügen und den Cursor dazwischen setzen |
 
 ## Weitere Tastenfunktionen
 
-- **Modifikatortasten in der Grundreihe.** Tippe für den Buchstaben. Halte die Taste beim Drücken einer Taste auf der anderen Hälfte, um den unten angezeigten Modifikator zu verwenden.
-- **Smart Shift.** Tippe eine der beiden inneren Daumentasten an, um Shift auf die nächste Taste anzuwenden. Drücke Smart Shift bei aktivem Shift, um Caps Word einzuschalten.
-- **Auto Shift.** Tippe für das Hauptzeichen. Halte die Taste für das kleinere Zeichen unten. Die Zeichensetzung in den Diagrammen entspricht der US-Belegung.
-- **Einmalige Modifikatoren.** Tippe in Symbols auf Sticky Ctrl, Alt, GUI oder Ctrl+Alt, um den Modifikator auf die nächste Taste anzuwenden.
-- Halte die Umschalttaste gedrückt und tippe die Rücktaste an, um Alt + Rücktaste zu senden (Option + Rücktaste unter macOS).
+- **Modifikatoren in der Grundreihe.** Tippe für das Zeichen. Halte die Taste mit einer Taste der anderen Hälfte für den angezeigten Modifikator.
+- **Daumentasten.** Die beiden inneren Tasten senden beim Tippen Esc und Enter. Beim Halten senden sie Ctrl + Alt + Shift + GUI beziehungsweise Ctrl + Alt + Shift.
+- **Auto Shift.** Halte `/` auf Base für `?` mit dem US-Tastaturlayout.
 
 ## Quellcode und Builds
 
-Die Standardbelegung folgt der ursprünglichen Forager-Belegung von carrefinho. [Forager ZMK keymap](https://github.com/carrefinho/forager-zmk-module/blob/3cafe6b7b26d7b538949e138fc00a148def4b2ed/boards/shields/forager/forager.keymap)
+Die Standardbelegung folgt der früheren PandaKB-Forager-Belegung. [Frühere Forager-Belegung](https://github.com/PandaKBLab/zmk-for-forager/blob/37d9fade59f98c8341ed2b3def4bc825a9b61905/keymap-drawer/forager.svg)
 
 Die Tastenbelegung und das physische Layout liegen in [`boards/shields/forager`](../../boards/shields/forager). Die Build-Matrix steht in [`build.yaml`](../../build.yaml). Pushe Änderungen, um GitHub Actions auszulösen, oder starte einen Build manuell über Run workflow. Die Tastatur verwendet die RGB-LED-Statusanzeige von [caksoylar](https://github.com/caksoylar/zmk-rgbled-widget).
 

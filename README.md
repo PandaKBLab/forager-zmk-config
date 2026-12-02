@@ -36,7 +36,9 @@ Connect the left half using a USB data cable. Open [ZMK Studio](https://zmk.stud
 
 If Studio still shows four layers after flashing, select **Add Layer** until all eight are visible, then save. This keeps your current key assignments.
 
-To restore the factory layout instead, select **Restore Stock Settings** in ZMK Studio. This resets your custom key assignments.
+Saved Studio changes from a previous layout can still take precedence after flashing. In ZMK Studio, select **Restore Stock Settings** to use the new default layout. This clears your custom key assignments.
+
+If the pointer does not respond over Bluetooth after updating, remove Forager from the computer’s Bluetooth device list and pair it again.
 
 ## Default keymap
 
@@ -44,13 +46,16 @@ To restore the factory layout instead, select **Restore Stock Settings** in ZMK 
 
 | To do this | Press these keys |
 | --- | --- |
-| Move the cursor | Hold the right thumb **Space** key and use the arrow keys on the right half. |
-| Type numbers or symbols | Hold the left thumb **Backspace** key, then use the Symbols layer. |
-| Switch Bluetooth devices | Hold **Backspace + Space** together, then press **BT 1–4** on the left half’s top row. |
+| Escape | Tap the left inner thumb key. |
+| Tab | Press **U + I** together on Base. |
+| Forward Delete | Tap **X + C + V** together on Base. |
+| Move the cursor | Hold **Backspace**, then use the arrows on the right half. |
+| Type numbers or symbols | Hold **Space**, then use Numbers + Symbols. |
+| Switch Bluetooth profiles | Hold **M + , + .** on Base, then press **J**, **K**, or **L** on the right home row for profile **1**, **2**, or **3**. |
 
-Both builds show all eight layers by default. Layers 0–3 use the original Forager defaults, with Colemak-DH as the base layout.
+Both builds show eight layers. The first six use the QWERTY-based PandaKB Forager layout from the linked diagram. Layers 6 and 7 are writable, blank layers.
 
-[0 · Base](#layer-0) · [1 · Navigation](#layer-1) · [2 · Symbols](#layer-2) · [3 · Adjust](#layer-3) · [4 · Layer 4](#layer-4) · [5 · Layer 5](#layer-5) · [6 · Layer 6](#layer-6) · [7 · Layer 7](#layer-7) · [Combos](#combos) · [Macros](#macros)
+[0 · Base](#layer-0) · [1 · Arrows + Braces](#layer-1) · [2 · Numbers + Symbols](#layer-2) · [3 · Functions + BT](#layer-3) · [4 · Media + Mouse](#layer-4) · [5 · System](#layer-5) · [6 · Layer 6](#layer-6) · [7 · Layer 7](#layer-7) · [Combos](#combos) · [Macros](#macros)
 
 The center of each key shows the tap action and the smaller text below shows the hold action. `▽` passes through to the next active layer below. Blue highlights show which keys to keep held.
 
@@ -59,55 +64,57 @@ Use the layer tabs in the interactive viewer to open any of the eight layers.
 
 <a name="layer-0"></a>
 
-### 0 · Base (Colemak-DH)
+### 0 · Base (QWERTY)
 
-This is the layer you type on by default.
+Type on this layer by default.
 
-![Base (Colemak-DH)](docs/keymap/base.svg)
+![Base (QWERTY)](docs/keymap/base.svg)
 
 <a name="layer-1"></a>
 
-### 1 · Navigation
+### 1 · Arrows + Braces
 
-Hold the right thumb **Space** key.
+Hold the outer left thumb **Backspace** key.
 
-![Navigation](docs/keymap/navigation.svg)
+![Arrows + Braces](docs/keymap/arrows.svg)
 
 <a name="layer-2"></a>
 
-### 2 · Symbols
+### 2 · Numbers + Symbols
 
-Hold the left thumb **Backspace** key.
+Hold the outer right thumb **Space** key.
 
-![Symbols](docs/keymap/symbols.svg)
+![Numbers + Symbols](docs/keymap/numbers.svg)
 
 <a name="layer-3"></a>
 
-### 3 · Adjust
+### 3 · Functions + BT
 
-Hold the left thumb **Backspace** and right thumb **Space** keys together.
+Hold **M + , + .** on Base. The right home-row positions **J**, **K**, and **L** select Bluetooth profiles 1–3.
 
-![Adjust](docs/keymap/adjust.svg)
-
-GUI is Windows on Windows or Command (⌘) on macOS. BT 1–4 are Bluetooth profiles. Clear BT removes saved host pairings.
-
-<a name="reserved-layers"></a>
-
-### 4–7 · Custom layers
-
-Layers 4–7 are visible by default. Every key on these layers is transparent (`▽`), so it passes through to the next active layer below. To use a custom layer, assign its keys in ZMK Studio or DYA Studio, then assign a key on a layer you already use to activate it.
+![Functions + BT](docs/keymap/functions.svg)
 
 <a name="layer-4"></a>
 
-#### 4 · Layer 4
+### 4 · Media + Mouse
 
-Blank by default.
+Hold **X + C + V** on Base. The right half controls the pointer, scroll, volume, and media.
+
+![Media + Mouse](docs/keymap/media.svg)
 
 <a name="layer-5"></a>
 
-#### 5 · Layer 5
+### 5 · System
 
-Blank by default.
+The System layer contains Bluetooth management, Soft Off, and bootloader controls. To open it, assign a key in Studio that activates **System** while held.
+
+![System](docs/keymap/system.svg)
+
+<a name="reserved-layers"></a>
+
+### 6–7 · Custom layers
+
+All positions on Layers 6 and 7 pass through (`▽`) to the next active layer below. Assign their keys in Studio, then put a layer-switch key on a layer you can already access.
 
 <a name="layer-6"></a>
 
@@ -123,23 +130,48 @@ Blank by default.
 
 ## Combos
 
-No dedicated combos are assigned in the default keymap. Holding the left thumb Backspace and right thumb Space together activates the Adjust conditional layer.
+Press the listed physical keys together. Letters identify the key positions on Base, even when another layer is required.
+
+![Combos](docs/keymap/combos.svg)
+
+| Layer | Keys | Action |
+| --- | --- | --- |
+| Base | U + I | Tab |
+| Base | X + C + V | **Tap** Delete · **Hold** Media + Mouse |
+| Base | M + , + . | **Tap** GUI + Space · **Hold** Functions + BT |
+| Base | W + E + R | Caps Word |
+| Base | J + K + L | Ctrl + Alt + Shift + GUI + Space |
+| Arrows + Braces | U + I | `)` |
+| Arrows + Braces | I + O | `}` |
+| Arrows + Braces | Y + U | `]` |
+| Arrows + Braces | N + M | Insert two pipes and move the caret between them |
+| Numbers + Symbols | W + E | `->` |
+| Numbers + Symbols | E + R | `=>` |
+| Any | X + C | Copy (GUI + C) |
+| Any | C + V | Paste (GUI + V) |
+| Any | S + D + F | Save (GUI + S) |
+
+GUI is Command (⌘) on macOS and the Windows key on Windows. The shortcut names describe the usual macOS actions.
 
 ## Macros
 
-No runtime macros are assigned in the default keymap.
+These firmware macros run when the matching combos fire. DYA Studio edits ordinary key assignments on this firmware. The macro and combo tables document the built-in shortcuts.
+
+| Layer | Keys | Action |
+| --- | --- | --- |
+| Numbers + Symbols | W + E | `->` |
+| Numbers + Symbols | E + R | `=>` |
+| Arrows + Braces | N + M | &#124;&#124; · Insert two pipes and move the caret between them |
 
 ## Other key behaviors
 
-- **Home-row modifiers.** Tap the key to type its letter. Hold it while pressing a key on the opposite half to use the modifier shown below it.
-- **Smart Shift.** Tap either inner thumb key to shift the next key. Press Smart Shift while Shift is active to turn on Caps Word.
-- **Auto Shift.** Tap a paired key to type the main character. Hold it to type the alternate character shown below. The diagrams use US punctuation.
-- **Sticky modifiers.** Tap Sticky Ctrl, Alt, GUI or Ctrl+Alt in Symbols to apply that modifier to the next key.
-- Hold Shift and tap Backspace to send Alt + Backspace (Option + Backspace on macOS).
+- **Home-row modifiers.** Tap to type the character. Hold while pressing a key on the other half to use the modifier shown below.
+- **Thumb keys.** The inner left and right thumb keys tap for Esc and Enter. Hold them for Ctrl + Alt + Shift + GUI and Ctrl + Alt + Shift, respectively.
+- **Auto Shift.** Hold the Base `/` key for `?` on a US keyboard layout.
 
 ## Source and builds
 
-The default keymap follows the Forager layout published by carrefinho. [Forager ZMK keymap](https://github.com/carrefinho/forager-zmk-module/blob/3cafe6b7b26d7b538949e138fc00a148def4b2ed/boards/shields/forager/forager.keymap)
+The default keymap follows PandaKB’s earlier Forager layout. [Earlier Forager layout diagram](https://github.com/PandaKBLab/zmk-for-forager/blob/37d9fade59f98c8341ed2b3def4bc825a9b61905/keymap-drawer/forager.svg)
 
 The keymap and physical layout are in [`boards/shields/forager`](boards/shields/forager). The build matrix is in [`build.yaml`](build.yaml). Push changes to trigger GitHub Actions or start a build manually using **Run workflow**. The firmware uses the RGB LED status widget by [caksoylar](https://github.com/caksoylar/zmk-rgbled-widget).
 
