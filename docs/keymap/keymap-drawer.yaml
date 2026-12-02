@@ -35,67 +35,54 @@ draw_config:
 parse_config:
   trans_legend: {t: '▽', type: trans}
   layer_legend_map:
-    Navigation: Nav
+    Arrows + Braces: Arrows
+    Numbers + Symbols: Numbers
+    Functions + BT: Functions
+    Media + Mouse: Media
   raw_binding_map:
-    # Keep Auto Shift's alternate character in the hold legend, following US QWERTY.
-    'AS(N1)': {t: '1', h: '!'}
-    'AS(N2)': {t: '2', h: '@'}
-    'AS(N3)': {t: '3', h: '#'}
-    'AS(N4)': {t: '4', h: '$'}
-    'AS(N5)': {t: '5', h: '%'}
-    'AS(N6)': {t: '6', h: '^'}
-    'AS(N7)': {t: '7', h: '&'}
-    'AS(N8)': {t: '8', h: '*'}
-    'AS(N9)': {t: '9', h: '('}
-    'AS(N0)': {t: '0', h: ')'}
-    'AS(GRAVE)': {t: '`', h: '~'}
-    'AS(BSLH)': {t: '\', h: '|'}
-    'AS(MINUS)': {t: '-', h: '_'}
-    'AS(EQUAL)': {t: '=', h: '+'}
-    'AS(LBKT)': {t: '[', h: '{'}
-    'AS(RBKT)': {t: ']', h: '}'}
-    'AS(SEMI)': {t: ';', h: ':'}
-    'AS(COMMA)': {t: ',', h: '<'}
-    'AS(DOT)': {t: '.', h: '>'}
-    'AS(FSLH)': {t: '/', h: '?'}
-
-    # Display labels follow the customer-facing profile numbers, starting at 1.
+    '&as LS(SLASH) SLASH': {t: '/', h: '?'}
     '&bt BT_SEL 0': BT 1
     '&bt BT_SEL 1': BT 2
     '&bt BT_SEL 2': BT 3
-    '&bt BT_SEL 3': BT 4
-    '&bt BT_CLR_ALL': Clear BT
+    '&bt BT_DISC 0': Disconnect BT 1
+    '&bt BT_DISC 1': Disconnect BT 2
+    '&bt BT_DISC 2': Disconnect BT 3
+    '&bt BT_CLR': Clear BT
+    '&bt BT_CLR_ALL': Clear all BT
     '&bootloader': Bootloader
-
-    # Keep one-shot modifiers in the main legend as tap actions.
-    '&sk LCTRL': Sticky Ctrl
-    '&sk LALT': Sticky Alt
-    '&sk LGUI': Sticky GUI
-    '&sk LC(LALT)': Sticky Ctrl+Alt
-
-    # The Shift + Backspace action is explained beside the Base diagram.
-    '&sabk': Backspace
-    '&smart_shift': Sticky Shift
-    '&kp SPACE': Space
-    '&kp LSHFT': Shift
-    '&kp LCTRL': Ctrl
-    '&kp LALT': Alt
-    '&kp LGUI': GUI
-    '&kp PAGE_UP': PgUp
-    '&kp PAGE_DOWN': PgDn
-    '&kp LC(PG_UP)': Ctrl+PgUp
-    '&kp LC(PG_DN)': Ctrl+PgDn
-    '&kp LC(SPACE)': Ctrl+Space
-    '&kp DELETE': Delete
+    '&sys_reset': Reset
+    '&soft_off': Soft Off
+    '&caps_word': Caps Word
+    '&kp LG(C)': GUI+C
+    '&kp LG(V)': GUI+V
+    '&kp LG(S)': GUI+S
+    '&kp LG(SPACE)': GUI+Space
+    '&kp LS(LA(LC(LG(SPACE))))': Hyper+Space
+    '&thin_arrow': '->'
+    '&thick_arrow': '=>'
+    '&rs_lambda_macro': '|| then Left'
+    '&kp ESCAPE': Esc
+    '&kp TAB': Tab
+    '&kp ENTER': Enter
     '&kp UP': '↑'
     '&kp DOWN': '↓'
     '&kp LEFT': '←'
     '&kp RIGHT': '→'
-    '&kp HOME': Home
-    '&kp END': End
-    '&kp ENTER': Enter
-    '&kp C_SLEEP': Sleep
-    '&kp C_BRI_DN': Brightness −
-    '&kp C_BRI_UP': Brightness +
+    '&kp K_LOCK': Lock
+    '&kp K_MUTE': Mute
+    '&kp C_VOLUME_UP': Volume +
     '&kp C_VOL_DN': Volume −
-    '&kp C_VOL_UP': Volume +
+    '&kp C_PREV': Previous
+    '&kp C_PLAY_PAUSE': Play/Pause
+    '&kp C_NEXT': Next
+    '&kp C_BRIGHTNESS_INC': Brightness +
+    '&kp C_BRIGHTNESS_DEC': Brightness −
+    '&kp C_BRIGHTNESS_AUTO': Auto Brightness
+    '&msc SCRL_UP': Scroll ↑
+    '&msc SCRL_DOWN': Scroll ↓
+    '&mmv MOVE_LEFT': Cursor ←
+    '&mmv MOVE_DOWN': Cursor ↓
+    '&mmv MOVE_UP': Cursor ↑
+    '&mmv MOVE_RIGHT': Cursor →
+    '&mkp LCLK': Left Click
+    '&mkp RCLK': Right Click

@@ -37,7 +37,7 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           for attempt in 1 2 3; do
             bash scripts/draw-keymap.sh
-            git add -- docs/keymap/{base,navigation,symbols,adjust}.svg
+            git add -- docs/keymap/{base,arrows,numbers,functions,media,system,combos}.svg
             if git diff --cached --quiet; then
               echo 'The keymap diagrams are up to date.'
               exit 0
